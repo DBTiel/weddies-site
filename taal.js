@@ -10,19 +10,19 @@
           v_app: "App", v_functies: "Functies", v_support: "Support", v_juridisch: "Juridisch",
           v_privacy: "Privacybeleid", v_voorwaarden: "Gebruiksvoorwaarden", v_regels: "Regels", v_contact: "Contact",
           v_merken: "Clubnamen en -logo’s zijn eigendom van de betreffende clubs. Apple, iPhone en App Store zijn handelsmerken van Apple Inc. Google Play is een handelsmerk van Google LLC.",
-          nav_functies: "Functies", nav_support: "Support", kop_store: "Binnenkort in de App Store",
+          nav_functies: "Functies", nav_support: "Support", kop_store: "Download in de App Store",
           klok_aftrap: "Aftrap", klok_rust: "Rust", klok_einde: "Einde", goal: "GOAL!" },
     en: { v_omschrijving: "Football near you, and a log of every ground you visit.",
           v_app: "App", v_functies: "Features", v_support: "Support", v_juridisch: "Legal",
           v_privacy: "Privacy policy", v_voorwaarden: "Terms of use", v_regels: "Community rules", v_contact: "Contact",
           v_merken: "Club names and crests belong to their respective clubs. Apple, iPhone and App Store are trademarks of Apple Inc. Google Play is a trademark of Google LLC.",
-          nav_functies: "Features", nav_support: "Support", kop_store: "Coming soon to the App Store",
+          nav_functies: "Features", nav_support: "Support", kop_store: "Download on the App Store",
           klok_aftrap: "Kick-off", klok_rust: "Half-time", klok_einde: "Full-time", goal: "GOAL!" },
     de: { v_omschrijving: "Fußballspiele in deiner Nähe und ein Logbuch für jedes Stadion, das du besuchst.",
           v_app: "App", v_functies: "Funktionen", v_support: "Support", v_juridisch: "Rechtliches",
           v_privacy: "Datenschutz", v_voorwaarden: "Nutzungsbedingungen", v_regels: "Community-Regeln", v_contact: "Kontakt",
           v_merken: "Vereinsnamen und -wappen gehören den jeweiligen Vereinen. Apple, iPhone und App Store sind Marken der Apple Inc. Google Play ist eine Marke der Google LLC.",
-          nav_functies: "Funktionen", nav_support: "Support", kop_store: "Demnächst im App Store",
+          nav_functies: "Funktionen", nav_support: "Support", kop_store: "Im App Store laden",
           klok_aftrap: "Anpfiff", klok_rust: "Halbzeit", klok_einde: "Abpfiff", goal: "TOR!" }
   };
   var EIGEN = window.TEKSTEN || {};

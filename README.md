@@ -14,7 +14,8 @@ terugzetten en bij Pages het eigen domein invullen.
 Na een wijziging in `style.css`, `taal.js` of `beweging.js`: verhoog `?v=` in de links op alle pagina's, anders gebruiken browsers nog de oude versie uit hun cache.
 
 ## Instellingen bovenaan het script in `index.html`
-- `APP_STORE_URL`: de App Store-link; dan worden de knoppen klikbaar. Zet dan ook de `apple-itunes-app`-regel in de `<head>` aan.
+- `APP_STORE_URL`: de App Store-link (sinds 2026-12-10 ingevuld: id6825059918). De knoppen op alle pagina's
+  linken er direct naartoe; de `apple-itunes-app`-regel in de `<head>` toont in Safari de downloadbalk.
 - `BETA_URL`: openbare TestFlight-link; dan verschijnt "Doe mee aan de bèta".
 - `AANMELD_URL` / `AANMELD_SLEUTEL`: mail bij lancering (zie `weddies/appstore/Website - mail bij lancering.md`).
 - `SCHERMEN`: welke Nederlandse/Duitse screenshots er zijn (`img/nl-kaart.webp` enz.); anders de Engelse.
