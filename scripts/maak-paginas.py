@@ -37,7 +37,25 @@ LAND = {
     "de": {"nl": "den Niederlanden", "be": "Belgien", "eng": "England", "de": "Deutschland", "sco": "Schottland", "fr": "Frankreich", "es": "Spanien", "it": "Italien"},
 }
 # Schrijfwijzen in de brondata die we rechtzetten
-HERSTEL = {"GO Ahead Eagles": "Go Ahead Eagles", "The Hague": "Den Haag", "Sitard": "Sittard"}
+HERSTEL = {
+    "GO Ahead Eagles": "Go Ahead Eagles", "FC OSS": "FC Oss", "Jong PSV U21": "Jong PSV", "Accrington ST": "Accrington Stanley",
+    "ST Johnstone": "St Johnstone", "ST Mirren": "St Mirren", "Heart Of Midlothian": "Heart of Midlothian", "Estac Troyes": "Troyes",
+    "Alaves": "Alavés", "Atletico Madrid": "Atlético Madrid", "Deportivo La Coruna": "Deportivo La Coruña", "Standard Liege": "Standard Luik",
+    "Sitard": "Sittard", "'S-Hertogenbosch": "'s-Hertogenbosch", "La Louviere": "La Louvière", "Monchengladbach": "Mönchengladbach",
+    "Osnabruck": "Osnabrück", "Dusseldorf": "Düsseldorf", "Munster": "Münster", "Wurzburger": "Würzburg", "Stoke-On-Trent": "Stoke-on-Trent",
+    "Stoke on Trent": "Stoke-on-Trent", "La Coruna": "A Coruña", "Malaga": "Málaga", "San Sebastian": "San Sebastián",
+    "Cornella de Llobregat": "Cornellà de Llobregat",
+}
+# Clubs waarvan de plaats in de brondata ontbreekt
+PLAATS_CLUB = {"Standard Luik": "Liège"}
+# Plaatsnamen per taal (sleutel = naam in de brondata)
+PLAATS = {
+    "nl": {"The Hague": "Den Haag", "Brussels": "Brussel", "Liège": "Luik", "Cologne": "Keulen", "Munich": "München", "Nuremberg": "Neurenberg", "London": "Londen",
+           "Milan": "Milaan", "Turin": "Turijn", "Venice": "Venetië", "Naples": "Napels", "Genoa": "Genua", "Lille": "Rijsel", "Strasbourg": "Straatsburg"},
+    "en": {"Den Haag": "The Hague", "Brugge": "Bruges", "Gent": "Ghent", "Sevilla": "Seville", "Hannover": "Hanover"},
+    "de": {"The Hague": "Den Haag", "Brussels": "Brüssel", "Brugge": "Brügge", "Liège": "Lüttich", "Cologne": "Köln", "Munich": "München", "Nuremberg": "Nürnberg",
+           "Milan": "Mailand", "Rome": "Rom", "Venice": "Venedig", "Naples": "Neapel", "Genoa": "Genua", "Florence": "Florenz", "Strasbourg": "Straßburg", "Nice": "Nizza"},
+}
 MAAND = {
     "nl": "jan feb mrt apr mei jun jul aug sep okt nov dec".split(),
     "en": "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(),
@@ -70,8 +88,18 @@ def haal(pad):
         return json.load(r)
 
 
-def goed(s):
-    return HERSTEL.get(s, s)
+def goed(x):
+    """Zet schrijfwijzen recht, ook in geneste data."""
+    if isinstance(x, dict):
+        return {k: goed(v) for k, v in x.items()}
+    if isinstance(x, list):
+        return [goed(v) for v in x]
+    return HERSTEL.get(x, x) if isinstance(x, str) else x
+
+
+def plaats(c, taal):
+    p = c["plaats"] or PLAATS_CLUB.get(c["club"], "")
+    return PLAATS[taal].get(p, p)
 
 
 def ophalen():
@@ -91,9 +119,9 @@ def ophalen():
             if not thuis:
                 continue
             stadion = Counter(m["stadion"] for m in thuis).most_common(1)[0][0]
-            plaats = Counter(m["plaats"] for m in thuis if m["stadion"] == stadion and m.get("plaats")).most_common(1)
+            plek = Counter(m["plaats"] for m in thuis if m["stadion"] == stadion and m.get("plaats")).most_common(1)
             v = next((m for m in komend if str(m["thuis"]["id"]) == club), None)
-            clubs.append({"club": goed(naam), "stadion": goed(stadion), "plaats": goed(plaats[0][0]) if plaats else "",
+            clubs.append({"club": goed(naam), "stadion": goed(stadion), "plaats": goed(plek[0][0]) if plek else "",
                           "volgende": v and {"aftrap": v["aftrap"], "uit": goed(v["uit"]["naam"])}})
         uit[str(cid)] = {
             "seizoen": info["seizoen"], "clubs": sorted(clubs, key=lambda c: c["club"].lower()),
@@ -127,7 +155,7 @@ SUPPORT = (ROOT / "support.html").read_text(encoding="utf-8")
 KOP = re.search(r'(<div class="kaartlaag".*?)<section class="paginakop">', SUPPORT, re.S).group(1)
 VELD = re.search(r'<div class="veldvlak".*?\n', SUPPORT).group(0)
 VOET = re.search(r'<footer class="voet">.*?</footer>', SUPPORT, re.S).group(0)
-SCRIPTS = "".join(re.findall(r'<script src="[^"]+"></script>\n', SUPPORT))
+SCRIPTS = "".join(re.findall(r'<script src="[^"]+"></script>\n', SUPPORT)) + '<script src="downloadbalk.js?v=1"></script>\n'
 CSS = re.search(r'style\.css\?v=\d+', SUPPORT).group(0)
 
 
@@ -200,7 +228,7 @@ def schrijf(taal, paden, titel, omschrijving, h1, intro, inhoud, kruimel=None):
 
 def tabel(clubs, taal, land):
     t = T[taal]
-    rij = lambda c: (f'<tr><td>{esc(c["club"])}</td><td data-label="{t["stadion"]}">{esc(c["stadion"])}</td><td data-label="{t["plaats"]}">{esc(c["plaats"])}</td>'
+    rij = lambda c: (f'<tr><td>{esc(c["club"])}</td><td data-label="{t["stadion"]}">{esc(c["stadion"])}</td><td data-label="{t["plaats"]}">{esc(plaats(c, taal))}</td>'
                      f'<td data-label="{t["volgende"]}">' + (f'{moment(c["volgende"]["aftrap"], taal, land)} – {esc(c["volgende"]["uit"])}' if c["volgende"] else t["geen"]) + "</td></tr>")
     return (f'<table class="tabel"><thead><tr><th>{t["club"]}</th><th>{t["stadion"]}</th><th>{t["plaats"]}</th><th>{t["volgende"]}</th></tr></thead><tbody>\n'
             + "\n".join(map(rij, clubs)) + "\n</tbody></table>")
@@ -401,5 +429,5 @@ if "--ophalen" in sys.argv:
     ophalen()
 vaste_paginas()
 if DATA.exists():
-    stadionpaginas(json.loads(DATA.read_text(encoding="utf-8")))
+    stadionpaginas(goed(json.loads(DATA.read_text(encoding="utf-8"))))
 subprocess.run([sys.executable, str(ROOT / "scripts" / "maak-talen.py")], check=True)
