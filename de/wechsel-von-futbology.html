@@ -5,7 +5,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Von Futbology zu Weddies wechseln</title>
-<meta name="description" content="Nimm deine Spiele per CSV-Datei von Futbology zu Weddies mit. So geht’s, und das sind die Unterschiede.">
+<meta name="description" content="Nimm deine Spiele per CSV-Datei von Futbology zu Weddies mit. So geht’s Schritt für Schritt, und das sind die Unterschiede.">
 <meta name="theme-color" content="#033F28">
 <link rel="canonical" href="https://weddiesapp.com/de/wechsel-von-futbology">
 <link rel="alternate" hreflang="nl" href="https://weddiesapp.com/overstappen">
@@ -17,14 +17,14 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Weddies">
 <meta property="og:title" content="Von Futbology zu Weddies wechseln">
-<meta property="og:description" content="Nimm deine Spiele per CSV-Datei von Futbology zu Weddies mit. So geht’s, und das sind die Unterschiede.">
+<meta property="og:description" content="Nimm deine Spiele per CSV-Datei von Futbology zu Weddies mit. So geht’s Schritt für Schritt, und das sind die Unterschiede.">
 <meta property="og:image" content="https://weddiesapp.com/img/og.jpg">
 <meta property="og:url" content="https://weddiesapp.com/de/wechsel-von-futbology">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6825059918">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://weddiesapp.com/de/wechsel-von-futbology", "url": "https://weddiesapp.com/de/wechsel-von-futbology", "name": "Von Futbology zu Weddies wechseln", "description": "Nimm deine Spiele per CSV-Datei von Futbology zu Weddies mit. So geht’s, und das sind die Unterschiede.", "inLanguage": "de", "isPartOf": {"@id": "https://weddiesapp.com/#website"}, "about": {"@id": "https://weddiesapp.com/#app"}}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://weddiesapp.com/de/wechsel-von-futbology", "url": "https://weddiesapp.com/de/wechsel-von-futbology", "name": "Von Futbology zu Weddies wechseln", "description": "Nimm deine Spiele per CSV-Datei von Futbology zu Weddies mit. So geht’s Schritt für Schritt, und das sind die Unterschiede.", "inLanguage": "de", "isPartOf": {"@id": "https://weddiesapp.com/#website"}, "about": {"@id": "https://weddiesapp.com/#app"}}]}</script>
 <script>document.documentElement.classList.add("js");</script>
-<link rel="stylesheet" href="../style.css?v=31">
+<link rel="stylesheet" href="../style.css?v=34">
 </head>
 <body class="voorpagina subpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
@@ -55,6 +55,10 @@
           </div>
         </div>
       </details>
+      <script>
+      // Net van taal gewisseld: menu meteen weer open, zodat de taalknop niet verdwijnt
+      try { if (sessionStorage.getItem("taalwissel")) { sessionStorage.removeItem("taalwissel"); document.querySelector(".menu").open = true; } } catch (e) {}
+      </script>
     </div>
   </div>
 </header>
@@ -90,6 +94,13 @@
 <li>Du hast ein Android-Handy. Weddies gibt es bisher nur fürs iPhone; Android wird 2027 erwartet.</li>
 <li>Du siehst vor allem Spiele außerhalb der sechzehn Länder in Weddies.</li>
 </ul>
+<h2>Fragen zum Wechsel</h2>
+<h3>Verliere ich meine Daten in Futbology?</h3>
+<p>Nein. Beim Export entsteht eine Kopie. Dein Account und deine Spiele bleiben in Futbology, bis du sie dort selbst löschst.</p>
+<h3>Kostet der Wechsel etwas?</h3>
+<p>Weddies ist kostenlos: Karte, Logbuch und Pass sind in der Gratisversion enthalten. Weddies Plus ist ein optionales Abo.</p>
+<h3>Kann ich Weddies später wieder verlassen?</h3>
+<p>Ja. Du kannst dein Logbuch jederzeit als CSV-Datei exportieren.</p>
 <p>Der Import klappt nicht? <a href="../support">Schreib uns</a>, wir helfen dir.</p>
 <p class="klein">Weddies steht in keiner Verbindung zu Futbology.</p></div></section>
 <section class="pag-app"><div class="pag-in"><div class="app-kaart">
@@ -137,7 +148,7 @@
   </div>
 </footer>
 <script src="../taal.js?v=27"></script>
-<script src="../beweging.js?v=24"></script>
+<script src="../beweging.js?v=25"></script>
 <script src="../downloadbalk.js?v=2"></script>
 </body>
 </html>

@@ -24,7 +24,7 @@
 <meta name="apple-itunes-app" content="app-id=6825059918">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://weddiesapp.com/en/groundhopping", "url": "https://weddiesapp.com/en/groundhopping", "name": "What is groundhopping? A beginner’s guide", "description": "Groundhopping means watching football at as many different grounds as you can. Find out what counts as a ground and how to get started.", "inLanguage": "en", "isPartOf": {"@id": "https://weddiesapp.com/#website"}, "about": {"@id": "https://weddiesapp.com/#app"}}]}</script>
 <script>document.documentElement.classList.add("js");</script>
-<link rel="stylesheet" href="../style.css?v=31">
+<link rel="stylesheet" href="../style.css?v=34">
 </head>
 <body class="voorpagina subpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
@@ -55,6 +55,10 @@
           </div>
         </div>
       </details>
+      <script>
+      // Net van taal gewisseld: menu meteen weer open, zodat de taalknop niet verdwijnt
+      try { if (sessionStorage.getItem("taalwissel")) { sessionStorage.removeItem("taalwissel"); document.querySelector(".menu").open = true; } } catch (e) {}
+      </script>
     </div>
   </div>
 </header>
@@ -81,6 +85,19 @@
 <li><strong>Combine matches.</strong> Games on Friday, Saturday and Sunday can turn one weekend into three grounds.</li>
 <li><strong>Set a goal.</strong> Try <a href="../en/grounds/the-92">The 92</a> or <a href="../en/grounds/bundesliga">every Bundesliga ground</a>.</li>
 </ol>
+<h2>How do you plan a groundhop?</h2>
+<p>Start with kick-off times, not stadiums. Pick one match you really want to see, then check what’s being played nearby earlier or later. Leave some slack: a delay and a full car park are part of the hobby.</p>
+<p>In England many matches kick off at 3pm on a Saturday, so you’ll usually pick one per afternoon. In the Netherlands and Germany kick-off times are more spread out, which makes a double easier. Always check on the day that the match is still on, especially in non-league football in winter.</p>
+<h2>What words do groundhoppers use?</h2>
+<ul>
+<li><strong>Ground:</strong> a stadium or pitch where you’ve watched a match.</li>
+<li><strong>Hop or hop trip:</strong> a trip to visit one or more new grounds.</li>
+<li><strong>Double:</strong> two matches in one day.</li>
+<li><strong>Groundspotting:</strong> visiting a stadium without a match. Most hoppers don’t count it.</li>
+<li><strong>The 92:</strong> every club in the top four divisions in England.</li>
+</ul>
+<h2>What does groundhopping cost?</h2>
+<p>As much as you like. A big match and a flight add up, but lower-league and amateur clubs often charge very little. The lower divisions in your own area can give you a whole season of new grounds.</p>
 <h2>How do you keep track?</h2>
 <p>Use a notebook, a spreadsheet or an app. <a href="../en/">Weddies</a> is a free groundhopping app for iPhone: see matches near you on a map, log a visit in one tap and follow your progress through each league.</p>
 <h2>Read next</h2>
@@ -130,7 +147,7 @@
   </div>
 </footer>
 <script src="../taal.js?v=27"></script>
-<script src="../beweging.js?v=24"></script>
+<script src="../beweging.js?v=25"></script>
 <script src="../downloadbalk.js?v=2"></script>
 </body>
 </html>

@@ -17,7 +17,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 scripts/maak-paginas.py --ophalen
+      - run: pip install --quiet --break-system-packages pillow && python3 scripts/maak-paginas.py --ophalen
       - name: Opslaan en publiceren
         env:
           GH_TOKEN: ${{ github.token }}
@@ -30,4 +30,8 @@ jobs:
           git pull -q --rebase
           git push -q
           # Een push door een Action start GitHub Pages niet vanzelf
-          if [ "$GITHUB_REF_NAME" = "main" ]; then gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"; fi
+          if [ "$GITHUB_REF_NAME" = "main" ]; then
+            gh api -X POST "repos/$GITHUB_REPOSITORY/pages/builds"
+            sleep 120  # eerst publiceren, dan melden
+            git diff --name-only HEAD~1 HEAD | python3 scripts/indexnow.py
+          fi

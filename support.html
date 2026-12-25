@@ -3,14 +3,22 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Weddies – Support</title>
-<meta name="description" content="Hulp en contact voor Weddies.">
+<title>Support en contact | Weddies groundhopping-app</title>
+<meta name="description" content="Hulp nodig met Weddies? Lees de veelgestelde vragen over je logboek, account en Weddies Plus, of neem contact op met de maker.">
 <meta name="theme-color" content="#033F28">
 <link rel="canonical" href="https://weddiesapp.com/support">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Weddies">
+<meta property="og:title" content="Support en contact | Weddies groundhopping-app">
+<meta property="og:description" content="Hulp nodig met Weddies? Lees de veelgestelde vragen over je logboek, account en Weddies Plus, of neem contact op met de maker.">
+<meta property="og:image" content="https://weddiesapp.com/img/og.jpg">
+<meta property="og:url" content="https://weddiesapp.com/support">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "url": "https://weddiesapp.com/support", "name": "Support en contact | Weddies groundhopping-app", "description": "Hulp nodig met Weddies? Lees de veelgestelde vragen over je logboek, account en Weddies Plus, of neem contact op met de maker.", "isPartOf": {"@id": "https://weddiesapp.com/#website"}}</script>
 <link rel="icon" type="image/png" href="img/favicon-64.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <script>document.documentElement.classList.add("js");</script>
-<link rel="stylesheet" href="style.css?v=31">
+<link rel="stylesheet" href="style.css?v=34">
 </head>
 <body class="voorpagina subpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
@@ -41,6 +49,10 @@
           </div>
         </div>
       </details>
+      <script>
+      // Net van taal gewisseld: menu meteen weer open, zodat de taalknop niet verdwijnt
+      try { if (sessionStorage.getItem("taalwissel")) { sessionStorage.removeItem("taalwissel"); document.querySelector(".menu").open = true; } } catch (e) {}
+      </script>
     </div>
   </div>
 </header>
@@ -154,12 +166,12 @@
 </footer>
 <script>
 window.TEKSTEN = {
-  nl: { titel: "Weddies – Support", f_home: "Home", f_privacy: "Privacy" },
-  en: { titel: "Weddies – Support", f_home: "Home", f_privacy: "Privacy" },
-  de: { titel: "Weddies – Support", f_home: "Start", f_privacy: "Datenschutz" }
+  nl: { titel: "Support en contact | Weddies groundhopping-app", omschrijving: "Hulp nodig met Weddies? Lees de veelgestelde vragen over je logboek, account en Weddies Plus, of neem contact op met de maker.", f_home: "Home", f_privacy: "Privacy" },
+  en: { titel: "Support and contact | Weddies groundhopping app", omschrijving: "Need help with Weddies? Read the answers about your logbook, account and Weddies Plus, or get in touch with the maker.", f_home: "Home", f_privacy: "Privacy" },
+  de: { titel: "Support und Kontakt | Weddies Groundhopping-App", omschrijving: "Brauchst du Hilfe mit Weddies? Lies die Antworten zu Logbuch, Account und Weddies Plus oder nimm Kontakt auf.", f_home: "Start", f_privacy: "Datenschutz" }
 };
 </script>
 <script src="taal.js?v=27"></script>
-<script src="beweging.js?v=24"></script>
+<script src="beweging.js?v=25"></script>
 </body>
 </html>

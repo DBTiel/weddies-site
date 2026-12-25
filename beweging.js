@@ -126,6 +126,13 @@
   var menu = document.querySelector(".menu");
   if (menu) {
     var knop = menu.querySelector("summary");
+    menu.querySelectorAll(".talen a").forEach(function (link) {
+      link.addEventListener("click", function (e) {
+        if (link.hasAttribute("aria-current")) { e.preventDefault(); return; } // deze taal staat al aan
+        if (e.metaKey || e.ctrlKey || e.shiftKey) return; // nieuw tabblad
+        try { sessionStorage.setItem("taalwissel", "1"); } catch (f) {}
+      });
+    });
     menu.addEventListener("click", function (e) { if (e.target.closest("nav a")) menu.open = false; });
     document.addEventListener("click", function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.open) { menu.open = false; knop.focus(); } });
