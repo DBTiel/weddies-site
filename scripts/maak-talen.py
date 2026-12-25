@@ -67,6 +67,7 @@ def maak(taal):
         s = s.replace(f'<a href="{x}/" hreflang', f'<a href="../{x}/" hreflang')
     s = s.replace(f'data-kies="{taal}"', f'data-kies="{taal}" aria-current="true"', 1)
     s = re.sub(r'href="[^"]*" data-pad="(\w+)"', lambda m: f'href="../{paden[m.group(1)]}" data-pad="{m.group(1)}"', s)
+    s = s.replace("Android-wachtlijst (nl)", f"Android-wachtlijst ({taal})").replace("Android-wachtlijst%20(nl)", f"Android-wachtlijst%20({taal})")
     s += script
     s = re.sub(r'\b(src|href|data-bron)="((?:img/|style\.css|\w+\.js\?|support"|privacy"|regels"))', r'\1="../\2', s)
     s = s.replace("<!doctype html>", "<!doctype html>\n<!-- Gemaakt door scripts/maak-talen.py uit index.html. Niet met de hand wijzigen. -->", 1)

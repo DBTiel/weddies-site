@@ -892,13 +892,6 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
 .voet-kolom h3 { font-size: 15px; letter-spacing: 0; text-transform: none; }
 .js .onthul { opacity: 1; transform: none; }
 
-/* Privacy, support en regels: rustig vlak in plaats van een voetbalveld */
-.tekstpagina { max-width: 820px; margin: 0 auto 96px !important; padding: 48px 56px 56px; border-radius: 36px; background: var(--lijstkaart); }
-.tekstpagina .veldvlak, .tekstpagina .middenvak { display: none; }
-.tekstpagina h2 { color: var(--creme); font-size: 24px; margin-top: 36px; }
-.tekstpagina > .kaart > :first-child { margin-top: 0; }
-.tekstpagina .kort { border: 0; padding: 20px 24px; border-radius: 20px; background: var(--kaartgroen); }
-.tekstpagina .tabel th { color: var(--grijs); }
 
 @media (max-width: 900px) {
   .pag-kop { padding: calc(var(--kophoogte) + env(safe-area-inset-top) + 28px) 0 44px; }
@@ -929,7 +922,6 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
   .artikel ul, .stappen { padding-left: 18px; padding-right: 18px; }
   .artikel p, .artikel li { font-size: 17px; }
   .land-meta { font-size: 12px; }
-  .tekstpagina { margin: 0 12px 64px !important; padding: 32px 22px; border-radius: 28px; }
   .downloadbalk { border: 0; border-radius: 999px; padding: 8px 8px 8px 24px; background: rgba(26, 28, 27, .97); }
   .downloadbalk a { border-radius: 999px; }
 }
@@ -938,3 +930,91 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
 .knop-store.pil { padding: 12px 28px; }
 .pag-koptekst { min-width: 0; }
 @media (max-width: 900px) { .pag-kop .met-beeld { grid-template-columns: minmax(0, 1fr); } }
+
+/* Selectie op de site, alles in de app */
+.app-melding { display: flex; align-items: center; justify-content: space-between; gap: 20px 40px; padding: 28px 32px; border-radius: var(--hoek); background: linear-gradient(rgba(26, 63, 42, .35), rgba(26, 63, 42, .35)), url("img/straten.svg") center / 900px auto, var(--kaartgroen); }
+.app-melding h2 { margin: 0 0 6px; font-size: 22px; }
+.app-melding p { margin: 0; color: rgba(249, 245, 235, .82); font-size: 16px; }
+.app-melding .pil { flex: none; }
+.pag-in + .landen-raster { margin-top: 48px; }
+
+/* Android-wachtlijst */
+.android { background: var(--zwart); padding: 112px 16px 0; scroll-margin-top: 0; }
+.android-in { max-width: 1120px; margin: 0 auto; padding: 48px 56px; border-radius: 36px; background: var(--lijstkaart); display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px 64px; align-items: center; }
+.android h2 { font-size: clamp(28px, 3.4vw, 38px); margin: 0 0 12px; }
+.android p { margin: 0; color: rgba(249, 245, 235, .8); }
+.android-actie { text-align: center; }
+.android-actie .pil { width: 100%; }
+.android .aanmelden { margin: 0; max-width: none; }
+.android .aanmelden input, .android .aanmelden button { border-radius: 999px; }
+.android .aanmelden-klein { margin-top: 12px; font-size: 14px; }
+a.knop-play:hover { background: rgba(249, 245, 235, .2); }
+@media (max-width: 900px) {
+  .android { padding-top: 80px; }
+  .android-in { grid-template-columns: 1fr; padding: 32px 26px; }
+}
+@media (max-width: 640px) { .app-melding { flex-direction: column; align-items: stretch; padding: 24px 22px; } }
+
+/* ---------- Support, privacy en regels: kop links, inhoud op een kaart (zoals Instellingen) ---------- */
+.pag .bijgewerkt { margin: 0; color: rgba(249, 245, 235, .75); font-size: 16px; }
+.jur { padding: 64px 0 104px; }
+.jur a { font-weight: 600; text-underline-offset: 3px; text-decoration-color: var(--accent); }
+.jur p, .jur li { color: rgba(249, 245, 235, .84); line-height: 1.6; }
+.jur strong { color: var(--creme); }
+.jur-intro { max-width: 760px; margin-bottom: 32px; }
+.jur-intro p { margin: 0 0 12px; font-size: 20px; line-height: 1.55; }
+.jur .kort { padding: 32px 36px; border-radius: var(--hoek); background: linear-gradient(rgba(26, 63, 42, .35), rgba(26, 63, 42, .35)), url("img/straten.svg") center / 900px auto, var(--kaartgroen); }
+.jur .kort h2 { margin: 0 0 12px; font-size: 24px; }
+.jur .kort ul { display: grid; grid-template-columns: 1fr 1fr; gap: 8px 48px; }
+.jur-sectie { display: grid; grid-template-columns: 280px minmax(0, 1fr); gap: 16px 48px; margin-top: 48px; }
+.jur-sectie > h2 { position: sticky; top: calc(var(--kophoogte) + 24px); align-self: start; margin: 20px 0 0; font-size: 22px; line-height: 1.25; letter-spacing: -.01em; }
+.jur-kaart { padding: 24px 32px; border-radius: var(--hoek); background: var(--lijstkaart); min-width: 0; }
+.jur-kaart > :first-child { margin-top: 0; }
+.jur-kaart > :last-child { margin-bottom: 0; }
+.jur p { margin: 0 0 14px; }
+.jur ul { margin: 0 0 14px; padding-left: 20px; }
+.jur li { margin: 8px 0; }
+.jur li::marker { color: var(--accent); }
+.jur h3 { margin: 26px 0 6px; padding-top: 22px; border-top: 1px solid var(--lijstrand); font-size: 18px; }
+.jur h3:first-child { padding-top: 0; border-top: 0; }
+.jur .klein { font-size: 15px; color: var(--grijs); }
+.jur .tabel { width: 100%; border-collapse: collapse; font-size: 15px; line-height: 1.45; }
+.jur .tabel th { padding: 4px 16px 12px 0; text-align: left; color: var(--grijs); font-weight: 600; }
+.jur .tabel td { padding: 14px 16px 14px 0; border-top: 1px solid var(--lijstrand); vertical-align: top; color: rgba(249, 245, 235, .8); }
+.jur .tabel td:first-child { color: var(--creme); font-weight: 600; }
+.vragen .vraag { border-top: 1px solid var(--lijstrand); border-radius: 0; }
+.vragen .vraag:first-child { border-top: 0; border-radius: var(--hoek) var(--hoek) 0 0; }
+.vragen .vraag:last-child { border-radius: 0 0 var(--hoek) var(--hoek); }
+.uitnodiging { min-height: 70vh; display: grid; align-items: center; }
+.uitnodiging .wedstrijdkaart { margin: 0 auto; }
+.uitnodiging .icoon { margin: 0 auto 22px; border-radius: 20px; }
+.uitnodiging h1 { font-size: 30px; line-height: 1.15; margin-bottom: 12px; overflow-wrap: anywhere; }
+.uitnodiging .pil { margin-top: 24px; }
+.uitnodiging .klein { margin-top: 16px; color: rgba(249, 245, 235, .75); font-size: 14px; }
+@media (max-width: 900px) {
+  .jur { padding: 44px 0 72px; }
+  .jur-intro p { font-size: 18px; }
+  .jur .kort { padding: 26px 22px; }
+  .jur .kort ul { grid-template-columns: 1fr; }
+  .jur-sectie { grid-template-columns: minmax(0, 1fr); gap: 12px; margin-top: 40px; }
+  .jur-sectie > h2 { position: static; margin: 0 4px; }
+  .jur-kaart { padding: 20px 22px; }
+}
+@media (max-width: 640px) {
+  .jur .tabel thead { display: none; }
+  .jur .tabel tr { display: block; padding: 16px 0; border-top: 1px solid var(--lijstrand); }
+  .jur .tabel tr:first-child { padding-top: 0; border-top: 0; }
+  .jur .tabel td { display: grid; grid-template-columns: 92px 1fr; gap: 10px; padding: 3px 0; border: 0; }
+  .jur .tabel td:first-child { display: block; font-size: 16px; padding-bottom: 6px; }
+  .jur .tabel td[data-label]::before { content: attr(data-label); color: var(--grijs); }
+}
+.aanmelden .sr { padding: 0; border: 0; height: 1px; flex: none; }
+.aanmelden a:not(.pil) { color: inherit; }
+.aanmelden .pil[hidden], .aanmelden .aanmelden-melding:empty { display: none; }
+.aanmelden .pil { margin-top: 14px; }
+.aanmelden button:disabled { opacity: .6; }
+.aanmelden.klaar .aanmelden-klein { display: none; }
+.aanmelden.klaar .aanmelden-melding { margin: 0; padding: 18px; border-radius: 20px; background: var(--kaartgroen); font-size: 18px; }
+.android-in > * { min-width: 0; }
+@media (max-width: 900px) { .android-in { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 520px) { .aanmelden-rij { flex-direction: column; } .aanmelden .aanmelden-rij input { flex: none; width: 100%; } }

@@ -57,26 +57,22 @@
   // ---------- Bèta-knop en mail bij lancering (alleen als ze zijn ingesteld in index.html) ----------
   var beta = document.getElementById("beta");
   if (beta && window.BETA_URL) { beta.href = window.BETA_URL; beta.hidden = false; }
+  // Android-wachtlijst: versturen zonder de pagina te verlaten. Lukt dat niet, dan bieden we een gewone mail aan.
   var form = document.getElementById("aanmelden");
-  if (form && window.AANMELD_URL && window.AANMELD_SLEUTEL) {
-    form.hidden = false;
-    var melding = form.querySelector(".aanmelden-melding");
+  if (form) {
+    var melding = form.querySelector(".aanmelden-melding"), nood = document.getElementById("aanmeld-noodmail");
     form.addEventListener("submit", function (e) {
       e.preventDefault();
-      var t = T(), veld = form.querySelector("input"), mail = veld.value.trim();
-      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(mail) || mail.length > 254) { melding.textContent = t.mail_ongeldig; return; }
-      form.classList.add("bezig");
-      fetch(window.AANMELD_URL.replace(/\/$/, "") + "/rest/v1/lancering_aanmeldingen", {
-        method: "POST",
-        headers: { "Content-Type": "application/json", apikey: window.AANMELD_SLEUTEL,
-                   Authorization: "Bearer " + window.AANMELD_SLEUTEL, Prefer: "return=minimal" },
-        body: JSON.stringify({ email: mail, taal: document.documentElement.lang })
-      }).then(function (r) {
-        // 409 = staat er al: voor de bezoeker ook gewoon gelukt
-        if (!r.ok && r.status !== 409) throw new Error(r.status);
-        form.classList.add("klaar"); veld.value = ""; melding.textContent = t.mail_bedankt;
-      }).catch(function () { melding.textContent = t.mail_fout; })
-        .then(function () { form.classList.remove("bezig"); });
+      var t = T(), knop = form.querySelector("button"), gegevens = {};
+      new FormData(form).forEach(function (v, k) { gegevens[k] = v; });
+      knop.disabled = true; melding.textContent = ""; nood.hidden = true;
+      fetch(form.action.replace("formsubmit.co/", "formsubmit.co/ajax/"), {
+        method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(gegevens)
+      }).then(function (r) { return r.json(); }).then(function (a) {
+        if (String(a.success) !== "true") throw new Error(a.message);
+        form.classList.add("klaar"); melding.textContent = t.mail_bedankt;
+      }).catch(function () { melding.textContent = t.mail_fout; nood.hidden = false; })
+        .then(function () { knop.disabled = false; });
     });
   }
 
