@@ -30,6 +30,11 @@ Het formulier op de voorpagina mailt via [FormSubmit](https://formsubmit.co) naa
 "Android-wachtlijst (taal)". Eenmalig: verstuur het formulier één keer op weddiesapp.com en klik op de activatielink in die
 mailbox. Tot die tijd krijgen bezoekers de knop om zelf te mailen. Staat de Android-app online: mail de lijst en wis de adressen.
 
+## Beveiliging
+Elke pagina heeft een Content Security Policy (gemaakt door `scripts/maak-talen.py`). Pas je een `<script>` in een HTML-bestand
+aan, draai dan `python3 scripts/maak-talen.py` vóór je commit, anders weigert de browser dat script. Laadt een pagina straks
+iets van een nieuw adres, voeg dat adres dan toe in de functie `beveilig()`.
+
 ## Overige bestanden
 - `downloadbalk.js` vaste downloadknop onderaan op de telefoon.
 - `extra.js` opstelling, stadionkaart, bèta, aanmelden, screenshots per taal. `live.js` wedstrijden van vandaag (uit weddies-data).

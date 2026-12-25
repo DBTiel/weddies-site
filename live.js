@@ -61,7 +61,7 @@
     function vakje(m) {
       var live = LIVE[m.status];
       var info = live
-        ? '<span class="live">' + esc(t.band_live || "LIVE") + "</span>" + (m.stand ? '<span class="tijd">' + m.stand[0] + "–" + m.stand[1] + "</span>" : "")
+        ? '<span class="live">' + esc(t.band_live || "LIVE") + "</span>" + (m.stand ? '<span class="tijd">' + (+m.stand[0] || 0) + "–" + (+m.stand[1] || 0) + "</span>" : "")
         : '<span class="tijd">' + esc(tijd(m)) + "</span>";
       return { html: (m.vlag ? '<img class="vlag" src="' + (window.BASIS || "") + 'img/vlag/' + m.vlag + '.svg" alt="" width="24" height="16">' : "") +
         '<span class="wedstrijd"><span class="regel1"><span class="liga">' + esc(m.ligaNaam) + "</span>" + info + "</span>" +
