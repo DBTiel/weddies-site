@@ -181,7 +181,7 @@ def gedeeld(taal):
 
 
 SUPPORT = (ROOT / "support.html").read_text(encoding="utf-8")
-KOP = re.search(r'(<div class="kaartlaag".*?)<section class="paginakop">', SUPPORT, re.S).group(1)
+KOP = re.search(r'(<div class="kaartlaag".*?)<main class="pag">', SUPPORT, re.S).group(1)
 VOET = re.search(r'<footer class="voet">.*?</footer>', SUPPORT, re.S).group(0)
 SCRIPTS = "".join(re.findall(r'<script src="[^"]+"></script>\n', SUPPORT)) + '<script src="downloadbalk.js?v=2"></script>\n'
 CSS = re.search(r'style\.css\?v=\d+', SUPPORT).group(0)
