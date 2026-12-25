@@ -198,7 +198,7 @@ def schrijf(taal, paden, titel, omschrijving, h1, intro, inhoud, kruimel=None, b
     def lokaal(stuk):
         stuk = re.sub(r'(<(\w+)\b[^>]*\bdata-t="(\w+)"[^>]*>)([^<]*)(</\2>)', lambda m: m[1] + esc(g.get(m[3], m[4])) + m[5], stuk)
         stuk = re.sub(r'<a ([^>]*?)href="[^"]*"([^>]*?)data-pad="(\w+)"', lambda m: f'<a {m[1]}href="{op}{PAD[taal][m[3]]}"{m[2]}data-pad="{m[3]}"', stuk)
-        stuk = re.sub(r'href="\./(#functies)?"', lambda m: f'href="{(op + PAD[taal]["thuis"]) or "./"}{m[1] or ""}"', stuk)
+        stuk = re.sub(r'href="\./(#functies|#android)?"', lambda m: f'href="{(op + PAD[taal]["thuis"]) or "./"}{m[1] or ""}"', stuk)
         stuk = re.sub(r'\bhref="(support|privacy|regels)"', rf'href="{op}\1"', stuk)
         return re.sub(r'\bsrc="(img/|\w+\.js)', rf'src="{op}\1', stuk)
     talen = "\n        ".join(
