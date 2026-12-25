@@ -31,6 +31,7 @@ def vervang(patroon, nieuw, s):
 def maak(taal):
     t = {**gedeeld(taal), **teksten[taal]}
     esc = lambda v: html.escape(v, quote=False)
+    paden = json.loads(re.sub(r'(\w+):(?= ["{])', r'"\1":', re.search(r"var PADEN = (\{.*?\n  \});", gedeeld_js, re.S).group(1)))[taal]
     attr = lambda v: html.escape(v)
     hoofd, script = bron.split("<script>\n// Zodra Weddies", 1)
     script = '<script>\nvar BASIS = "../";\n// Zodra Weddies' + script
@@ -65,6 +66,7 @@ def maak(taal):
     for x in LOCALE:
         s = s.replace(f'<a href="{x}/" hreflang', f'<a href="../{x}/" hreflang')
     s = s.replace(f'data-kies="{taal}"', f'data-kies="{taal}" aria-current="true"', 1)
+    s = re.sub(r'href="[^"]*" data-pad="(\w+)"', lambda m: f'href="../{paden[m.group(1)]}" data-pad="{m.group(1)}"', s)
     s += script
     s = re.sub(r'\b(src|href|data-bron)="((?:img/|style\.css|\w+\.js\?|support"|privacy"|regels"))', r'\1="../\2', s)
     s = s.replace("<!doctype html>", "<!doctype html>\n<!-- Gemaakt door scripts/maak-talen.py uit index.html. Niet met de hand wijzigen. -->", 1)
@@ -73,10 +75,17 @@ def maak(taal):
 
 
 def sitemap():
-    talen = [("nl", ""), ("en", "en/"), ("de", "de/"), ("x-default", "en/")]
-    alt = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{t}" href="{SITE}{p}"/>' for t, p in talen)
-    regels = [f"  <url>\n    <loc>{SITE}{p}</loc>{alt}\n  </url>" for _, p in talen[:3]]
-    regels += [f"  <url>\n    <loc>{SITE}{p}</loc>\n  </url>" for p in ("support", "privacy", "regels")]
+    """Alle pagina's met een canonical en zonder noindex; de taalversies komen uit hun hreflang-regels."""
+    regels = []
+    for f in sorted(ROOT.rglob("*.html")):
+        kop = f.read_text(encoding="utf-8").split("</head>")[0]
+        eigen = re.search(r'<link rel="canonical" href="([^"]+)"', kop)
+        if not eigen or 'content="noindex"' in kop:
+            continue
+        alt = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{t}" href="{u}"/>'
+                      for t, u in re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', kop))
+        regels.append(f"  <url>\n    <loc>{eigen.group(1)}</loc>{alt}\n  </url>")
+    regels.sort()
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(regels) + "\n</urlset>\n", encoding="utf-8")

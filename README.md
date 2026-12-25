@@ -22,7 +22,27 @@ Na een wijziging in `style.css`, `taal.js` of `beweging.js`: verhoog `?v=` in de
 - `AANMELD_URL` / `AANMELD_SLEUTEL`: mail bij lancering (zie `weddies/appstore/Website - mail bij lancering.md`).
 - `SCHERMEN`: welke Nederlandse/Duitse screenshots er zijn (`img/nl-kaart.webp` enz.); anders de Engelse.
 
+## Inhoudspagina's (groundhopping, overstappen, stadions per competitie)
+Teksten staan in `scripts/maak-paginas.py`. De Action `stadions.yml` haalt elke ochtend de data uit weddies-data, maakt de
+pagina's opnieuw en publiceert ze. Zelf draaien: `python3 scripts/maak-paginas.py` (met `--ophalen` voor verse data).
+
+## Android-wachtlijst aanzetten
+1. Vul eerst het privacybeleid aan (e-mailadres en taal, bewaard tot de mail over de Android-app).
+2. Maak in Supabase de tabel (SQL Editor). Bezoekers mogen alleen toevoegen, niet lezen:
+   ```sql
+   create table public.lancering_aanmeldingen (
+     email text primary key check (char_length(email) <= 254),
+     taal text check (taal in ('nl','en','de')),
+     aangemaakt timestamptz not null default now()
+   );
+   alter table public.lancering_aanmeldingen enable row level security;
+   grant insert (email, taal) on public.lancering_aanmeldingen to anon;
+   create policy "aanmelden" on public.lancering_aanmeldingen for insert to anon with check (true);
+   ```
+3. Vul `AANMELD_URL` en `AANMELD_SLEUTEL` (de publieke sleutel, nooit de service-sleutel) in `index.html` in en draai `maak-talen.py`.
+
 ## Overige bestanden
+- `downloadbalk.js` vaste downloadknop onderaan op de telefoon.
 - `extra.js` opstelling, stadionkaart, bèta, aanmelden, screenshots per taal. `live.js` wedstrijden van vandaag (uit weddies-data).
 - `img/stadionkaart.svg` alle stadions als stippen (gemaakt uit `stadions.json` van de app, zonder de Canarische Eilanden).
 - `img/og.jpg` het deelplaatje voor WhatsApp/Instagram.

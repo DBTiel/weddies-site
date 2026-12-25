@@ -8,13 +8,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/en/</loc>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/"/>
-  </url>
-  <url>
     <loc>https://weddiesapp.com/de/</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/"/>
@@ -22,12 +15,61 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/support</loc>
+    <loc>https://weddiesapp.com/de/groundhopping</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/groundhopping"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/groundhopping"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/groundhopping"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/groundhopping"/>
+  </url>
+  <url>
+    <loc>https://weddiesapp.com/de/wechsel-von-futbology</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/overstappen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/switch-from-futbology"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/wechsel-von-futbology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/switch-from-futbology"/>
+  </url>
+  <url>
+    <loc>https://weddiesapp.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/"/>
+  </url>
+  <url>
+    <loc>https://weddiesapp.com/en/groundhopping</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/groundhopping"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/groundhopping"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/groundhopping"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/groundhopping"/>
+  </url>
+  <url>
+    <loc>https://weddiesapp.com/en/switch-from-futbology</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/overstappen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/switch-from-futbology"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/wechsel-von-futbology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/switch-from-futbology"/>
+  </url>
+  <url>
+    <loc>https://weddiesapp.com/groundhopping</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/groundhopping"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/groundhopping"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/groundhopping"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/groundhopping"/>
+  </url>
+  <url>
+    <loc>https://weddiesapp.com/overstappen</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/overstappen"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/switch-from-futbology"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/wechsel-von-futbology"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/switch-from-futbology"/>
   </url>
   <url>
     <loc>https://weddiesapp.com/privacy</loc>
   </url>
   <url>
     <loc>https://weddiesapp.com/regels</loc>
+  </url>
+  <url>
+    <loc>https://weddiesapp.com/support</loc>
   </url>
 </urlset>
