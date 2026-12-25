@@ -1045,3 +1045,15 @@ a.knop-play:hover { background: rgba(249, 245, 235, .2); }
 .menu-blad .talen { margin: 12px 8px 0; background: rgba(5, 7, 6, .5); }
 .menu-blad .talen a, .menu-blad .talen button { flex: 1; min-height: 40px; font-size: 14px; }
 .europa-kaart { aspect-ratio: 600 / 1099; } /* ruimte vrijhouden: de kaart laadt pas als hij bijna in beeld is */
+
+/* Vragen en antwoorden op de stadionpagina's */
+.weetjes { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 16px; }
+.weetjes > div { padding: 24px 26px; border-radius: var(--hoek); background: var(--lijstkaart); }
+.weetjes h3 { margin: 0 0 8px; font-size: 18px; line-height: 1.35; }
+.weetjes p { margin: 0; color: rgba(249, 245, 235, .8); font-size: 16px; line-height: 1.6; }
+.artikel h3 { margin-top: 26px; margin-bottom: 6px; font-size: 19px; }
+.europa .competities { margin: 0 0 24px; }
+/* Balken dekkend: er scheen tekst doorheen */
+.kopbalk.vast { background: var(--zwart); }
+@media (max-width: 760px) { .downloadbalk { background: #262928; } }
+@media (max-width: 900px) { .opstelling-tekst .spelerkaart { order: 0; min-height: 132px; } }

@@ -66,6 +66,7 @@ def maak(taal):
     for x in LOCALE:
         s = s.replace(f'<a href="{x}/" hreflang', f'<a href="../{x}/" hreflang')
     s = s.replace(f'data-kies="{taal}"', f'data-kies="{taal}" aria-current="true"', 1)
+    s = re.sub(r'href="stadions/([\w-]+)"', lambda m: f'href="../{paden["std"]}{m.group(1)}"', s)
     s = re.sub(r'href="[^"]*" data-pad="(\w+)"', lambda m: f'href="../{paden[m.group(1)]}" data-pad="{m.group(1)}"', s)
     s = s.replace("Android-wachtlijst (nl)", f"Android-wachtlijst ({taal})").replace("Android-wachtlijst%20(nl)", f"Android-wachtlijst%20({taal})")
     s += script
@@ -85,7 +86,9 @@ def sitemap():
             continue
         alt = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{t}" href="{u}"/>'
                       for t, u in re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"', kop))
-        regels.append(f"  <url>\n    <loc>{eigen.group(1)}</loc>{alt}\n  </url>")
+        gewijzigd = re.search(r'article:modified_time" content="([^"]+)"', kop)
+        mod = f"\n    <lastmod>{gewijzigd.group(1)}</lastmod>" if gewijzigd else ""
+        regels.append(f"  <url>\n    <loc>{eigen.group(1)}</loc>{mod}{alt}\n  </url>")
     regels.sort()
     (ROOT / "sitemap.xml").write_text(
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
