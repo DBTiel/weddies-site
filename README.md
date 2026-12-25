@@ -26,7 +26,10 @@ Na een wijziging in `style.css`, `taal.js` of `beweging.js`: verhoog `?v=` in de
 Teksten staan in `scripts/maak-paginas.py`. De Action `stadions.yml` haalt elke ochtend de data uit weddies-data, maakt de
 pagina's opnieuw en publiceert ze. Zelf draaien: `python3 scripts/maak-paginas.py` (met `--ophalen` voor verse data).
 
-## Android-wachtlijst aanzetten
+## Android-wachtlijst
+Zonder Supabase opent de knop een mail met onderwerp "Android-wachtlijst (taal)". Vul je de stappen hieronder in, dan komt er
+vanzelf een formulier voor in de plaats.
+
 1. Vul eerst het privacybeleid aan (e-mailadres en taal, bewaard tot de mail over de Android-app).
 2. Maak in Supabase de tabel (SQL Editor). Bezoekers mogen alleen toevoegen, niet lezen:
    ```sql

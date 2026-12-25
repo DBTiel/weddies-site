@@ -60,6 +60,7 @@
   var form = document.getElementById("aanmelden");
   if (form && window.AANMELD_URL && window.AANMELD_SLEUTEL) {
     form.hidden = false;
+    document.getElementById("android-mail").hidden = true; // formulier in plaats van de mailknop
     var melding = form.querySelector(".aanmelden-melding");
     form.addEventListener("submit", function (e) {
       e.preventDefault();

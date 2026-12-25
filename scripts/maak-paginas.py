@@ -70,16 +70,18 @@ PAD = {
     "en": {"thuis": "en/", "hop": "en/groundhopping", "over": "en/switch-from-futbology", "std": "en/grounds/"},
     "de": {"thuis": "de/", "hop": "de/groundhopping", "over": "de/wechsel-von-futbology", "std": "de/stadien/"},
 }
+# Aantal competities in de app: totaal en per land (zelfde cijfers als op de voorpagina)
+IN_APP, IN_APP_LAND = 157, {"nl": 4, "be": 6, "de": 22, "eng": 11, "sco": 6, "fr": 6, "es": 27, "it": 14}
 T = {
     "nl": dict(eerst="Eerstvolgende wedstrijd", kaartknop="Bekijk op de kaart in Weddies", tegen="tegen", straks="Daarna", kaart="Stippenkaart van alle stadions in Weddies in", stip="Elke stip is een stadion in Weddies", clubs="clubs", app_kop="Vink ze af in de app", app_kop2="Begin je eigen logboek", app_tekst="Leg elk bezoek vast in Weddies en zie per competitie hoeveel stadions je nog moet.", app_alt="Het paspoort in Weddies met bezochte stadions op de kaart", club="Club", stadion="Stadion", plaats="Plaats", volgende="Volgende thuiswedstrijd", geen="nog niet bekend", komend="Eerstvolgende wedstrijden",
                knop="Download Weddies gratis", tijden="Tijden zijn lokale tijd bij het stadion en kunnen nog wijzigen.", bij="Bijgewerkt op", meer="Meer competities",
-               alle="Alle stadions per competitie", ook="Lees ook"),
+               alle="Stadions per competitie", ook="Lees ook"),
     "en": dict(eerst="Next match", kaartknop="See it on the map in Weddies", tegen="v", straks="Coming up", kaart="Dot map of every ground in Weddies in", stip="Every dot is a ground in Weddies", clubs="clubs", app_kop="Tick them off in the app", app_kop2="Start your own logbook", app_tekst="Log every visit in Weddies and see how many grounds you have left in each league.", app_alt="The Weddies passport with visited grounds on the map", club="Club", stadion="Ground", plaats="Town or city", volgende="Next home match", geen="to be confirmed", komend="Next matches",
                knop="Download Weddies for free", tijden="Times are local to the ground and may still change.", bij="Updated on", meer="More leagues",
-               alle="All grounds by league", ook="Read next"),
+               alle="Grounds by league", ook="Read next"),
     "de": dict(eerst="Nächstes Spiel", kaartknop="In Weddies auf der Karte ansehen", tegen="gegen", straks="Danach", kaart="Punktekarte aller Stadien in Weddies in", stip="Jeder Punkt ist ein Stadion in Weddies", clubs="Vereine", app_kop="Hake sie in der App ab", app_kop2="Starte dein eigenes Logbuch", app_tekst="Trage jeden Besuch in Weddies ein und sieh pro Liga, wie viele Stadien dir noch fehlen.", app_alt="Der Weddies-Pass mit besuchten Stadien auf der Karte", club="Verein", stadion="Stadion", plaats="Ort", volgende="Nächstes Heimspiel", geen="noch nicht bekannt", komend="Nächste Spiele",
                knop="Weddies kostenlos laden", tijden="Alle Zeiten sind Ortszeiten am Stadion und können sich noch ändern.", bij="Aktualisiert am", meer="Weitere Ligen",
-               alle="Alle Stadien nach Liga", ook="Weiterlesen"),
+               alle="Stadien nach Liga", ook="Weiterlesen"),
 }
 esc = lambda s: html.escape(str(s))
 
@@ -181,7 +183,7 @@ def gedeeld(taal):
 SUPPORT = (ROOT / "support.html").read_text(encoding="utf-8")
 KOP = re.search(r'(<div class="kaartlaag".*?)<section class="paginakop">', SUPPORT, re.S).group(1)
 VOET = re.search(r'<footer class="voet">.*?</footer>', SUPPORT, re.S).group(0)
-SCRIPTS = "".join(re.findall(r'<script src="[^"]+"></script>\n', SUPPORT)) + '<script src="downloadbalk.js?v=1"></script>\n'
+SCRIPTS = "".join(re.findall(r'<script src="[^"]+"></script>\n', SUPPORT)) + '<script src="downloadbalk.js?v=2"></script>\n'
 CSS = re.search(r'style\.css\?v=\d+', SUPPORT).group(0)
 
 
@@ -343,13 +345,24 @@ def stadionpaginas(d):
             return ""
         return '<nav class="segment">' + "".join(f'<a href="{{op}}{PAD[taal]["std"]}{x}"{" aria-current=" + chr(34) + "page" + chr(34) if x == slug else ""}>{n}</a>' for x, n in rij) + "</nav>"
 
+    def melding(taal, land=None):
+        """Duidelijk maken dat de site een selectie toont en de app alles."""
+        n, m = len(comps), IN_APP_LAND.get(land)
+        kop, tekst, knop = {
+            "nl": (f"Hier zie je {n} van de {IN_APP} competities", "In de app vind je ze allemaal, tot ver in de lagere divisies" + (f". Alleen al in {LAND['nl'][land]} zijn dat er {m}." if m else " en in zestien landen."), "Bekijk alles in de app"),
+            "en": (f"You’re seeing {n} of {IN_APP} leagues", "The app has them all, well down into the lower divisions" + (f". That includes {m} in {LAND['en'][land]} alone." if m else " and across sixteen countries."), "See them all in the app"),
+            "de": (f"Hier siehst du {n} von {IN_APP} Ligen", "In der App findest du alle, bis weit in die unteren Klassen" + (f". Allein in {LAND['de'][land]} sind es {m}." if m else " und in sechzehn Ländern."), "Alle in der App ansehen"),
+        }[taal]
+        return f'<div class="app-melding"><div><h2>{kop}</h2><p>{tekst}</p></div><a class="pil" href="{STORE}">{knop}</a></div>'
+
     def links(taal, niet):
         eigen = next(v for x, _, v in vakken if x == niet)
         return '<ul class="competities">' + "".join(
             f'<li><a href="{{op}}{PAD[taal]["std"]}{x}"><img class="vlag" src="{{op}}img/vlag/{v}.svg" alt="" width="24" height="16">{n}</a></li>'
             for x, n, v in vakken if v != eigen) + "</ul>"
 
-    voet = lambda taal, niet: sectie(T[taal]["meer"], links(taal, niet))
+    voet = lambda taal, niet: (f'<section class="pag-sectie"><div class="pag-in">{melding(taal, next(v for x, _, v in vakken if x == niet))}</div></section>'
+                               + sectie(T[taal]["meer"], links(taal, niet)))
     noot = lambda taal: f'<p class="noot">{T[taal]["tijden"]} {T[taal]["bij"]} {datum(dag, taal, True)}.</p>'
     kruimel = lambda taal, naam, pad: [("Weddies", PAD[taal]["thuis"]), (T[taal]["alle"], PAD[taal]["std"]), (naam, pad)]
 
@@ -406,13 +419,13 @@ def stadionpaginas(d):
             if land == "eng":
                 rijen += f'<li><a href="{{op}}{PAD[taal]["std"]}the-92"><span class="wat"><strong>The 92</strong><small>{extra}</small></span></a></li>'
             uit.append(f'<div class="land-rij"><h2><img class="vlag" src="{{op}}img/vlag/{land}.svg" alt="" width="36" height="24">{naam}</h2><ul class="lijst">{rijen}</ul></div>')
-        return '<section class="pag-sectie"><div class="pag-in landen-raster">' + "".join(uit) + "</div></section>"
+        return '<section class="pag-sectie"><div class="pag-in">' + melding(taal) + '</div><div class="pag-in landen-raster">' + "".join(uit) + "</div></section>"
 
     for taal in TALEN:
         titel, oms, h1, intro = {
-            "nl": ("Voetbalstadions per competitie: lijsten voor groundhoppers", "Alle stadions van onder andere de Eredivisie, Premier League en Bundesliga, met plaats en volgende thuiswedstrijd.", "Alle stadions per competitie", "Kies een competitie en zie van elke club het stadion, de plaats en de volgende thuiswedstrijd. In Weddies zelf vind je 157 competities in zestien landen."),
-            "en": ("Football grounds by league: lists for groundhoppers", "Every ground in the Premier League, Bundesliga, Eredivisie and more, with location and next home match.", "All grounds by league", "Pick a league to see each club’s ground, where it is and the next home match. The Weddies app itself covers 157 leagues across sixteen countries."),
-            "de": ("Fußballstadien nach Liga: Listen für Groundhopper", "Alle Stadien der Bundesliga, Premier League, Eredivisie und weiterer Ligen mit Ort und nächstem Heimspiel.", "Alle Stadien nach Liga", "Wähle eine Liga und sieh zu jedem Verein Stadion, Ort und nächstes Heimspiel. In der Weddies-App findest du 157 Ligen in sechzehn Ländern."),
+            "nl": ("Voetbalstadions per competitie: lijsten voor groundhoppers", "Alle stadions van onder andere de Eredivisie, Premier League en Bundesliga, met plaats en volgende thuiswedstrijd.", "Stadions per competitie", "Kies een competitie en zie van elke club het stadion, de plaats en de volgende thuiswedstrijd. Dit is een selectie: alle 157 competities staan in de app."),
+            "en": ("Football grounds by league: lists for groundhoppers", "Every ground in the Premier League, Bundesliga, Eredivisie and more, with location and next home match.", "Grounds by league", "Pick a league to see each club’s ground, where it is and the next home match. This is a selection: all 157 leagues are in the app."),
+            "de": ("Fußballstadien nach Liga: Listen für Groundhopper", "Alle Stadien der Bundesliga, Premier League, Eredivisie und weiterer Ligen mit Ort und nächstem Heimspiel.", "Stadien nach Liga", "Wähle eine Liga und sieh zu jedem Verein Stadion, Ort und nächstes Heimspiel. Das ist eine Auswahl: Alle 157 Ligen findest du in der App."),
         }[taal]
         schrijf(taal, {t: PAD[t]["std"] for t in TALEN}, titel, oms, h1, intro, overzicht(taal), None, kaartbeeld(taal, None, "Europa" if taal != "en" else "Europe"))
 
@@ -436,7 +449,7 @@ def vaste_paginas():
 <h2>Hoe houd je je grounds bij?</h2>
 <p>Dat kan in een schrift, een spreadsheet of een app. <a href="{op}">Weddies</a> is een gratis groundhopping-app voor iPhone: je ziet wedstrijden in de buurt op een kaart, legt je bezoek met één tik vast en ziet je voortgang per competitie.</p>
 <h2>Lees ook</h2>
-<ul><li><a href="{op}stadions/">Alle stadions per competitie</a></li><li><a href="{op}overstappen">Overstappen van Futbology naar Weddies</a></li></ul>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="De kaart van Weddies met wedstrijden in Londen"></div>')
+<ul><li><a href="{op}stadions/">Stadions per competitie</a></li><li><a href="{op}overstappen">Overstappen van Futbology naar Weddies</a></li></ul>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="De kaart van Weddies met wedstrijden in Londen"></div>')
     schrijf("en", hop, "What is groundhopping? A beginner’s guide", "Groundhopping means watching football at as many different grounds as you can. Find out what counts as a ground and how to get started.",
             "What is groundhopping?", "Groundhopping is the hobby of watching matches at as many different grounds as possible, and keeping track of where you’ve been.", """
 <h2>What counts as a ground?</h2>
@@ -453,7 +466,7 @@ def vaste_paginas():
 <h2>How do you keep track?</h2>
 <p>Use a notebook, a spreadsheet or an app. <a href="{op}en/">Weddies</a> is a free groundhopping app for iPhone: see matches near you on a map, log a visit in one tap and follow your progress through each league.</p>
 <h2>Read next</h2>
-<ul><li><a href="{op}en/grounds/">All grounds by league</a></li><li><a href="{op}en/switch-from-futbology">Switching from Futbology to Weddies</a></li></ul>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="The Weddies map with matches in London"></div>')
+<ul><li><a href="{op}en/grounds/">Grounds by league</a></li><li><a href="{op}en/switch-from-futbology">Switching from Futbology to Weddies</a></li></ul>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="The Weddies map with matches in London"></div>')
     schrijf("de", hop, "Was ist Groundhopping? Erklärung und Tipps", "Groundhopping heißt, Fußball in möglichst vielen Stadien zu sehen. Was als Ground zählt und wie du anfängst.",
             "Was ist Groundhopping?", "Beim Groundhopping besuchst du Spiele in möglichst vielen verschiedenen Stadien und hältst fest, wo du schon warst.", """
 <h2>Was ist ein Ground?</h2>
@@ -470,7 +483,7 @@ def vaste_paginas():
 <h2>Wie hältst du deine Grounds fest?</h2>
 <p>Im Notizbuch, in einer Tabelle oder in einer App. <a href="{op}de/">Weddies</a> ist eine kostenlose Groundhopping-App fürs iPhone: Du siehst Spiele in deiner Nähe auf einer Karte, trägst deinen Besuch mit einem Tipp ein und verfolgst deinen Fortschritt pro Liga.</p>
 <h2>Weiterlesen</h2>
-<ul><li><a href="{op}de/stadien/">Alle Stadien nach Liga</a></li><li><a href="{op}de/wechsel-von-futbology">Von Futbology zu Weddies wechseln</a></li></ul>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="Die Weddies-Karte mit Spielen in London"></div>')
+<ul><li><a href="{op}de/stadien/">Stadien nach Liga</a></li><li><a href="{op}de/wechsel-von-futbology">Von Futbology zu Weddies wechseln</a></li></ul>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="Die Weddies-Karte mit Spielen in London"></div>')
 
     schrijf("nl", over, "Overstappen van Futbology naar Weddies", "Neem je bezochte wedstrijden mee van Futbology naar Weddies met een CSV-bestand. Zo werkt het, en dit zijn de verschillen.",
             "Van Futbology naar Weddies", "Je hoeft niet opnieuw te beginnen. Exporteer je wedstrijden uit Futbology als CSV-bestand en haal ze binnen in Weddies.", """

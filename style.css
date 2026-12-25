@@ -938,3 +938,27 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
 .knop-store.pil { padding: 12px 28px; }
 .pag-koptekst { min-width: 0; }
 @media (max-width: 900px) { .pag-kop .met-beeld { grid-template-columns: minmax(0, 1fr); } }
+
+/* Selectie op de site, alles in de app */
+.app-melding { display: flex; align-items: center; justify-content: space-between; gap: 20px 40px; padding: 28px 32px; border-radius: var(--hoek); background: linear-gradient(rgba(26, 63, 42, .35), rgba(26, 63, 42, .35)), url("img/straten.svg") center / 900px auto, var(--kaartgroen); }
+.app-melding h2 { margin: 0 0 6px; font-size: 22px; }
+.app-melding p { margin: 0; color: rgba(249, 245, 235, .82); font-size: 16px; }
+.app-melding .pil { flex: none; }
+.pag-in + .landen-raster { margin-top: 48px; }
+
+/* Android-wachtlijst */
+.android { background: var(--zwart); padding: 112px 16px 0; scroll-margin-top: 0; }
+.android-in { max-width: 1120px; margin: 0 auto; padding: 48px 56px; border-radius: 36px; background: var(--lijstkaart); display: grid; grid-template-columns: 1.3fr 1fr; gap: 32px 64px; align-items: center; }
+.android h2 { font-size: clamp(28px, 3.4vw, 38px); margin: 0 0 12px; }
+.android p { margin: 0; color: rgba(249, 245, 235, .8); }
+.android-actie { text-align: center; }
+.android-actie .pil { width: 100%; }
+.android .aanmelden { margin: 0; max-width: none; }
+.android .aanmelden input, .android .aanmelden button { border-radius: 999px; }
+.android .aanmelden-klein { margin-top: 12px; font-size: 14px; }
+a.knop-play:hover { background: rgba(249, 245, 235, .2); }
+@media (max-width: 900px) {
+  .android { padding-top: 80px; }
+  .android-in { grid-template-columns: 1fr; padding: 32px 26px; }
+}
+@media (max-width: 640px) { .app-melding { flex-direction: column; align-items: stretch; padding: 24px 22px; } }

@@ -5,6 +5,7 @@ Draai dit na elke wijziging in index.html:  python3 scripts/maak-talen.py
 Zo staat de vertaalde tekst echt in de HTML, ook voor zoekmachines en AI-crawlers die geen JavaScript draaien.
 """
 import html, json, re
+from urllib.parse import quote
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -67,6 +68,7 @@ def maak(taal):
         s = s.replace(f'<a href="{x}/" hreflang', f'<a href="../{x}/" hreflang')
     s = s.replace(f'data-kies="{taal}"', f'data-kies="{taal}" aria-current="true"', 1)
     s = re.sub(r'href="[^"]*" data-pad="(\w+)"', lambda m: f'href="../{paden[m.group(1)]}" data-pad="{m.group(1)}"', s)
+    s = re.sub(r'subject=Android-wachtlijst%20\(nl\)&amp;body=[^"]*', lambda m: f'subject=Android-wachtlijst%20({taal})&amp;body={quote(t["and_mail"])}', s)
     s += script
     s = re.sub(r'\b(src|href|data-bron)="((?:img/|style\.css|\w+\.js\?|support"|privacy"|regels"))', r'\1="../\2', s)
     s = s.replace("<!doctype html>", "<!doctype html>\n<!-- Gemaakt door scripts/maak-talen.py uit index.html. Niet met de hand wijzigen. -->", 1)
