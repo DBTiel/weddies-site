@@ -4,7 +4,7 @@
 Draai dit na elke wijziging in index.html:  python3 scripts/maak-talen.py
 Zo staat de vertaalde tekst echt in de HTML, ook voor zoekmachines en AI-crawlers die geen JavaScript draaien.
 """
-import html, json, re
+import base64, hashlib, html, json, re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -95,6 +95,26 @@ def sitemap():
         'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(regels) + "\n</urlset>\n", encoding="utf-8")
 
 
+def beveilig():
+    """Zet in elke pagina een Content Security Policy: alleen eigen bestanden, de wedstrijddata en FormSubmit.
+
+    Scripts in de pagina zelf mogen alleen draaien als hun vingerafdruk (hash) in de policy staat. Verandert zo'n script,
+    dan moet dit opnieuw draaien, anders weigert de browser het."""
+    for f in sorted(ROOT.rglob("*.html")):
+        s = oud = f.read_text(encoding="utf-8")
+        s = re.sub(r'<meta http-equiv="Content-Security-Policy"[^>]*>\n', "", s)
+        scripts = re.findall(r"<script>(.*?)</script>", s, re.S)
+        hashes = " ".join(dict.fromkeys(
+            "'sha256-" + base64.b64encode(hashlib.sha256(x.encode()).digest()).decode() + "'" for x in scripts))
+        policy = ("default-src 'self'; script-src 'self' " + hashes + "; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
+                  "connect-src 'self' https://kithaversweddies.github.io https://formsubmit.co; "
+                  "form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'")
+        s = s.replace('<meta charset="utf-8">\n', f'<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="{policy}">\n', 1)
+        if s != oud:
+            f.write_text(s, encoding="utf-8")
+
+
 for taal in LOCALE:
     maak(taal)
 sitemap()
+beveilig()
