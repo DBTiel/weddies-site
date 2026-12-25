@@ -6,6 +6,8 @@ https://dbtiel.github.io/weddies-site/. Komt het domein weddiesapp.com erbij: be
 terugzetten en bij Pages het eigen domein invullen.
 
 - `index.html` voorpagina. Zodra de app in de App Store staat: vul `APP_STORE_URL` in, dan wordt de knop klikbaar.
+- `en/index.html`, `de/index.html`, `sitemap.xml` worden gemaakt uit `index.html`: draai `python3 scripts/maak-talen.py`
+  na elke wijziging in `index.html` of de voettekst in `taal.js`, en commit het resultaat. Zo heeft elke taal een eigen adres voor Google.
 - `privacy.html`, `support.html` drie talen; bij verschil geldt de Nederlandse tekst.
 - `vriend.html` uitnodiging voor vrienden (`/vriend?u=<gebruikersnaam>` opent `weddies://vriend?u=…`).
 - `beweging.js` meebewegende banner, blokken die verschijnen, band met competities (respecteert "beperk beweging").

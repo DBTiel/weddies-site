@@ -87,7 +87,7 @@
     var lijst = (window.SCHERMEN || {})[taal] || [];
     document.querySelectorAll("img[data-scherm]").forEach(function (img) {
       var naam = img.getAttribute("data-scherm");
-      var bron = "img/" + (lijst.indexOf(naam) >= 0 ? taal : "en") + "-" + naam + ".webp";
+      var bron = (window.BASIS || "") + "img/" + (lijst.indexOf(naam) >= 0 ? taal : "en") + "-" + naam + ".webp";
       if (img.getAttribute("src") !== bron) img.setAttribute("src", bron);
     });
     // aantallen per land in de stadionkaart
