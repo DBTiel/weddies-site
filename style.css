@@ -1057,3 +1057,4 @@ a.knop-play:hover { background: rgba(249, 245, 235, .2); }
 .kopbalk.vast { background: var(--zwart); }
 @media (max-width: 760px) { .downloadbalk { background: #262928; } }
 @media (max-width: 900px) { .opstelling-tekst .spelerkaart { order: 0; min-height: 132px; } }
+.voet a[href^="mailto:"] { font-size: 14px; white-space: nowrap; overflow-wrap: normal; }
