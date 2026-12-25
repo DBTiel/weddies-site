@@ -34,7 +34,7 @@
   if (t === "en" || t === "de") location.replace(t + "/" + location.hash);
 })();
 </script><!--/alleen-nl-->
-<link rel="stylesheet" href="style.css?v=31">
+<link rel="stylesheet" href="style.css?v=32">
 </head>
 <body class="voorpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
@@ -67,6 +67,10 @@
           </div>
         </div>
       </details>
+      <script>
+      // Net van taal gewisseld: menu meteen weer open, zodat de taalknop niet verdwijnt
+      try { if (sessionStorage.getItem("taalwissel")) { sessionStorage.removeItem("taalwissel"); document.querySelector(".menu").open = true; } } catch (e) {}
+      </script>
     </div>
   </div>
 </header>
@@ -680,7 +684,7 @@ document.addEventListener("taal", function (e) {
 </script>
 <script src="extra.js?v=20"></script>
 <script src="taal.js?v=27"></script>
-<script src="beweging.js?v=24"></script>
+<script src="beweging.js?v=25"></script>
 <script src="downloadbalk.js?v=2"></script>
 <script src="live.js?v=17"></script>
 </body>

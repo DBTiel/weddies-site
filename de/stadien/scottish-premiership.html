@@ -24,7 +24,7 @@
 <meta name="apple-itunes-app" content="app-id=6825059918">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://weddiesapp.com/de/stadien/scottish-premiership", "url": "https://weddiesapp.com/de/stadien/scottish-premiership", "name": "Alle Stadien: Scottish Premiership 2026/27 für Groundhopper", "description": "Alle 12 Vereine der Liga Scottish Premiership 2026/27 mit Stadion, Ort und nächstem Heimspiel. So findest du deinen nächsten Ground.", "inLanguage": "de", "isPartOf": {"@id": "https://weddiesapp.com/#website"}, "about": {"@id": "https://weddiesapp.com/#app"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Weddies", "item": "https://weddiesapp.com/de/"}, {"@type": "ListItem", "position": 2, "name": "Stadien nach Liga", "item": "https://weddiesapp.com/de/stadien/"}, {"@type": "ListItem", "position": 3, "name": "Scottish Premiership", "item": "https://weddiesapp.com/de/stadien/scottish-premiership"}]}]}</script>
 <script>document.documentElement.classList.add("js");</script>
-<link rel="stylesheet" href="../../style.css?v=31">
+<link rel="stylesheet" href="../../style.css?v=32">
 </head>
 <body class="voorpagina subpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
@@ -55,6 +55,10 @@
           </div>
         </div>
       </details>
+      <script>
+      // Net van taal gewisseld: menu meteen weer open, zodat de taalknop niet verdwijnt
+      try { if (sessionStorage.getItem("taalwissel")) { sessionStorage.removeItem("taalwissel"); document.querySelector(".menu").open = true; } } catch (e) {}
+      </script>
     </div>
   </div>
 </header>
@@ -128,7 +132,7 @@
   </div>
 </footer>
 <script src="../../taal.js?v=27"></script>
-<script src="../../beweging.js?v=24"></script>
+<script src="../../beweging.js?v=25"></script>
 <script src="../../downloadbalk.js?v=2"></script>
 </body>
 </html>
