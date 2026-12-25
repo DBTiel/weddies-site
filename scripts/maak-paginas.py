@@ -71,13 +71,13 @@ PAD = {
     "de": {"thuis": "de/", "hop": "de/groundhopping", "over": "de/wechsel-von-futbology", "std": "de/stadien/"},
 }
 T = {
-    "nl": dict(eerst="Eerstvolgende wedstrijd", kaartknop="Bekijk op de kaart in Weddies", tegen="tegen", straks="Daarna", kaart="Stippenkaart van alle stadions in Weddies in", stip="Elke stip is een stadion in Weddies", clubs="clubs", app_kop="Vink ze af in de app", app_tekst="Leg elk bezoek vast in Weddies en zie per competitie hoeveel stadions je nog moet.", app_alt="Het paspoort in Weddies met bezochte stadions op de kaart", club="Club", stadion="Stadion", plaats="Plaats", volgende="Volgende thuiswedstrijd", geen="nog niet bekend", komend="Eerstvolgende wedstrijden",
+    "nl": dict(eerst="Eerstvolgende wedstrijd", kaartknop="Bekijk op de kaart in Weddies", tegen="tegen", straks="Daarna", kaart="Stippenkaart van alle stadions in Weddies in", stip="Elke stip is een stadion in Weddies", clubs="clubs", app_kop="Vink ze af in de app", app_kop2="Begin je eigen logboek", app_tekst="Leg elk bezoek vast in Weddies en zie per competitie hoeveel stadions je nog moet.", app_alt="Het paspoort in Weddies met bezochte stadions op de kaart", club="Club", stadion="Stadion", plaats="Plaats", volgende="Volgende thuiswedstrijd", geen="nog niet bekend", komend="Eerstvolgende wedstrijden",
                knop="Download Weddies gratis", tijden="Tijden zijn lokale tijd bij het stadion en kunnen nog wijzigen.", bij="Bijgewerkt op", meer="Meer competities",
                alle="Alle stadions per competitie", ook="Lees ook"),
-    "en": dict(eerst="Next match", kaartknop="See it on the map in Weddies", tegen="v", straks="Coming up", kaart="Dot map of every ground in Weddies in", stip="Every dot is a ground in Weddies", clubs="clubs", app_kop="Tick them off in the app", app_tekst="Log every visit in Weddies and see how many grounds you have left in each league.", app_alt="The Weddies passport with visited grounds on the map", club="Club", stadion="Ground", plaats="Town or city", volgende="Next home match", geen="to be confirmed", komend="Next matches",
+    "en": dict(eerst="Next match", kaartknop="See it on the map in Weddies", tegen="v", straks="Coming up", kaart="Dot map of every ground in Weddies in", stip="Every dot is a ground in Weddies", clubs="clubs", app_kop="Tick them off in the app", app_kop2="Start your own logbook", app_tekst="Log every visit in Weddies and see how many grounds you have left in each league.", app_alt="The Weddies passport with visited grounds on the map", club="Club", stadion="Ground", plaats="Town or city", volgende="Next home match", geen="to be confirmed", komend="Next matches",
                knop="Download Weddies for free", tijden="Times are local to the ground and may still change.", bij="Updated on", meer="More leagues",
                alle="All grounds by league", ook="Read next"),
-    "de": dict(eerst="Nächstes Spiel", kaartknop="In Weddies auf der Karte ansehen", tegen="gegen", straks="Danach", kaart="Punktekarte aller Stadien in Weddies in", stip="Jeder Punkt ist ein Stadion in Weddies", clubs="Vereine", app_kop="Hake sie in der App ab", app_tekst="Trage jeden Besuch in Weddies ein und sieh pro Liga, wie viele Stadien dir noch fehlen.", app_alt="Der Weddies-Pass mit besuchten Stadien auf der Karte", club="Verein", stadion="Stadion", plaats="Ort", volgende="Nächstes Heimspiel", geen="noch nicht bekannt", komend="Nächste Spiele",
+    "de": dict(eerst="Nächstes Spiel", kaartknop="In Weddies auf der Karte ansehen", tegen="gegen", straks="Danach", kaart="Punktekarte aller Stadien in Weddies in", stip="Jeder Punkt ist ein Stadion in Weddies", clubs="Vereine", app_kop="Hake sie in der App ab", app_kop2="Starte dein eigenes Logbuch", app_tekst="Trage jeden Besuch in Weddies ein und sieh pro Liga, wie viele Stadien dir noch fehlen.", app_alt="Der Weddies-Pass mit besuchten Stadien auf der Karte", club="Verein", stadion="Stadion", plaats="Ort", volgende="Nächstes Heimspiel", geen="noch nicht bekannt", komend="Nächste Spiele",
                knop="Weddies kostenlos laden", tijden="Alle Zeiten sind Ortszeiten am Stadion und können sich noch ändern.", bij="Aktualisiert am", meer="Weitere Ligen",
                alle="Alle Stadien nach Liga", ook="Weiterlesen"),
 }
@@ -249,7 +249,7 @@ def schrijf(taal, paden, titel, omschrijving, h1, intro, inhoud, kruimel=None, b
 {inhoud.replace("{op}", op)}
 <section class="pag-app"><div class="pag-in"><div class="app-kaart">
   <div>
-    <h2>{T[taal]["app_kop"]}</h2>
+    <h2>{T[taal]["app_kop" if kruimel else "app_kop2"]}</h2>
     <p>{T[taal]["app_tekst"]}</p>
     <a class="knop-store pil" href="{STORE}">{T[taal]["knop"]}</a>
   </div>
@@ -282,7 +282,7 @@ def lijst(clubs, taal, land):
         else:
             straks = f'<span class="straks"><span class="tegen">{t["geen"]}</span></span>'
         uit.append(f'<li>{logo(c.get("id"), c["club"])}<span class="wat"><strong>{esc(c["stadion"])}</strong><span>{esc(c["club"])}</span>'
-                   f'<small>{esc(plaats(c, taal))}</small></span>{straks}</li>')
+                   + (f'<small>{esc(plaats(c, taal))}</small>' if plaats(c, taal) not in c["club"] else "") + f'</span>{straks}</li>')
     return '<ul class="lijst grounds">' + "\n".join(uit) + "</ul>"
 
 
@@ -311,7 +311,7 @@ def kaartbeeld(taal, land, naam):
     groep = re.search(rf'<g class="land land-{land}">(.*?)</g>', bron, re.S).group(1) if land else bron
     punten = [(float(x), float(y)) for x, y in re.findall(r'cx="([\d.]+)" cy="([\d.]+)"', groep)]
     xs, ys = zip(*punten)
-    straal = max(max(xs) - min(xs), max(ys) - min(ys)) / (150 if land is None else 85)
+    straal = max(max(xs) - min(xs), max(ys) - min(ys)) / (260 if land is None else 85)
     m = straal * 2
     b, h = max(xs) - min(xs) + 2 * m, max(ys) - min(ys) + 2 * m
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="{min(xs) - m:.1f} {min(ys) - m:.1f} {b:.1f} {h:.1f}" width="{b * 4:.0f}" height="{h * 4:.0f}" fill="#6BCC99">'

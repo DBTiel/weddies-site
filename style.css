@@ -933,3 +933,8 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
   .downloadbalk { border: 0; border-radius: 999px; padding: 8px 8px 8px 24px; background: rgba(26, 28, 27, .97); }
   .downloadbalk a { border-radius: 999px; }
 }
+.kenmerken .blok-kaart, .kenmerken .blok-story { background-color: var(--kaartgroen); }
+.wedstrijdkaart { box-shadow: inset 0 0 0 1px rgba(249, 245, 235, .14); }
+.knop-store.pil { padding: 12px 28px; }
+.pag-koptekst { min-width: 0; }
+@media (max-width: 900px) { .pag-kop .met-beeld { grid-template-columns: minmax(0, 1fr); } }
