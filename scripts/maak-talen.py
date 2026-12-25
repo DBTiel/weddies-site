@@ -1,0 +1,87 @@
+#!/usr/bin/env python3
+"""Maakt en/index.html en de/index.html uit index.html, en sitemap.xml.
+
+Draai dit na elke wijziging in index.html:  python3 scripts/maak-talen.py
+Zo staat de vertaalde tekst echt in de HTML, ook voor zoekmachines en AI-crawlers die geen JavaScript draaien.
+"""
+import html, json, re
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SITE = "https://weddiesapp.com/"
+LOCALE = {"en": "en_GB", "de": "de_DE"}
+
+bron = (ROOT / "index.html").read_text(encoding="utf-8")
+teksten = json.loads(re.search(r"window\.TEKSTEN = (\{.*?\n\});", bron, re.S).group(1))
+gedeeld_js = (ROOT / "taal.js").read_text(encoding="utf-8")
+
+
+def gedeeld(taal):
+    """De voettekst uit GEDEELD in taal.js."""
+    blok = re.search(r"\n    %s: \{(.*?)\}" % taal, gedeeld_js, re.S).group(1)
+    return dict(re.findall(r'(\w+): "([^"]*)"', blok))
+
+
+def vervang(patroon, nieuw, s):
+    s, n = re.subn(patroon, lambda m: m.group(1) + nieuw + m.group(2), s, flags=re.S)
+    assert n, f"Niet gevonden in index.html: {patroon}"
+    return s
+
+
+def maak(taal):
+    t = {**gedeeld(taal), **teksten[taal]}
+    esc = lambda v: html.escape(v, quote=False)
+    attr = lambda v: html.escape(v)
+    hoofd, script = bron.split("<script>\n// Zodra Weddies", 1)
+    script = '<script>\nvar BASIS = "../";\n// Zodra Weddies' + script
+    s = re.sub(r"<!--alleen-nl-->.*?<!--/alleen-nl-->\n?", "", hoofd, flags=re.S)
+
+    def tekst(m):
+        assert m.group(3) in t, f"Vertaling ontbreekt ({taal}): {m.group(3)}"
+        return m.group(1) + esc(t[m.group(3)]) + m.group(5)
+    s = re.sub(r'(<(\w+)\b[^>]*\bdata-t="(\w+)"[^>]*>)([^<]*)(</\2>)', tekst, s)
+    s = re.sub(r'data-t-alt="(\w+)" alt="[^"]*"', lambda m: f'data-t-alt="{m.group(1)}" alt="{attr(t[m.group(1)])}"', s)
+
+    url = SITE + taal + "/"
+    s = s.replace('<html lang="nl"', f'<html lang="{taal}"', 1)
+    s = vervang(r"(<title>).*?(</title>)", esc(t["titel"]), s)
+    for naam, waarde in [('name="description"', t["omschrijving"]), ('property="og:title"', t["titel"]),
+                         ('property="og:description"', t["omschrijving"]), ('property="og:url"', url),
+                         ('property="og:locale"', LOCALE[taal])]:
+        s = vervang(r'(<meta %s content=")[^"]*(")' % naam, attr(waarde), s)
+    s = vervang(r'(<link rel="canonical" href=")[^"]*(")', url, s)
+
+    def ld(m):
+        d = json.loads(m.group(1))
+        for x in d["@graph"]:
+            if x["@type"] == "MobileApplication":
+                x["description"] = t["omschrijving"]
+        return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>"
+    s = re.sub(r'<script type="application/ld\+json">(.*?)</script>', ld, s, flags=re.S)
+
+    # Taalkeuze en paden (deze pagina staat een map dieper)
+    s = s.replace(' aria-current="true"', "", 1)
+    s = s.replace('<a href="./" hreflang="nl"', '<a href="../" hreflang="nl"')
+    for x in LOCALE:
+        s = s.replace(f'<a href="{x}/" hreflang', f'<a href="../{x}/" hreflang')
+    s = s.replace(f'data-kies="{taal}"', f'data-kies="{taal}" aria-current="true"', 1)
+    s += script
+    s = re.sub(r'\b(src|href|data-bron)="((?:img/|style\.css|\w+\.js\?|support"|privacy"|regels"))', r'\1="../\2', s)
+    s = s.replace("<!doctype html>", "<!doctype html>\n<!-- Gemaakt door scripts/maak-talen.py uit index.html. Niet met de hand wijzigen. -->", 1)
+    (ROOT / taal).mkdir(exist_ok=True)
+    (ROOT / taal / "index.html").write_text(s, encoding="utf-8")
+
+
+def sitemap():
+    talen = [("nl", ""), ("en", "en/"), ("de", "de/"), ("x-default", "en/")]
+    alt = "".join(f'\n    <xhtml:link rel="alternate" hreflang="{t}" href="{SITE}{p}"/>' for t, p in talen)
+    regels = [f"  <url>\n    <loc>{SITE}{p}</loc>{alt}\n  </url>" for _, p in talen[:3]]
+    regels += [f"  <url>\n    <loc>{SITE}{p}</loc>\n  </url>" for p in ("support", "privacy", "regels")]
+    (ROOT / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" '
+        'xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' + "\n".join(regels) + "\n</urlset>\n", encoding="utf-8")
+
+
+for taal in LOCALE:
+    maak(taal)
+sitemap()

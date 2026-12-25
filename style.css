@@ -59,11 +59,14 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outlin
 .merk { display: flex; align-items: center; gap: 10px; text-decoration: none; font-weight: 800; letter-spacing: .22em; font-size: 15px; white-space: nowrap; }
 .merk img { width: 34px; height: 34px; border-radius: 9px; }
 .talen { display: flex; gap: 2px; background: rgba(1, 36, 23, .55); border: 1px solid var(--rand); border-radius: 999px; padding: 3px; }
-.talen button {
+.talen button, .talen a {
   font: 600 13px/1 var(--font); letter-spacing: .06em; color: var(--zacht);
   background: none; border: 0; border-radius: 999px; padding: 7px 10px; cursor: pointer;
 }
-.talen button[aria-pressed="true"] { background: var(--creme); color: var(--groen); }
+.talen button[aria-pressed="true"], .talen a[aria-current] { background: var(--creme); color: var(--groen); }
+.talen a { text-decoration: none; display: inline-flex; align-items: center; justify-content: center; }
+.taaltip { display: table; margin: 0 0 16px; padding: 8px 16px; border: 1px solid var(--rand); border-radius: 999px; color: var(--creme); font-size: 15px; font-weight: 600; }
+.taaltip[hidden] { display: none; }
 
 /* ---------- Banner die meebeweegt (voorpagina) ---------- */
 .kopbalk {
@@ -384,7 +387,7 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
 @media (max-width: 900px) {
   .kopnav { display: none; }
   .hero-in { grid-template-columns: 1fr; gap: 24px; padding: 28px 16px 40px; text-align: center; min-height: 0; }
-  .hero-label { margin-left: auto; margin-right: auto; }
+  .hero-label, .taaltip { margin-left: auto; margin-right: auto; }
   .intro { margin-left: auto; margin-right: auto; }
   .hero .winkels { justify-content: center; }
   .toestellen { height: 520px; max-width: 420px; width: 100%; margin: 0 auto; }
@@ -418,7 +421,7 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
   .band-spoor li { font-size: 15px; }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .knop-store, .talen button, .kop-store { transition: transform .15s ease, background-color .15s ease, opacity .35s ease; }
+  .knop-store, .talen button, .talen a, .kop-store { transition: transform .15s ease, background-color .15s ease, opacity .35s ease; }
   a.knop-store:hover { transform: translateY(-1px); }
 }
 
@@ -674,7 +677,7 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
 /* ---------- Telefoon: grotere tikvlakken, logische volgorde ---------- */
 [hidden] { display: none !important; } /* ook voor elementen met een eigen display (bijv. de bèta-knop) */
 @media (max-width: 900px) {
-  .talen button { min-width: 40px; min-height: 36px; padding: 8px 10px; }
+  .talen button, .talen a { min-width: 40px; min-height: 36px; padding: 8px 10px; }
   .voet-kolom { gap: 2px; }
   .voet-kolom a { display: block; padding: 10px 0; }
   .voet-merk .merk { min-height: 44px; }

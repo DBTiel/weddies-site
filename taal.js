@@ -1,4 +1,6 @@
 // Taal kiezen voor alle pagina's van weddiesapp.com.
+// De voorpagina heeft per taal een eigen adres (/, /en/, /de/; gemaakt door scripts/maak-talen.py) en dus een vaste
+// taal: <html data-vaste-taal>. Op de andere pagina's wisselt de taal ter plekke:
 // Volgorde: ?lang=… in de link, dan de eerder gekozen taal, dan de taal van de browser, anders Engels.
 // Teksten staan per pagina in window.TEKSTEN (data-t="sleutel", data-t-alt="sleutel" voor alt-teksten),
 // lange teksten in blokken met data-lang="nl|en|de".
@@ -32,7 +34,12 @@
   function bewaard() { try { return localStorage.getItem("taal"); } catch (e) { return null; } }
   function bewaar(t) { try { localStorage.setItem("taal", t); } catch (e) {} }
 
+  var VAST = document.documentElement.hasAttribute("data-vaste-taal");
   function kies() {
+    if (VAST) return document.documentElement.lang;
+    return voorkeur();
+  }
+  function voorkeur() {
     var q = (new URLSearchParams(location.search).get("lang") || "").toLowerCase();
     if (TALEN.indexOf(q) >= 0) return q;
     var b = bewaard();
@@ -62,6 +69,11 @@
     document.querySelectorAll(".talen button").forEach(function (knop) {
       knop.setAttribute("aria-pressed", knop.getAttribute("data-kies") === taal ? "true" : "false");
     });
+    // Links naar de voorpagina: meteen de versie in deze taal
+    if (!VAST) document.querySelectorAll("a[data-thuis], a[href='./'], a[href='./#functies']").forEach(function (a) {
+      if (!a.hasAttribute("data-thuis")) a.setAttribute("data-thuis", a.getAttribute("href").slice(2));
+      a.setAttribute("href", "./" + (taal === "nl" ? "" : taal + "/") + a.getAttribute("data-thuis"));
+    });
     if (t.titel) document.title = t.titel;
     var d = document.querySelector('meta[name="description"]');
     if (d && t.omschrijving) d.setAttribute("content", t.omschrijving);
@@ -75,6 +87,20 @@
       zet(taal);
     });
   });
+
+  // Voorpagina: de talen zijn gewone links; onthoud de keuze
+  document.querySelectorAll(".talen a, #taaltip").forEach(function (a) {
+    a.addEventListener("click", function () { bewaar(a.getAttribute("data-kies")); });
+  });
+  // Voorpagina in een andere taal dan de browser: bied de juiste versie aan (niet automatisch doorsturen)
+  var tip = document.getElementById("taaltip");
+  if (VAST && tip && !bewaard()) {
+    var v = voorkeur(), link = document.querySelector('.talen a[data-kies="' + v + '"]');
+    if (v !== document.documentElement.lang && link) {
+      tip.textContent = { nl: "Bekijk deze site in het Nederlands", en: "View this site in English", de: "Diese Seite auf Deutsch ansehen" }[v];
+      tip.lang = v; tip.href = link.getAttribute("href"); tip.setAttribute("data-kies", v); tip.hidden = false;
+    }
+  }
 
   window.WeddiesTaal = {
     huidig: function () { return document.documentElement.lang; },
