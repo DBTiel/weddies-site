@@ -242,7 +242,7 @@
     {
      "club": "Den Bosch",
      "stadion": "De Vliert",
-     "plaats": "'S-Hertogenbosch",
+     "plaats": "'s-Hertogenbosch",
      "volgende": {
       "aftrap": "2027-01-08T20:00:00+01:00",
       "uit": "De Graafschap"
@@ -276,7 +276,7 @@
      }
     },
     {
-     "club": "FC OSS",
+     "club": "FC Oss",
      "stadion": "Frans Heesen Stadion",
      "plaats": "Oss",
      "volgende": {
@@ -299,7 +299,7 @@
      "plaats": "Helmond",
      "volgende": {
       "aftrap": "2027-01-15T20:00:00+01:00",
-      "uit": "FC OSS"
+      "uit": "FC Oss"
      }
     },
     {
@@ -330,7 +330,7 @@
      }
     },
     {
-     "club": "Jong PSV U21",
+     "club": "Jong PSV",
      "stadion": "De Herdgang",
      "plaats": "Eindhoven",
      "volgende": {
@@ -362,7 +362,7 @@
      "plaats": "Breda",
      "volgende": {
       "aftrap": "2027-01-18T20:00:00+01:00",
-      "uit": "Jong PSV U21"
+      "uit": "Jong PSV"
      }
     },
     {
@@ -429,7 +429,7 @@
     },
     {
      "aftrap": "2027-01-08T20:00:00+01:00",
-     "thuis": "Jong PSV U21",
+     "thuis": "Jong PSV",
      "uit": "Almere City FC",
      "stadion": "De Herdgang"
     },
@@ -447,7 +447,7 @@
     },
     {
      "aftrap": "2027-01-10T16:45:00+01:00",
-     "thuis": "FC OSS",
+     "thuis": "FC Oss",
      "uit": "Vitesse",
      "stadion": "Frans Heesen Stadion"
     }
@@ -567,7 +567,7 @@
     {
      "club": "RAAL La Louvière",
      "stadion": "Easi Arena",
-     "plaats": "La Louviere",
+     "plaats": "La Louvière",
      "volgende": {
       "aftrap": "2026-12-26T20:45:00+01:00",
       "uit": "SK Beveren"
@@ -588,11 +588,11 @@
      "plaats": "Sint-Truiden",
      "volgende": {
       "aftrap": "2027-01-17T13:30:00+01:00",
-      "uit": "Standard Liege"
+      "uit": "Standard Luik"
      }
     },
     {
-     "club": "Standard Liege",
+     "club": "Standard Luik",
      "stadion": "Maurice Dufrasnestadion",
      "plaats": "",
      "volgende": {
@@ -646,7 +646,7 @@
     },
     {
      "aftrap": "2026-12-26T20:45:00+01:00",
-     "thuis": "Standard Liege",
+     "thuis": "Standard Luik",
      "uit": "Union St. Gilloise",
      "stadion": "Stade Maurice Dufrasne"
     },
@@ -1064,7 +1064,7 @@
     {
      "club": "Stoke City",
      "stadion": "bet365 Stadium",
-     "plaats": "Stoke-On-Trent",
+     "plaats": "Stoke-on-Trent",
      "volgende": {
       "aftrap": "2026-12-26T16:00:00+01:00",
       "uit": "Wrexham"
@@ -1451,7 +1451,7 @@
    "seizoen": 2026,
    "clubs": [
     {
-     "club": "Accrington ST",
+     "club": "Accrington Stanley",
      "stadion": "The Wham Stadium",
      "plaats": "Accrington",
      "volgende": {
@@ -1588,7 +1588,7 @@
     {
      "club": "Port Vale",
      "stadion": "Vale Park",
-     "plaats": "Stoke on Trent",
+     "plaats": "Stoke-on-Trent",
      "volgende": {
       "aftrap": "2026-12-29T20:45:00+01:00",
       "uit": "Bristol Rovers"
@@ -1645,7 +1645,7 @@
      "plaats": "Birkenhead",
      "volgende": {
       "aftrap": "2026-12-26T16:00:00+01:00",
-      "uit": "Accrington ST"
+      "uit": "Accrington Stanley"
      }
     },
     {
@@ -1769,7 +1769,7 @@
     {
      "club": "Borussia Mönchengladbach",
      "stadion": "Borussia-Park",
-     "plaats": "Monchengladbach",
+     "plaats": "Mönchengladbach",
      "volgende": {
       "aftrap": "2027-01-09T18:30:00+01:00",
       "uit": "Bayern München"
@@ -2085,7 +2085,7 @@
     {
      "club": "VfL Osnabrück",
      "stadion": "Stadion an der Bremer Brücke",
-     "plaats": "Osnabruck",
+     "plaats": "Osnabrück",
      "volgende": {
       "aftrap": "2027-01-17T13:30:00+01:00",
       "uit": "SV Darmstadt 98"
@@ -2194,7 +2194,7 @@
     {
      "club": "Fortuna Düsseldorf",
      "stadion": "Merkur Spiel-Arena",
-     "plaats": "Dusseldorf",
+     "plaats": "Düsseldorf",
      "volgende": {
       "aftrap": "2027-01-23T14:00:00+01:00",
       "uit": "Waldhof Mannheim"
@@ -2248,7 +2248,7 @@
     {
      "club": "Preußen Münster",
      "stadion": "Preussenstadion",
-     "plaats": "Munster",
+     "plaats": "Münster",
      "volgende": {
       "aftrap": "2027-01-16T14:00:00+01:00",
       "uit": "Würzburger Kickers"
@@ -2329,7 +2329,7 @@
     {
      "club": "Würzburger Kickers",
      "stadion": "Flyeralarm Arena",
-     "plaats": "Wurzburger",
+     "plaats": "Würzburg",
      "volgende": {
       "aftrap": "2027-01-24T19:30:00+01:00",
       "uit": "FC Ingolstadt 04"
@@ -2414,7 +2414,7 @@
      "plaats": "Dundee",
      "volgende": {
       "aftrap": "2026-12-26T16:00:00+01:00",
-      "uit": "ST Mirren"
+      "uit": "St Mirren"
      }
     },
     {
@@ -2436,7 +2436,7 @@
      }
     },
     {
-     "club": "Heart Of Midlothian",
+     "club": "Heart of Midlothian",
      "stadion": "Tynecastle Park",
      "plaats": "Edinburgh",
      "volgende": {
@@ -2450,7 +2450,7 @@
      "plaats": "Edinburgh",
      "volgende": {
       "aftrap": "2026-12-30T20:45:00+01:00",
-      "uit": "ST Mirren"
+      "uit": "St Mirren"
      }
     },
     {
@@ -2468,7 +2468,7 @@
      "plaats": "Motherwell",
      "volgende": {
       "aftrap": "2027-01-02T16:00:00+01:00",
-      "uit": "ST Johnstone"
+      "uit": "St Johnstone"
      }
     },
     {
@@ -2481,7 +2481,7 @@
      }
     },
     {
-     "club": "ST Johnstone",
+     "club": "St Johnstone",
      "stadion": "McDiarmid Park",
      "plaats": "Perth",
      "volgende": {
@@ -2490,7 +2490,7 @@
      }
     },
     {
-     "club": "ST Mirren",
+     "club": "St Mirren",
      "stadion": "The SMISA Stadium",
      "plaats": "Paisley",
      "volgende": {
@@ -2509,7 +2509,7 @@
     {
      "aftrap": "2026-12-26T16:00:00+01:00",
      "thuis": "Dundee",
-     "uit": "ST Mirren",
+     "uit": "St Mirren",
      "stadion": "Dens Park"
     },
     {
@@ -2520,7 +2520,7 @@
     },
     {
      "aftrap": "2026-12-26T16:00:00+01:00",
-     "thuis": "ST Johnstone",
+     "thuis": "St Johnstone",
      "uit": "Aberdeen",
      "stadion": "McDiarmid Park"
     },
@@ -2532,7 +2532,7 @@
     },
     {
      "aftrap": "2026-12-27T13:00:00+01:00",
-     "thuis": "Heart Of Midlothian",
+     "thuis": "Heart of Midlothian",
      "uit": "Hibernian",
      "stadion": "Tynecastle Park"
     },
@@ -2568,16 +2568,7 @@
      "plaats": "Auxerre",
      "volgende": {
       "aftrap": "2027-01-16T20:45:00+01:00",
-      "uit": "Estac Troyes"
-     }
-    },
-    {
-     "club": "Estac Troyes",
-     "stadion": "Stade de l'Aube",
-     "plaats": "Troyes",
-     "volgende": {
-      "aftrap": "2027-01-02T21:00:00+01:00",
-      "uit": "Rennes"
+      "uit": "Troyes"
      }
     },
     {
@@ -2714,6 +2705,15 @@
       "aftrap": "2027-01-02T21:00:00+01:00",
       "uit": "Angers"
      }
+    },
+    {
+     "club": "Troyes",
+     "stadion": "Stade de l'Aube",
+     "plaats": "Troyes",
+     "volgende": {
+      "aftrap": "2027-01-02T21:00:00+01:00",
+      "uit": "Rennes"
+     }
     }
    ],
    "komend": [
@@ -2743,7 +2743,7 @@
     },
     {
      "aftrap": "2027-01-02T21:00:00+01:00",
-     "thuis": "Estac Troyes",
+     "thuis": "Troyes",
      "uit": "Rennes",
      "stadion": "Stade de l'Aube"
     },
@@ -2771,7 +2771,7 @@
    "seizoen": 2026,
    "clubs": [
     {
-     "club": "Alaves",
+     "club": "Alavés",
      "stadion": "Estadio Mendizorrotza",
      "plaats": "Vitoria-Gasteiz",
      "volgende": {
@@ -2789,7 +2789,7 @@
      }
     },
     {
-     "club": "Atletico Madrid",
+     "club": "Atlético Madrid",
      "stadion": "Metropolitano Stadium",
      "plaats": "Madrid",
      "volgende": {
@@ -2812,13 +2812,13 @@
      "plaats": "Vigo",
      "volgende": {
       "aftrap": "2027-01-03T21:00:00+01:00",
-      "uit": "Deportivo La Coruna"
+      "uit": "Deportivo La Coruña"
      }
     },
     {
-     "club": "Deportivo La Coruna",
+     "club": "Deportivo La Coruña",
      "stadion": "Estadio Municipal de Riazor",
-     "plaats": "La Coruna",
+     "plaats": "A Coruña",
      "volgende": {
       "aftrap": "2027-01-09T16:15:00+01:00",
       "uit": "Rayo Vallecano"
@@ -2836,7 +2836,7 @@
     {
      "club": "Espanyol",
      "stadion": "RCDE Stadium",
-     "plaats": "Cornella de Llobregat",
+     "plaats": "Cornellà de Llobregat",
      "volgende": {
       "aftrap": "2027-01-02T21:00:00+01:00",
       "uit": "Barcelona"
@@ -2861,9 +2861,9 @@
      }
     },
     {
-     "club": "Malaga",
+     "club": "Málaga",
      "stadion": "Estadio La Rosaleda",
-     "plaats": "Malaga",
+     "plaats": "Málaga",
      "volgende": {
       "aftrap": "2027-01-03T18:30:00+01:00",
       "uit": "Elche"
@@ -2893,7 +2893,7 @@
      "plaats": "Madrid",
      "volgende": {
       "aftrap": "2027-01-02T14:00:00+01:00",
-      "uit": "Atletico Madrid"
+      "uit": "Atlético Madrid"
      }
     },
     {
@@ -2902,7 +2902,7 @@
      "plaats": "Sevilla",
      "volgende": {
       "aftrap": "2027-01-04T21:00:00+01:00",
-      "uit": "Alaves"
+      "uit": "Alavés"
      }
     },
     {
@@ -2917,7 +2917,7 @@
     {
      "club": "Real Sociedad",
      "stadion": "Anoeta",
-     "plaats": "San Sebastian",
+     "plaats": "San Sebastián",
      "volgende": {
       "aftrap": "2027-01-02T18:30:00+01:00",
       "uit": "Osasuna"
@@ -2938,7 +2938,7 @@
      "plaats": "Valencia",
      "volgende": {
       "aftrap": "2027-01-09T18:30:00+01:00",
-      "uit": "Malaga"
+      "uit": "Málaga"
      }
     },
     {
@@ -2955,7 +2955,7 @@
     {
      "aftrap": "2027-01-02T14:00:00+01:00",
      "thuis": "Rayo Vallecano",
-     "uit": "Atletico Madrid",
+     "uit": "Atlético Madrid",
      "stadion": "Campo de Futbol de Vallecas"
     },
     {
@@ -2990,7 +2990,7 @@
     },
     {
      "aftrap": "2027-01-03T18:30:00+01:00",
-     "thuis": "Malaga",
+     "thuis": "Málaga",
      "uit": "Elche",
      "stadion": "Estadio La Rosaleda"
     },
