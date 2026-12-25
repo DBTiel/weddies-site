@@ -588,11 +588,11 @@
      "plaats": "Sint-Truiden",
      "volgende": {
       "aftrap": "2027-01-17T13:30:00+01:00",
-      "uit": "Standard Luik"
+      "uit": "Standard Liège"
      }
     },
     {
-     "club": "Standard Luik",
+     "club": "Standard Liège",
      "stadion": "Maurice Dufrasnestadion",
      "plaats": "",
      "volgende": {
@@ -646,7 +646,7 @@
     },
     {
      "aftrap": "2026-12-26T20:45:00+01:00",
-     "thuis": "Standard Luik",
+     "thuis": "Standard Liège",
      "uit": "Union St. Gilloise",
      "stadion": "Stade Maurice Dufrasne"
     },
