@@ -121,4 +121,16 @@
     });
     spoor.classList.add("loopt");
   }
+
+  // 4. Menu rechtsboven: sluit na een keuze, bij een tik ernaast en met Escape; markeert de huidige pagina
+  var menu = document.querySelector(".menu");
+  if (menu) {
+    var knop = menu.querySelector("summary");
+    menu.addEventListener("click", function (e) { if (e.target.closest("nav a")) menu.open = false; });
+    document.addEventListener("click", function (e) { if (menu.open && !menu.contains(e.target)) menu.open = false; });
+    document.addEventListener("keydown", function (e) { if (e.key === "Escape" && menu.open) { menu.open = false; knop.focus(); } });
+    menu.querySelectorAll("nav a").forEach(function (a) {
+      if (!a.hash && a.pathname.replace(/\.html$/, "") === location.pathname.replace(/\.html$|index\.html$/, "")) a.setAttribute("aria-current", "page");
+    });
+  }
 })();

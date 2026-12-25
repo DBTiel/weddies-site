@@ -10,25 +10,37 @@
 <link rel="icon" type="image/png" href="img/favicon-64.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <script>document.documentElement.classList.add("js");</script>
-<link rel="stylesheet" href="style.css?v=29">
+<link rel="stylesheet" href="style.css?v=31">
 </head>
 <body class="voorpagina subpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
 <header class="kopbalk" id="kopbalk">
   <div class="kopbalk-in">
     <a class="merk" href="./"><img src="img/logo-176.webp" alt="" width="34" height="34">WEDDIES</a>
-    <nav class="kopnav">
-      <a href="./#functies" data-t="nav_functies">Functies</a>
-      <a href="support" data-t="nav_support">Support</a>
-    </nav>
     <div class="kopbalk-rechts">
       <span class="klok" aria-hidden="true"><span class="klok-stip"></span><span class="klok-tijd">Aftrap</span></span>
-      <div class="talen" role="group" aria-label="Taal / Language / Sprache">
-        <button type="button" data-kies="nl" aria-pressed="true">NL</button>
-        <button type="button" data-kies="en" aria-pressed="false">EN</button>
-        <button type="button" data-kies="de" aria-pressed="false">DE</button>
-      </div>
       <a class="kop-store" href="https://apps.apple.com/app/weddies-groundhopping/id6825059918" data-store-kop data-t="kop_store">Download in de App Store</a>
+      <details class="menu">
+        <summary aria-label="Menu"><span class="menu-streep" aria-hidden="true"></span></summary>
+        <div class="menu-blad">
+          <nav aria-label="Menu">
+            <a href="./" data-t="m_home">Home</a>
+            <a href="./#functies" data-t="v_functies">Functies</a>
+            <a href="stadions/" data-pad="std" data-t="v_std">Stadions per competitie</a>
+            <a href="groundhopping" data-pad="hop" data-t="v_hop">Wat is groundhopping?</a>
+            <a href="overstappen" data-pad="over" data-t="v_over">Overstappen van Futbology</a>
+            <a href="./#android" data-t="m_android">Android-wachtlijst</a>
+            <a href="support" data-t="v_support">Support</a>
+            <a href="privacy" data-t="v_privacy">Privacybeleid</a>
+            <a href="regels" data-t="v_regels">Regels</a>
+          </nav>
+          <div class="talen" role="group" aria-label="Taal / Language / Sprache">
+            <button type="button" data-kies="nl" aria-pressed="true">NL</button>
+            <button type="button" data-kies="en" aria-pressed="false">EN</button>
+            <button type="button" data-kies="de" aria-pressed="false">DE</button>
+          </div>
+        </div>
+      </details>
     </div>
   </div>
 </header>
@@ -147,7 +159,7 @@ window.TEKSTEN = {
   de: { titel: "Weddies – Support", f_home: "Start", f_privacy: "Datenschutz" }
 };
 </script>
-<script src="taal.js?v=26"></script>
-<script src="beweging.js?v=23"></script>
+<script src="taal.js?v=27"></script>
+<script src="beweging.js?v=24"></script>
 </body>
 </html>
