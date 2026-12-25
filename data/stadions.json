@@ -1,0 +1,3241 @@
+{
+ "op": "2026-12-25",
+ "competities": {
+  "88": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "ADO Den Haag",
+     "stadion": "WerkTalent Stadion",
+     "plaats": "Den Haag",
+     "volgende": {
+      "aftrap": "2027-01-10T14:30:00+01:00",
+      "uit": "Telstar"
+     }
+    },
+    {
+     "club": "Ajax",
+     "stadion": "Johan Cruijff Arena",
+     "plaats": "Amsterdam",
+     "volgende": {
+      "aftrap": "2027-01-17T14:30:00+01:00",
+      "uit": "Groningen"
+     }
+    },
+    {
+     "club": "AZ Alkmaar",
+     "stadion": "AFAS Stadion",
+     "plaats": "Alkmaar",
+     "volgende": {
+      "aftrap": "2027-01-09T21:00:00+01:00",
+      "uit": "Heerenveen"
+     }
+    },
+    {
+     "club": "Cambuur",
+     "stadion": "Kooi Stadion",
+     "plaats": "Leeuwarden",
+     "volgende": {
+      "aftrap": "2027-01-17T16:45:00+01:00",
+      "uit": "Willem II"
+     }
+    },
+    {
+     "club": "Excelsior",
+     "stadion": "Stadion Woudestein",
+     "plaats": "Rotterdam",
+     "volgende": {
+      "aftrap": "2027-01-16T18:45:00+01:00",
+      "uit": "Feyenoord"
+     }
+    },
+    {
+     "club": "Feyenoord",
+     "stadion": "De Kuip",
+     "plaats": "Rotterdam",
+     "volgende": {
+      "aftrap": "2027-01-10T14:30:00+01:00",
+      "uit": "PSV Eindhoven"
+     }
+    },
+    {
+     "club": "Fortuna Sittard",
+     "stadion": "Fortuna Sittard Stadion",
+     "plaats": "Sittard",
+     "volgende": {
+      "aftrap": "2027-01-16T21:00:00+01:00",
+      "uit": "PSV Eindhoven"
+     }
+    },
+    {
+     "club": "Go Ahead Eagles",
+     "stadion": "De Adelaarshorst",
+     "plaats": "Deventer",
+     "volgende": {
+      "aftrap": "2027-01-17T14:30:00+01:00",
+      "uit": "AZ Alkmaar"
+     }
+    },
+    {
+     "club": "Groningen",
+     "stadion": "Euroborg",
+     "plaats": "Groningen",
+     "volgende": {
+      "aftrap": "2027-01-10T16:45:00+01:00",
+      "uit": "Go Ahead Eagles"
+     }
+    },
+    {
+     "club": "Heerenveen",
+     "stadion": "Abe Lenstra Stadion",
+     "plaats": "Heerenveen",
+     "volgende": {
+      "aftrap": "2027-01-15T20:00:00+01:00",
+      "uit": "Sparta Rotterdam"
+     }
+    },
+    {
+     "club": "NEC Nijmegen",
+     "stadion": "Goffertstadion",
+     "plaats": "Nijmegen",
+     "volgende": {
+      "aftrap": "2027-01-10T12:15:00+01:00",
+      "uit": "Cambuur"
+     }
+    },
+    {
+     "club": "PEC Zwolle",
+     "stadion": "MAC³PARK Stadion",
+     "plaats": "Zwolle",
+     "volgende": {
+      "aftrap": "2027-01-09T18:45:00+01:00",
+      "uit": "Utrecht"
+     }
+    },
+    {
+     "club": "PSV Eindhoven",
+     "stadion": "Philips Stadion",
+     "plaats": "Eindhoven",
+     "volgende": {
+      "aftrap": "2027-01-23T21:00:00+01:00",
+      "uit": "ADO Den Haag"
+     }
+    },
+    {
+     "club": "Sparta Rotterdam",
+     "stadion": "Sparta Stadion Het Kasteel",
+     "plaats": "Rotterdam",
+     "volgende": {
+      "aftrap": "2027-01-09T16:30:00+01:00",
+      "uit": "Excelsior"
+     }
+    },
+    {
+     "club": "Telstar",
+     "stadion": "BUKO Stadion",
+     "plaats": "Velsen-Zuid",
+     "volgende": {
+      "aftrap": "2027-01-16T16:30:00+01:00",
+      "uit": "NEC Nijmegen"
+     }
+    },
+    {
+     "club": "Twente",
+     "stadion": "De Grolsch Veste",
+     "plaats": "Enschede",
+     "volgende": {
+      "aftrap": "2027-01-08T20:00:00+01:00",
+      "uit": "Fortuna Sittard"
+     }
+    },
+    {
+     "club": "Utrecht",
+     "stadion": "Stadion Galgenwaard",
+     "plaats": "Utrecht",
+     "volgende": {
+      "aftrap": "2027-01-17T12:15:00+01:00",
+      "uit": "Twente"
+     }
+    },
+    {
+     "club": "Willem II",
+     "stadion": "Koning Willem II Stadion",
+     "plaats": "Tilburg",
+     "volgende": {
+      "aftrap": "2027-01-09T20:00:00+01:00",
+      "uit": "Ajax"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2027-01-08T20:00:00+01:00",
+     "thuis": "Twente",
+     "uit": "Fortuna Sittard",
+     "stadion": "De Grolsch Veste"
+    },
+    {
+     "aftrap": "2027-01-09T16:30:00+01:00",
+     "thuis": "Sparta Rotterdam",
+     "uit": "Excelsior",
+     "stadion": "Sparta Stadion Het Kasteel"
+    },
+    {
+     "aftrap": "2027-01-09T18:45:00+01:00",
+     "thuis": "PEC Zwolle",
+     "uit": "Utrecht",
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-09T20:00:00+01:00",
+     "thuis": "Willem II",
+     "uit": "Ajax",
+     "stadion": "Koning Willem II Stadion"
+    },
+    {
+     "aftrap": "2027-01-09T21:00:00+01:00",
+     "thuis": "AZ Alkmaar",
+     "uit": "Heerenveen",
+     "stadion": "AFAS Stadion"
+    },
+    {
+     "aftrap": "2027-01-10T12:15:00+01:00",
+     "thuis": "NEC Nijmegen",
+     "uit": "Cambuur",
+     "stadion": "Goffertstadion"
+    },
+    {
+     "aftrap": "2027-01-10T14:30:00+01:00",
+     "thuis": "ADO Den Haag",
+     "uit": "Telstar",
+     "stadion": "WerkTalent Stadion"
+    },
+    {
+     "aftrap": "2027-01-10T14:30:00+01:00",
+     "thuis": "Feyenoord",
+     "uit": "PSV Eindhoven",
+     "stadion": "De Kuip"
+    }
+   ]
+  },
+  "89": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "Almere City FC",
+     "stadion": "Yanmar Stadion",
+     "plaats": "Almere",
+     "volgende": {
+      "aftrap": "2027-01-16T16:30:00+01:00",
+      "uit": "Emmen"
+     }
+    },
+    {
+     "club": "De Graafschap",
+     "stadion": "De Vijverberg",
+     "plaats": "Doetinchem",
+     "volgende": {
+      "aftrap": "2027-01-16T18:45:00+01:00",
+      "uit": "FC Eindhoven"
+     }
+    },
+    {
+     "club": "Den Bosch",
+     "stadion": "De Vliert",
+     "plaats": "'S-Hertogenbosch",
+     "volgende": {
+      "aftrap": "2027-01-08T20:00:00+01:00",
+      "uit": "De Graafschap"
+     }
+    },
+    {
+     "club": "Dordrecht",
+     "stadion": "M-Scores Stadion",
+     "plaats": "Dordrecht",
+     "volgende": {
+      "aftrap": "2027-01-15T20:00:00+01:00",
+      "uit": "Jong Utrecht"
+     }
+    },
+    {
+     "club": "Emmen",
+     "stadion": "De Oude Meerdijk",
+     "plaats": "Emmen",
+     "volgende": {
+      "aftrap": "2027-01-09T16:30:00+01:00",
+      "uit": "Waalwijk"
+     }
+    },
+    {
+     "club": "FC Eindhoven",
+     "stadion": "Jan Louwers Stadion",
+     "plaats": "Eindhoven",
+     "volgende": {
+      "aftrap": "2027-01-08T20:00:00+01:00",
+      "uit": "Jong AZ"
+     }
+    },
+    {
+     "club": "FC OSS",
+     "stadion": "Frans Heesen Stadion",
+     "plaats": "Oss",
+     "volgende": {
+      "aftrap": "2027-01-10T16:45:00+01:00",
+      "uit": "Vitesse"
+     }
+    },
+    {
+     "club": "FC Volendam",
+     "stadion": "Kras Stadion",
+     "plaats": "Volendam",
+     "volgende": {
+      "aftrap": "2027-01-08T20:00:00+01:00",
+      "uit": "Helmond Sport"
+     }
+    },
+    {
+     "club": "Helmond Sport",
+     "stadion": "GS Staalwerken Stadion",
+     "plaats": "Helmond",
+     "volgende": {
+      "aftrap": "2027-01-15T20:00:00+01:00",
+      "uit": "FC OSS"
+     }
+    },
+    {
+     "club": "Heracles",
+     "stadion": "Asito Stadium",
+     "plaats": "Almelo",
+     "volgende": {
+      "aftrap": "2027-01-10T12:15:00+01:00",
+      "uit": "NAC Breda"
+     }
+    },
+    {
+     "club": "Jong Ajax",
+     "stadion": "Sportcomplex De Toekomst",
+     "plaats": "Ouder-Amstel",
+     "volgende": {
+      "aftrap": "2027-01-11T20:00:00+01:00",
+      "uit": "Dordrecht"
+     }
+    },
+    {
+     "club": "Jong AZ",
+     "stadion": "AFAS Trainingscomplex",
+     "plaats": "Wijdewormer",
+     "volgende": {
+      "aftrap": "2027-01-18T20:00:00+01:00",
+      "uit": "Heracles"
+     }
+    },
+    {
+     "club": "Jong PSV U21",
+     "stadion": "De Herdgang",
+     "plaats": "Eindhoven",
+     "volgende": {
+      "aftrap": "2027-01-08T20:00:00+01:00",
+      "uit": "Almere City FC"
+     }
+    },
+    {
+     "club": "Jong Utrecht",
+     "stadion": "Sportcomplex Zoudenbalch",
+     "plaats": "Utrecht",
+     "volgende": {
+      "aftrap": "2027-01-11T20:00:00+01:00",
+      "uit": "MVV"
+     }
+    },
+    {
+     "club": "MVV",
+     "stadion": "De Geusselt",
+     "plaats": "Maastricht",
+     "volgende": {
+      "aftrap": "2027-01-15T20:00:00+01:00",
+      "uit": "Den Bosch"
+     }
+    },
+    {
+     "club": "NAC Breda",
+     "stadion": "Rat Verlegh Stadion",
+     "plaats": "Breda",
+     "volgende": {
+      "aftrap": "2027-01-18T20:00:00+01:00",
+      "uit": "Jong PSV U21"
+     }
+    },
+    {
+     "club": "Roda",
+     "stadion": "Parkstad Limburg Stadion",
+     "plaats": "Kerkrade",
+     "volgende": {
+      "aftrap": "2027-01-08T20:00:00+01:00",
+      "uit": "VVV Venlo"
+     }
+    },
+    {
+     "club": "Vitesse",
+     "stadion": "GelreDome",
+     "plaats": "Arnhem",
+     "volgende": {
+      "aftrap": "2027-01-15T20:00:00+01:00",
+      "uit": "Jong Ajax"
+     }
+    },
+    {
+     "club": "VVV Venlo",
+     "stadion": "Seacon - De Koel",
+     "plaats": "Venlo",
+     "volgende": {
+      "aftrap": "2027-01-15T20:00:00+01:00",
+      "uit": "FC Volendam"
+     }
+    },
+    {
+     "club": "Waalwijk",
+     "stadion": "Mandemakers Stadion",
+     "plaats": "Waalwijk",
+     "volgende": {
+      "aftrap": "2027-01-15T20:00:00+01:00",
+      "uit": "Roda"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2027-01-08T20:00:00+01:00",
+     "thuis": "Den Bosch",
+     "uit": "De Graafschap",
+     "stadion": "De Vliert"
+    },
+    {
+     "aftrap": "2027-01-08T20:00:00+01:00",
+     "thuis": "FC Eindhoven",
+     "uit": "Jong AZ",
+     "stadion": "Jan Louwers Stadion"
+    },
+    {
+     "aftrap": "2027-01-08T20:00:00+01:00",
+     "thuis": "FC Volendam",
+     "uit": "Helmond Sport",
+     "stadion": "Kras Stadion"
+    },
+    {
+     "aftrap": "2027-01-08T20:00:00+01:00",
+     "thuis": "Roda",
+     "uit": "VVV Venlo",
+     "stadion": "Parkstad Limburg Stadion"
+    },
+    {
+     "aftrap": "2027-01-08T20:00:00+01:00",
+     "thuis": "Jong PSV U21",
+     "uit": "Almere City FC",
+     "stadion": "De Herdgang"
+    },
+    {
+     "aftrap": "2027-01-09T16:30:00+01:00",
+     "thuis": "Emmen",
+     "uit": "Waalwijk",
+     "stadion": "De Oude Meerdijk"
+    },
+    {
+     "aftrap": "2027-01-10T12:15:00+01:00",
+     "thuis": "Heracles",
+     "uit": "NAC Breda",
+     "stadion": "Asito Stadium"
+    },
+    {
+     "aftrap": "2027-01-10T16:45:00+01:00",
+     "thuis": "FC OSS",
+     "uit": "Vitesse",
+     "stadion": "Frans Heesen Stadion"
+    }
+   ]
+  },
+  "144": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "Anderlecht",
+     "stadion": "Lotto Park",
+     "plaats": "Anderlecht",
+     "volgende": {
+      "aftrap": "2026-12-27T13:30:00+01:00",
+      "uit": "St. Truiden"
+     }
+    },
+    {
+     "club": "Antwerp",
+     "stadion": "Bosuilstadion",
+     "plaats": "Deurne",
+     "volgende": {
+      "aftrap": "2027-01-16T20:45:00+01:00",
+      "uit": "KV Mechelen"
+     }
+    },
+    {
+     "club": "Cercle Brugge",
+     "stadion": "Jan Breydel Stadion",
+     "plaats": "Brugge",
+     "volgende": {
+      "aftrap": "2027-01-17T16:00:00+01:00",
+      "uit": "Genk"
+     }
+    },
+    {
+     "club": "Charleroi",
+     "stadion": "Stade du Pays de Charleroi",
+     "plaats": "Charleroi",
+     "volgende": {
+      "aftrap": "2027-01-17T18:30:00+01:00",
+      "uit": "Gent"
+     }
+    },
+    {
+     "club": "Club Brugge KV",
+     "stadion": "Jan Breydel Stadion",
+     "plaats": "Brugge",
+     "volgende": {
+      "aftrap": "2026-12-26T13:30:00+01:00",
+      "uit": "Charleroi"
+     }
+    },
+    {
+     "club": "Genk",
+     "stadion": "Cegeka Arena",
+     "plaats": "Genk",
+     "volgende": {
+      "aftrap": "2026-12-27T16:00:00+01:00",
+      "uit": "Lommel United"
+     }
+    },
+    {
+     "club": "Gent",
+     "stadion": "Planet Group Arena",
+     "plaats": "Gent",
+     "volgende": {
+      "aftrap": "2026-12-27T18:30:00+01:00",
+      "uit": "Antwerp"
+     }
+    },
+    {
+     "club": "Kortrijk",
+     "stadion": "Guldensporen Stadion",
+     "plaats": "Kortrijk",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Cercle Brugge"
+     }
+    },
+    {
+     "club": "KV Mechelen",
+     "stadion": "Achter de Kazerne",
+     "plaats": "Mechelen",
+     "volgende": {
+      "aftrap": "2026-12-27T19:15:00+01:00",
+      "uit": "Zulte Waregem"
+     }
+    },
+    {
+     "club": "KVC Westerlo",
+     "stadion": "Het Kuipje",
+     "plaats": "Westerlo",
+     "volgende": {
+      "aftrap": "2027-01-16T20:45:00+01:00",
+      "uit": "Kortrijk"
+     }
+    },
+    {
+     "club": "Lommel United",
+     "stadion": "Soevereinstadion",
+     "plaats": "Lommel",
+     "volgende": {
+      "aftrap": "2027-01-16T16:00:00+01:00",
+      "uit": "Anderlecht"
+     }
+    },
+    {
+     "club": "OH Leuven",
+     "stadion": "Den Dreef",
+     "plaats": "Heverlee",
+     "volgende": {
+      "aftrap": "2026-12-26T18:15:00+01:00",
+      "uit": "KVC Westerlo"
+     }
+    },
+    {
+     "club": "RAAL La Louvière",
+     "stadion": "Easi Arena",
+     "plaats": "La Louviere",
+     "volgende": {
+      "aftrap": "2026-12-26T20:45:00+01:00",
+      "uit": "SK Beveren"
+     }
+    },
+    {
+     "club": "SK Beveren",
+     "stadion": "Freethiel Stadion",
+     "plaats": "Beveren",
+     "volgende": {
+      "aftrap": "2027-01-15T20:45:00+01:00",
+      "uit": "Club Brugge KV"
+     }
+    },
+    {
+     "club": "St. Truiden",
+     "stadion": "Daio Wasabi Stayen",
+     "plaats": "Sint-Truiden",
+     "volgende": {
+      "aftrap": "2027-01-17T13:30:00+01:00",
+      "uit": "Standard Liege"
+     }
+    },
+    {
+     "club": "Standard Liege",
+     "stadion": "Maurice Dufrasnestadion",
+     "plaats": "",
+     "volgende": {
+      "aftrap": "2026-12-26T20:45:00+01:00",
+      "uit": "Union St. Gilloise"
+     }
+    },
+    {
+     "club": "Union St. Gilloise",
+     "stadion": "Stade Joseph Marien",
+     "plaats": "Brussels",
+     "volgende": {
+      "aftrap": "2027-01-16T18:15:00+01:00",
+      "uit": "RAAL La Louvière"
+     }
+    },
+    {
+     "club": "Zulte Waregem",
+     "stadion": "Elindus Arena",
+     "plaats": "Waregem",
+     "volgende": {
+      "aftrap": "2027-01-17T19:15:00+01:00",
+      "uit": "OH Leuven"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2026-12-26T13:30:00+01:00",
+     "thuis": "Club Brugge KV",
+     "uit": "Charleroi",
+     "stadion": "Jan Breydel Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Kortrijk",
+     "uit": "Cercle Brugge",
+     "stadion": "Guldensporen Stadion"
+    },
+    {
+     "aftrap": "2026-12-26T18:15:00+01:00",
+     "thuis": "OH Leuven",
+     "uit": "KVC Westerlo",
+     "stadion": "Den Dreef Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T20:45:00+01:00",
+     "thuis": "RAAL La Louvière",
+     "uit": "SK Beveren",
+     "stadion": "Easi Arena"
+    },
+    {
+     "aftrap": "2026-12-26T20:45:00+01:00",
+     "thuis": "Standard Liege",
+     "uit": "Union St. Gilloise",
+     "stadion": "Stade Maurice Dufrasne"
+    },
+    {
+     "aftrap": "2026-12-27T13:30:00+01:00",
+     "thuis": "Anderlecht",
+     "uit": "St. Truiden",
+     "stadion": "Lotto Park"
+    },
+    {
+     "aftrap": "2026-12-27T16:00:00+01:00",
+     "thuis": "Genk",
+     "uit": "Lommel United",
+     "stadion": "Cegeka Arena"
+    },
+    {
+     "aftrap": "2026-12-27T18:30:00+01:00",
+     "thuis": "Gent",
+     "uit": "Antwerp",
+     "stadion": "Planet Group Arena"
+    }
+   ]
+  },
+  "39": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "Arsenal",
+     "stadion": "Emirates Stadium",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2027-01-02T16:00:00+01:00",
+      "uit": "Ipswich"
+     }
+    },
+    {
+     "club": "Aston Villa",
+     "stadion": "Villa Park",
+     "plaats": "Birmingham",
+     "volgende": {
+      "aftrap": "2026-12-26T13:30:00+01:00",
+      "uit": "Leeds"
+     }
+    },
+    {
+     "club": "Bournemouth",
+     "stadion": "Vitality Stadium",
+     "plaats": "Bournemouth",
+     "volgende": {
+      "aftrap": "2027-01-02T18:30:00+01:00",
+      "uit": "Aston Villa"
+     }
+    },
+    {
+     "club": "Brentford",
+     "stadion": "Brentford Community Stadium",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2027-01-02T16:00:00+01:00",
+      "uit": "Crystal Palace"
+     }
+    },
+    {
+     "club": "Brighton",
+     "stadion": "Amex Stadium",
+     "plaats": "Brighton",
+     "volgende": {
+      "aftrap": "2027-01-02T13:30:00+01:00",
+      "uit": "Manchester United"
+     }
+    },
+    {
+     "club": "Chelsea",
+     "stadion": "Stamford Bridge",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2027-01-03T15:00:00+01:00",
+      "uit": "Newcastle"
+     }
+    },
+    {
+     "club": "Coventry",
+     "stadion": "Coventry Building Society Arena",
+     "plaats": "Coventry",
+     "volgende": {
+      "aftrap": "2026-12-27T15:00:00+01:00",
+      "uit": "Chelsea"
+     }
+    },
+    {
+     "club": "Crystal Palace",
+     "stadion": "Selhurst Park",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-27T20:00:00+01:00",
+      "uit": "Arsenal"
+     }
+    },
+    {
+     "club": "Everton",
+     "stadion": "Hill Dickinson Stadium",
+     "plaats": "Liverpool",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Sunderland"
+     }
+    },
+    {
+     "club": "Fulham",
+     "stadion": "Craven Cottage",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Brighton"
+     }
+    },
+    {
+     "club": "Hull City",
+     "stadion": "MKM Stadium",
+     "plaats": "Hull",
+     "volgende": {
+      "aftrap": "2026-12-26T18:30:00+01:00",
+      "uit": "Liverpool"
+     }
+    },
+    {
+     "club": "Ipswich",
+     "stadion": "Portman Road",
+     "plaats": "Ipswich",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Brentford"
+     }
+    },
+    {
+     "club": "Leeds",
+     "stadion": "Elland Road",
+     "plaats": "Leeds",
+     "volgende": {
+      "aftrap": "2027-01-01T21:00:00+01:00",
+      "uit": "Everton"
+     }
+    },
+    {
+     "club": "Liverpool",
+     "stadion": "Anfield",
+     "plaats": "Liverpool",
+     "volgende": {
+      "aftrap": "2027-01-02T16:00:00+01:00",
+      "uit": "Coventry"
+     }
+    },
+    {
+     "club": "Manchester City",
+     "stadion": "Etihad Stadium",
+     "plaats": "Manchester",
+     "volgende": {
+      "aftrap": "2027-01-03T17:30:00+01:00",
+      "uit": "Tottenham"
+     }
+    },
+    {
+     "club": "Manchester United",
+     "stadion": "Old Trafford",
+     "plaats": "Manchester",
+     "volgende": {
+      "aftrap": "2026-12-27T17:30:00+01:00",
+      "uit": "Nottingham Forest"
+     }
+    },
+    {
+     "club": "Newcastle",
+     "stadion": "St James' Park",
+     "plaats": "Newcastle",
+     "volgende": {
+      "aftrap": "2026-12-26T21:00:00+01:00",
+      "uit": "Manchester City"
+     }
+    },
+    {
+     "club": "Nottingham Forest",
+     "stadion": "City Ground",
+     "plaats": "Nottingham",
+     "volgende": {
+      "aftrap": "2027-01-02T16:00:00+01:00",
+      "uit": "Fulham"
+     }
+    },
+    {
+     "club": "Sunderland",
+     "stadion": "Stadium of Light",
+     "plaats": "Sunderland",
+     "volgende": {
+      "aftrap": "2027-01-02T16:00:00+01:00",
+      "uit": "Hull City"
+     }
+    },
+    {
+     "club": "Tottenham",
+     "stadion": "Tottenham Hotspur Stadium",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Bournemouth"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2026-12-26T13:30:00+01:00",
+     "thuis": "Aston Villa",
+     "uit": "Leeds",
+     "stadion": "Villa Park"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Everton",
+     "uit": "Sunderland",
+     "stadion": "Hill Dickinson Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Fulham",
+     "uit": "Brighton",
+     "stadion": "Craven Cottage"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Ipswich",
+     "uit": "Brentford",
+     "stadion": "Portman Road Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Tottenham",
+     "uit": "Bournemouth",
+     "stadion": "Tottenham Hotspur Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T18:30:00+01:00",
+     "thuis": "Hull City",
+     "uit": "Liverpool",
+     "stadion": "MKM Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T21:00:00+01:00",
+     "thuis": "Newcastle",
+     "uit": "Manchester City",
+     "stadion": "St James' Park"
+    },
+    {
+     "aftrap": "2026-12-27T15:00:00+01:00",
+     "thuis": "Coventry",
+     "uit": "Chelsea",
+     "stadion": "Coventry Building Society Arena"
+    }
+   ]
+  },
+  "40": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "Birmingham",
+     "stadion": "St. Andrew's Stadium",
+     "plaats": "Birmingham",
+     "volgende": {
+      "aftrap": "2026-12-29T21:00:00+01:00",
+      "uit": "Cardiff"
+     }
+    },
+    {
+     "club": "Blackburn",
+     "stadion": "Ewood Park",
+     "plaats": "Blackburn",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Birmingham"
+     }
+    },
+    {
+     "club": "Bolton",
+     "stadion": "Toughsheet Community Stadium",
+     "plaats": "Bolton",
+     "volgende": {
+      "aftrap": "2026-12-26T13:30:00+01:00",
+      "uit": "Burnley"
+     }
+    },
+    {
+     "club": "Bristol City",
+     "stadion": "Ashton Gate Stadium",
+     "plaats": "Bristol",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Stoke City"
+     }
+    },
+    {
+     "club": "Burnley",
+     "stadion": "Turf Moor",
+     "plaats": "Burnley",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Lincoln"
+     }
+    },
+    {
+     "club": "Cardiff",
+     "stadion": "Cardiff City Stadium",
+     "plaats": "Cardiff",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Millwall"
+     }
+    },
+    {
+     "club": "Charlton",
+     "stadion": "The Valley",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Southampton"
+     }
+    },
+    {
+     "club": "Derby",
+     "stadion": "Pride Park",
+     "plaats": "Derby",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Sheffield Utd"
+     }
+    },
+    {
+     "club": "Lincoln",
+     "stadion": "Sincil Bank",
+     "plaats": "Lincoln",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "West Brom"
+     }
+    },
+    {
+     "club": "Middlesbrough",
+     "stadion": "Riverside Stadium",
+     "plaats": "Middlesbrough",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Bolton"
+     }
+    },
+    {
+     "club": "Millwall",
+     "stadion": "The Den",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Portsmouth"
+     }
+    },
+    {
+     "club": "Norwich",
+     "stadion": "Carrow Road",
+     "plaats": "Norwich",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Charlton"
+     }
+    },
+    {
+     "club": "Portsmouth",
+     "stadion": "Fratton Park",
+     "plaats": "Portsmouth",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Watford"
+     }
+    },
+    {
+     "club": "Preston",
+     "stadion": "Deepdale",
+     "plaats": "Preston",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Derby"
+     }
+    },
+    {
+     "club": "QPR",
+     "stadion": "Loftus Road",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Bristol City"
+     }
+    },
+    {
+     "club": "Sheffield Utd",
+     "stadion": "Bramall Lane",
+     "plaats": "Sheffield",
+     "volgende": {
+      "aftrap": "2026-12-26T13:30:00+01:00",
+      "uit": "Middlesbrough"
+     }
+    },
+    {
+     "club": "Southampton",
+     "stadion": "St. Mary's Stadium",
+     "plaats": "Southampton",
+     "volgende": {
+      "aftrap": "2026-12-29T21:15:00+01:00",
+      "uit": "West Ham"
+     }
+    },
+    {
+     "club": "Stoke City",
+     "stadion": "bet365 Stadium",
+     "plaats": "Stoke-On-Trent",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Wrexham"
+     }
+    },
+    {
+     "club": "Swansea",
+     "stadion": "Swansea.com Stadium",
+     "plaats": "Swansea",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "QPR"
+     }
+    },
+    {
+     "club": "Watford",
+     "stadion": "Vicarage Road",
+     "plaats": "Watford",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Wolves"
+     }
+    },
+    {
+     "club": "West Brom",
+     "stadion": "The Hawthorns",
+     "plaats": "West Bromwich",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Preston"
+     }
+    },
+    {
+     "club": "West Ham",
+     "stadion": "London Stadium",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Norwich"
+     }
+    },
+    {
+     "club": "Wolves",
+     "stadion": "Molineux Stadium",
+     "plaats": "Wolverhampton",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Swansea"
+     }
+    },
+    {
+     "club": "Wrexham",
+     "stadion": "Racecourse Ground",
+     "plaats": "Wrexham",
+     "volgende": {
+      "aftrap": "2026-12-29T19:00:00+01:00",
+      "uit": "Blackburn"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2026-12-26T13:30:00+01:00",
+     "thuis": "Bolton",
+     "uit": "Burnley",
+     "stadion": "Toughsheet Community Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T13:30:00+01:00",
+     "thuis": "Sheffield Utd",
+     "uit": "Middlesbrough",
+     "stadion": "Bramall Lane"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Blackburn",
+     "uit": "Birmingham",
+     "stadion": "Ewood Park"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Cardiff",
+     "uit": "Millwall",
+     "stadion": "Cardiff City Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Charlton",
+     "uit": "Southampton",
+     "stadion": "The Valley"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Lincoln",
+     "uit": "West Brom",
+     "stadion": "Sincil Bank"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Portsmouth",
+     "uit": "Watford",
+     "stadion": "Fratton Park"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Preston",
+     "uit": "Derby",
+     "stadion": "Deepdale Stadium"
+    }
+   ]
+  },
+  "41": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "AFC Wimbledon",
+     "stadion": "The Cherry Red Records Stadium",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Luton"
+     }
+    },
+    {
+     "club": "Barnsley",
+     "stadion": "Oakwell",
+     "plaats": "Barnsley",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Burton Albion"
+     }
+    },
+    {
+     "club": "Blackpool",
+     "stadion": "Bloomfield Road",
+     "plaats": "Blackpool",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Bradford"
+     }
+    },
+    {
+     "club": "Bradford",
+     "stadion": "Valley Parade",
+     "plaats": "Bradford",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Stockport County"
+     }
+    },
+    {
+     "club": "Bromley",
+     "stadion": "Hayes Lane",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Oxford United"
+     }
+    },
+    {
+     "club": "Burton Albion",
+     "stadion": "Pirelli Stadium",
+     "plaats": "Burton upon Trent",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Sheffield Wednesday"
+     }
+    },
+    {
+     "club": "Cambridge United",
+     "stadion": "Abbey Stadium",
+     "plaats": "Cambridge",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Doncaster"
+     }
+    },
+    {
+     "club": "Doncaster",
+     "stadion": "Eco-Power Stadium",
+     "plaats": "Doncaster",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Wigan"
+     }
+    },
+    {
+     "club": "Huddersfield",
+     "stadion": "Accu Stadium",
+     "plaats": "Huddersfield",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Blackpool"
+     }
+    },
+    {
+     "club": "Leicester",
+     "stadion": "King Power Stadium",
+     "plaats": "Leicester",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "AFC Wimbledon"
+     }
+    },
+    {
+     "club": "Leyton Orient",
+     "stadion": "Brisbane Road",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Leicester"
+     }
+    },
+    {
+     "club": "Luton",
+     "stadion": "Kenilworth Road",
+     "plaats": "Luton",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Bromley"
+     }
+    },
+    {
+     "club": "Mansfield Town",
+     "stadion": "One Call Stadium",
+     "plaats": "Mansfield",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Barnsley"
+     }
+    },
+    {
+     "club": "Milton Keynes Dons",
+     "stadion": "Stadium MK",
+     "plaats": "Milton Keynes",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Leyton Orient"
+     }
+    },
+    {
+     "club": "Notts County",
+     "stadion": "Meadow Lane",
+     "plaats": "Nottingham",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Cambridge United"
+     }
+    },
+    {
+     "club": "Oxford United",
+     "stadion": "Kassam Stadium",
+     "plaats": "Oxford",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Plymouth"
+     }
+    },
+    {
+     "club": "Peterborough",
+     "stadion": "Weston Homes Stadium",
+     "plaats": "Peterborough",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Wycombe"
+     }
+    },
+    {
+     "club": "Plymouth",
+     "stadion": "Home Park",
+     "plaats": "Plymouth",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Milton Keynes Dons"
+     }
+    },
+    {
+     "club": "Reading",
+     "stadion": "Select Car Leasing Stadium",
+     "plaats": "Reading",
+     "volgende": {
+      "aftrap": "2026-12-29T21:00:00+01:00",
+      "uit": "Peterborough"
+     }
+    },
+    {
+     "club": "Sheffield Wednesday",
+     "stadion": "Hillsborough",
+     "plaats": "Sheffield",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Mansfield Town"
+     }
+    },
+    {
+     "club": "Stevenage",
+     "stadion": "Lamex Stadium",
+     "plaats": "Stevenage",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Reading"
+     }
+    },
+    {
+     "club": "Stockport County",
+     "stadion": "Edgeley Park",
+     "plaats": "Stockport",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Huddersfield"
+     }
+    },
+    {
+     "club": "Wigan",
+     "stadion": "The Brick Community Stadium",
+     "plaats": "Wigan",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Notts County"
+     }
+    },
+    {
+     "club": "Wycombe",
+     "stadion": "Adams Park",
+     "plaats": "High Wycombe",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Stevenage"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Bradford",
+     "uit": "Stockport County",
+     "stadion": "Valley Parade"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Burton Albion",
+     "uit": "Sheffield Wednesday",
+     "stadion": "Pirelli Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Doncaster",
+     "uit": "Wigan",
+     "stadion": "Keepmoat Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Huddersfield",
+     "uit": "Blackpool",
+     "stadion": "John Smith's Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Leicester",
+     "uit": "AFC Wimbledon",
+     "stadion": "King Power Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Luton",
+     "uit": "Bromley",
+     "stadion": "Kenilworth Road"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Mansfield Town",
+     "uit": "Barnsley",
+     "stadion": "Field Mill"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Milton Keynes Dons",
+     "uit": "Leyton Orient",
+     "stadion": "Stadium MK"
+    }
+   ]
+  },
+  "42": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "Accrington ST",
+     "stadion": "The Wham Stadium",
+     "plaats": "Accrington",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Rotherham"
+     }
+    },
+    {
+     "club": "Barnet",
+     "stadion": "The Hive Stadium",
+     "plaats": "London",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Colchester"
+     }
+    },
+    {
+     "club": "Bristol Rovers",
+     "stadion": "Memorial Stadium",
+     "plaats": "Bristol",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Walsall"
+     }
+    },
+    {
+     "club": "Cheltenham",
+     "stadion": "Whaddon Road",
+     "plaats": "Cheltenham",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Port Vale"
+     }
+    },
+    {
+     "club": "Chesterfield",
+     "stadion": "SMH Group Stadium",
+     "plaats": "Chesterfield",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Northampton"
+     }
+    },
+    {
+     "club": "Colchester",
+     "stadion": "Colchester Community Stadium",
+     "plaats": "Colchester",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Crawley Town"
+     }
+    },
+    {
+     "club": "Crawley Town",
+     "stadion": "The Broadfield Stadium",
+     "plaats": "Crawley",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Gillingham"
+     }
+    },
+    {
+     "club": "Crewe",
+     "stadion": "Alexandra Stadium",
+     "plaats": "Crewe",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Tranmere"
+     }
+    },
+    {
+     "club": "Exeter City",
+     "stadion": "St James Park",
+     "plaats": "Exeter",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Newport County"
+     }
+    },
+    {
+     "club": "Fleetwood Town",
+     "stadion": "Highbury Stadium",
+     "plaats": "Fleetwood",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Crewe"
+     }
+    },
+    {
+     "club": "Gillingham",
+     "stadion": "Priestfield Stadium",
+     "plaats": "Gillingham",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Barnet"
+     }
+    },
+    {
+     "club": "Grimsby",
+     "stadion": "Blundell Park",
+     "plaats": "Cleethorpes",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Oldham"
+     }
+    },
+    {
+     "club": "Newport County",
+     "stadion": "Rodney Parade",
+     "plaats": "Newport",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Shrewsbury"
+     }
+    },
+    {
+     "club": "Northampton",
+     "stadion": "Sixfields Stadium",
+     "plaats": "Northampton",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Cheltenham"
+     }
+    },
+    {
+     "club": "Oldham",
+     "stadion": "Boundary Park",
+     "plaats": "Oldham",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "York"
+     }
+    },
+    {
+     "club": "Port Vale",
+     "stadion": "Vale Park",
+     "plaats": "Stoke on Trent",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Bristol Rovers"
+     }
+    },
+    {
+     "club": "Rochdale",
+     "stadion": "Spotland Stadium",
+     "plaats": "Rochdale",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Salford City"
+     }
+    },
+    {
+     "club": "Rotherham",
+     "stadion": "Aesseal New York Stadium",
+     "plaats": "Rotherham",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Rochdale"
+     }
+    },
+    {
+     "club": "Salford City",
+     "stadion": "Peninsula Stadium",
+     "plaats": "Salford",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Grimsby"
+     }
+    },
+    {
+     "club": "Shrewsbury",
+     "stadion": "The Croud Meadow",
+     "plaats": "Shrewsbury",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Swindon Town"
+     }
+    },
+    {
+     "club": "Swindon Town",
+     "stadion": "County Ground",
+     "plaats": "Swindon",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Exeter City"
+     }
+    },
+    {
+     "club": "Tranmere",
+     "stadion": "Prenton Park",
+     "plaats": "Birkenhead",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Accrington ST"
+     }
+    },
+    {
+     "club": "Walsall",
+     "stadion": "Bescot Stadium",
+     "plaats": "Walsall",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Chesterfield"
+     }
+    },
+    {
+     "club": "York",
+     "stadion": "York Community Stadium",
+     "plaats": "York",
+     "volgende": {
+      "aftrap": "2026-12-29T20:45:00+01:00",
+      "uit": "Fleetwood Town"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Barnet",
+     "uit": "Colchester",
+     "stadion": "The Hive Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Bristol Rovers",
+     "uit": "Walsall",
+     "stadion": "Memorial Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Cheltenham",
+     "uit": "Port Vale",
+     "stadion": "Whaddon Road"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Chesterfield",
+     "uit": "Northampton",
+     "stadion": "Proact Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Crawley Town",
+     "uit": "Gillingham",
+     "stadion": "Broadfield Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Exeter City",
+     "uit": "Newport County",
+     "stadion": "St James Park"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Fleetwood Town",
+     "uit": "Crewe",
+     "stadion": "Highbury Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Oldham",
+     "uit": "York",
+     "stadion": "Boundary Park"
+    }
+   ]
+  },
+  "78": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "1. FC Köln",
+     "stadion": "RheinEnergieStadion",
+     "plaats": "Cologne",
+     "volgende": {
+      "aftrap": "2027-01-09T15:30:00+01:00",
+      "uit": "SC Freiburg"
+     }
+    },
+    {
+     "club": "1899 Hoffenheim",
+     "stadion": "PreZero Arena",
+     "plaats": "Sinsheim",
+     "volgende": {
+      "aftrap": "2027-01-09T15:30:00+01:00",
+      "uit": "SV Elversberg"
+     }
+    },
+    {
+     "club": "Bayer Leverkusen",
+     "stadion": "BayArena",
+     "plaats": "Leverkusen",
+     "volgende": {
+      "aftrap": "2027-01-17T17:30:00+01:00",
+      "uit": "FC Schalke 04"
+     }
+    },
+    {
+     "club": "Bayern München",
+     "stadion": "Allianz Arena",
+     "plaats": "Munich",
+     "volgende": {
+      "aftrap": "2027-01-13T20:30:00+01:00",
+      "uit": "Bayer Leverkusen"
+     }
+    },
+    {
+     "club": "Borussia Dortmund",
+     "stadion": "Signal Iduna Park",
+     "plaats": "Dortmund",
+     "volgende": {
+      "aftrap": "2027-01-08T20:30:00+01:00",
+      "uit": "FSV Mainz 05"
+     }
+    },
+    {
+     "club": "Borussia Mönchengladbach",
+     "stadion": "Borussia-Park",
+     "plaats": "Monchengladbach",
+     "volgende": {
+      "aftrap": "2027-01-09T18:30:00+01:00",
+      "uit": "Bayern München"
+     }
+    },
+    {
+     "club": "Eintracht Frankfurt",
+     "stadion": "Deutsche Bank Park",
+     "plaats": "Frankfurt",
+     "volgende": {
+      "aftrap": "2027-01-09T15:30:00+01:00",
+      "uit": "FC Schalke 04"
+     }
+    },
+    {
+     "club": "FC Augsburg",
+     "stadion": "WWK Arena",
+     "plaats": "Augsburg",
+     "volgende": {
+      "aftrap": "2027-01-12T20:30:00+01:00",
+      "uit": "Borussia Mönchengladbach"
+     }
+    },
+    {
+     "club": "FC Schalke 04",
+     "stadion": "Veltins Arena",
+     "plaats": "Gelsenkirchen",
+     "volgende": {
+      "aftrap": "2027-01-14T20:30:00+01:00",
+      "uit": "Werder Bremen"
+     }
+    },
+    {
+     "club": "FSV Mainz 05",
+     "stadion": "Mewa Arena",
+     "plaats": "Mainz",
+     "volgende": {
+      "aftrap": "2027-01-12T20:30:00+01:00",
+      "uit": "1899 Hoffenheim"
+     }
+    },
+    {
+     "club": "Hamburger SV",
+     "stadion": "Volksparkstadion",
+     "plaats": "Hamburg",
+     "volgende": {
+      "aftrap": "2027-01-10T17:30:00+01:00",
+      "uit": "Bayer Leverkusen"
+     }
+    },
+    {
+     "club": "RB Leipzig",
+     "stadion": "Red Bull Arena",
+     "plaats": "Leipzig",
+     "volgende": {
+      "aftrap": "2027-01-12T18:30:00+01:00",
+      "uit": "VfB Stuttgart"
+     }
+    },
+    {
+     "club": "SC Freiburg",
+     "stadion": "Europa-Park Stadion",
+     "plaats": "Freiburg",
+     "volgende": {
+      "aftrap": "2027-01-13T20:30:00+01:00",
+      "uit": "Hamburger SV"
+     }
+    },
+    {
+     "club": "SC Paderborn 07",
+     "stadion": "Home Deluxe Arena",
+     "plaats": "Paderborn",
+     "volgende": {
+      "aftrap": "2027-01-09T15:30:00+01:00",
+      "uit": "RB Leipzig"
+     }
+    },
+    {
+     "club": "SV Elversberg",
+     "stadion": "Waldstadion Kaiserlinde",
+     "plaats": "Spiesen-Elversberg",
+     "volgende": {
+      "aftrap": "2027-01-13T18:30:00+01:00",
+      "uit": "Eintracht Frankfurt"
+     }
+    },
+    {
+     "club": "Union Berlin",
+     "stadion": "An der Alten Försterei",
+     "plaats": "Berlin",
+     "volgende": {
+      "aftrap": "2027-01-13T20:30:00+01:00",
+      "uit": "SC Paderborn 07"
+     }
+    },
+    {
+     "club": "VfB Stuttgart",
+     "stadion": "MHPArena",
+     "plaats": "Stuttgart",
+     "volgende": {
+      "aftrap": "2027-01-09T15:30:00+01:00",
+      "uit": "FC Augsburg"
+     }
+    },
+    {
+     "club": "Werder Bremen",
+     "stadion": "Weserstadion",
+     "plaats": "Bremen",
+     "volgende": {
+      "aftrap": "2027-01-10T15:30:00+01:00",
+      "uit": "Union Berlin"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2027-01-08T20:30:00+01:00",
+     "thuis": "Borussia Dortmund",
+     "uit": "FSV Mainz 05",
+     "stadion": "Signal Iduna Park"
+    },
+    {
+     "aftrap": "2027-01-09T15:30:00+01:00",
+     "thuis": "VfB Stuttgart",
+     "uit": "FC Augsburg",
+     "stadion": "MHPArena"
+    },
+    {
+     "aftrap": "2027-01-09T15:30:00+01:00",
+     "thuis": "1899 Hoffenheim",
+     "uit": "SV Elversberg",
+     "stadion": "PreZero Arena"
+    },
+    {
+     "aftrap": "2027-01-09T15:30:00+01:00",
+     "thuis": "Eintracht Frankfurt",
+     "uit": "FC Schalke 04",
+     "stadion": "Deutsche Bank Park"
+    },
+    {
+     "aftrap": "2027-01-09T15:30:00+01:00",
+     "thuis": "1. FC Köln",
+     "uit": "SC Freiburg",
+     "stadion": "RheinEnergieStadion"
+    },
+    {
+     "aftrap": "2027-01-09T15:30:00+01:00",
+     "thuis": "SC Paderborn 07",
+     "uit": "RB Leipzig",
+     "stadion": "Home Deluxe Arena"
+    },
+    {
+     "aftrap": "2027-01-09T18:30:00+01:00",
+     "thuis": "Borussia Mönchengladbach",
+     "uit": "Bayern München",
+     "stadion": "Borussia-Park"
+    },
+    {
+     "aftrap": "2027-01-10T15:30:00+01:00",
+     "thuis": "Werder Bremen",
+     "uit": "Union Berlin",
+     "stadion": "Weserstadion"
+    }
+   ]
+  },
+  "79": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "1. FC Heidenheim",
+     "stadion": "Voith-Arena",
+     "plaats": "Heidenheim",
+     "volgende": {
+      "aftrap": "2027-01-31T13:30:00+01:00",
+      "uit": "Hertha BSC"
+     }
+    },
+    {
+     "club": "1. FC Kaiserslautern",
+     "stadion": "Fritz Walter Stadion",
+     "plaats": "Kaiserslautern",
+     "volgende": {
+      "aftrap": "2027-01-17T13:30:00+01:00",
+      "uit": "Energie Cottbus"
+     }
+    },
+    {
+     "club": "1. FC Magdeburg",
+     "stadion": "Avnet-Arena",
+     "plaats": "Magdeburg",
+     "volgende": {
+      "aftrap": "2027-01-16T13:00:00+01:00",
+      "uit": "1. FC Heidenheim"
+     }
+    },
+    {
+     "club": "1. FC Nürnberg",
+     "stadion": "Max-Morlock-Stadion",
+     "plaats": "Nuremberg",
+     "volgende": {
+      "aftrap": "2027-01-31T13:30:00+01:00",
+      "uit": "SpVgg Greuther Fürth"
+     }
+    },
+    {
+     "club": "Arminia Bielefeld",
+     "stadion": "Schüco-Arena",
+     "plaats": "Bielefeld",
+     "volgende": {
+      "aftrap": "2027-01-15T18:30:00+01:00",
+      "uit": "Hannover 96"
+     }
+    },
+    {
+     "club": "Dynamo Dresden",
+     "stadion": "Rudolf-Harbig-Stadion",
+     "plaats": "Dresden",
+     "volgende": {
+      "aftrap": "2027-01-17T13:30:00+01:00",
+      "uit": "VfL Wolfsburg"
+     }
+    },
+    {
+     "club": "Eintracht Braunschweig",
+     "stadion": "Eintracht-Stadion",
+     "plaats": "Braunschweig",
+     "volgende": {
+      "aftrap": "2027-01-16T13:00:00+01:00",
+      "uit": "FC St. Pauli"
+     }
+    },
+    {
+     "club": "Energie Cottbus",
+     "stadion": "LEAG Energie Stadion",
+     "plaats": "Cottbus",
+     "volgende": {
+      "aftrap": "2027-01-31T13:30:00+01:00",
+      "uit": "Arminia Bielefeld"
+     }
+    },
+    {
+     "club": "FC St. Pauli",
+     "stadion": "Millerntor-Stadion",
+     "plaats": "Hamburg",
+     "volgende": {
+      "aftrap": "2027-01-31T13:30:00+01:00",
+      "uit": "Holstein Kiel"
+     }
+    },
+    {
+     "club": "Hannover 96",
+     "stadion": "Heinz-von-Heiden-Arena",
+     "plaats": "Hannover",
+     "volgende": {
+      "aftrap": "2027-01-23T13:00:00+01:00",
+      "uit": "Energie Cottbus"
+     }
+    },
+    {
+     "club": "Hertha BSC",
+     "stadion": "Olympiastadion",
+     "plaats": "Berlin",
+     "volgende": {
+      "aftrap": "2027-01-16T20:30:00+01:00",
+      "uit": "1. FC Nürnberg"
+     }
+    },
+    {
+     "club": "Holstein Kiel",
+     "stadion": "Holstein-Stadion",
+     "plaats": "Kiel",
+     "volgende": {
+      "aftrap": "2027-01-16T13:00:00+01:00",
+      "uit": "VfL Bochum"
+     }
+    },
+    {
+     "club": "Karlsruher SC",
+     "stadion": "BBBank Wildpark",
+     "plaats": "Karlsruhe",
+     "volgende": {
+      "aftrap": "2027-01-31T13:30:00+01:00",
+      "uit": "1. FC Kaiserslautern"
+     }
+    },
+    {
+     "club": "SpVgg Greuther Fürth",
+     "stadion": "Sportpark Ronhof Thomas Sommer",
+     "plaats": "Fürth",
+     "volgende": {
+      "aftrap": "2027-01-15T18:30:00+01:00",
+      "uit": "Karlsruher SC"
+     }
+    },
+    {
+     "club": "SV Darmstadt 98",
+     "stadion": "Merck-Stadion am Bollenfalltor",
+     "plaats": "Darmstadt",
+     "volgende": {
+      "aftrap": "2027-01-31T13:30:00+01:00",
+      "uit": "Dynamo Dresden"
+     }
+    },
+    {
+     "club": "VfL Bochum",
+     "stadion": "Vonovia Ruhrstadion",
+     "plaats": "Bochum",
+     "volgende": {
+      "aftrap": "2027-01-31T13:30:00+01:00",
+      "uit": "Eintracht Braunschweig"
+     }
+    },
+    {
+     "club": "VfL Osnabrück",
+     "stadion": "Stadion an der Bremer Brücke",
+     "plaats": "Osnabruck",
+     "volgende": {
+      "aftrap": "2027-01-17T13:30:00+01:00",
+      "uit": "SV Darmstadt 98"
+     }
+    },
+    {
+     "club": "VfL Wolfsburg",
+     "stadion": "Volkswagen Arena",
+     "plaats": "Wolfsburg",
+     "volgende": {
+      "aftrap": "2027-01-31T13:30:00+01:00",
+      "uit": "Hannover 96"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2027-01-15T18:30:00+01:00",
+     "thuis": "Arminia Bielefeld",
+     "uit": "Hannover 96",
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-15T18:30:00+01:00",
+     "thuis": "SpVgg Greuther Fürth",
+     "uit": "Karlsruher SC",
+     "stadion": "Sportpark Ronhof Thomas Sommer"
+    },
+    {
+     "aftrap": "2027-01-16T13:00:00+01:00",
+     "thuis": "Eintracht Braunschweig",
+     "uit": "FC St. Pauli",
+     "stadion": "Eintracht-Stadion"
+    },
+    {
+     "aftrap": "2027-01-16T13:00:00+01:00",
+     "thuis": "Holstein Kiel",
+     "uit": "VfL Bochum",
+     "stadion": "Holstein-Stadion"
+    },
+    {
+     "aftrap": "2027-01-16T13:00:00+01:00",
+     "thuis": "1. FC Magdeburg",
+     "uit": "1. FC Heidenheim",
+     "stadion": "Avnet-Arena"
+    },
+    {
+     "aftrap": "2027-01-16T20:30:00+01:00",
+     "thuis": "Hertha BSC",
+     "uit": "1. FC Nürnberg",
+     "stadion": "Olympiastadion"
+    },
+    {
+     "aftrap": "2027-01-17T13:30:00+01:00",
+     "thuis": "1. FC Kaiserslautern",
+     "uit": "Energie Cottbus",
+     "stadion": "Fritz Walter Stadion"
+    },
+    {
+     "aftrap": "2027-01-17T13:30:00+01:00",
+     "thuis": "Dynamo Dresden",
+     "uit": "VfL Wolfsburg",
+     "stadion": "Rudolf-Harbig-Stadion"
+    }
+   ]
+  },
+  "80": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "Alemannia Aachen",
+     "stadion": "New Tivoli",
+     "plaats": "Aachen",
+     "volgende": {
+      "aftrap": "2027-01-15T19:00:00+01:00",
+      "uit": "Hoffenheim II"
+     }
+    },
+    {
+     "club": "FC Ingolstadt 04",
+     "stadion": "Audi Sportpark",
+     "plaats": "Ingolstadt",
+     "volgende": {
+      "aftrap": "2027-01-16T14:00:00+01:00",
+      "uit": "Hansa Rostock"
+     }
+    },
+    {
+     "club": "FC Saarbrücken",
+     "stadion": "Ludwigspark Stadion",
+     "plaats": "Saarbrücken",
+     "volgende": {
+      "aftrap": "2027-01-16T14:00:00+01:00",
+      "uit": "Verl"
+     }
+    },
+    {
+     "club": "FC Viktoria Köln",
+     "stadion": "Sportpark Hohenberg",
+     "plaats": "Cologne",
+     "volgende": {
+      "aftrap": "2027-01-30T14:00:00+01:00",
+      "uit": "Stuttgart II"
+     }
+    },
+    {
+     "club": "Fortuna Düsseldorf",
+     "stadion": "Merkur Spiel-Arena",
+     "plaats": "Dusseldorf",
+     "volgende": {
+      "aftrap": "2027-01-23T14:00:00+01:00",
+      "uit": "Waldhof Mannheim"
+     }
+    },
+    {
+     "club": "Fortuna Köln",
+     "stadion": "Südstadion",
+     "plaats": "Cologne",
+     "volgende": {
+      "aftrap": "2027-01-16T16:30:00+01:00",
+      "uit": "MSV Duisburg"
+     }
+    },
+    {
+     "club": "Hansa Rostock",
+     "stadion": "Ostseestadion",
+     "plaats": "Rostock",
+     "volgende": {
+      "aftrap": "2027-01-23T16:30:00+01:00",
+      "uit": "Hoffenheim II"
+     }
+    },
+    {
+     "club": "Havelse",
+     "stadion": "Heinz-von-Heiden-Arena",
+     "plaats": "Hannover",
+     "volgende": {
+      "aftrap": "2027-01-17T16:30:00+01:00",
+      "uit": "Fortuna Düsseldorf"
+     }
+    },
+    {
+     "club": "Hoffenheim II",
+     "stadion": "Dietmar-Hopp Stadion",
+     "plaats": "Sinsheim",
+     "volgende": {
+      "aftrap": "2027-01-30T14:00:00+01:00",
+      "uit": "Fortuna Düsseldorf"
+     }
+    },
+    {
+     "club": "MSV Duisburg",
+     "stadion": "Schauinsland-Reisen-Arena",
+     "plaats": "Duisburg",
+     "volgende": {
+      "aftrap": "2027-01-30T14:00:00+01:00",
+      "uit": "Verl"
+     }
+    },
+    {
+     "club": "Preußen Münster",
+     "stadion": "Preussenstadion",
+     "plaats": "Munster",
+     "volgende": {
+      "aftrap": "2027-01-16T14:00:00+01:00",
+      "uit": "Würzburger Kickers"
+     }
+    },
+    {
+     "club": "Rot-Weiß Essen",
+     "stadion": "Stadion an der Hafenstrasse",
+     "plaats": "Essen",
+     "volgende": {
+      "aftrap": "2027-01-16T14:00:00+01:00",
+      "uit": "Stuttgart II"
+     }
+    },
+    {
+     "club": "SG Sonnenhof Grossaspach",
+     "stadion": "WIRmachenDRUCK Arena",
+     "plaats": "Aspach",
+     "volgende": {
+      "aftrap": "2027-01-17T13:30:00+01:00",
+      "uit": "SSV Jahn Regensburg"
+     }
+    },
+    {
+     "club": "SSV Jahn Regensburg",
+     "stadion": "Jahnstadion Regensburg",
+     "plaats": "Regensburg",
+     "volgende": {
+      "aftrap": "2027-01-23T14:00:00+01:00",
+      "uit": "FC Viktoria Köln"
+     }
+    },
+    {
+     "club": "Stuttgart II",
+     "stadion": "WIRmachenDRUCK Arena",
+     "plaats": "Aspach",
+     "volgende": {
+      "aftrap": "2027-01-23T14:00:00+01:00",
+      "uit": "Havelse"
+     }
+    },
+    {
+     "club": "SV Meppen",
+     "stadion": "Hansch-Arena",
+     "plaats": "Meppen",
+     "volgende": {
+      "aftrap": "2027-01-24T16:30:00+01:00",
+      "uit": "MSV Duisburg"
+     }
+    },
+    {
+     "club": "SV Wehen",
+     "stadion": "BRITA-Arena",
+     "plaats": "Wiesbaden",
+     "volgende": {
+      "aftrap": "2027-01-17T19:30:00+01:00",
+      "uit": "FC Viktoria Köln"
+     }
+    },
+    {
+     "club": "Verl",
+     "stadion": "Sportclub Arena",
+     "plaats": "Verl",
+     "volgende": {
+      "aftrap": "2027-01-23T14:00:00+01:00",
+      "uit": "Alemannia Aachen"
+     }
+    },
+    {
+     "club": "Waldhof Mannheim",
+     "stadion": "Carl-Benz Stadion",
+     "plaats": "Mannheim",
+     "volgende": {
+      "aftrap": "2027-01-16T14:00:00+01:00",
+      "uit": "SV Meppen"
+     }
+    },
+    {
+     "club": "Würzburger Kickers",
+     "stadion": "Flyeralarm Arena",
+     "plaats": "Wurzburger",
+     "volgende": {
+      "aftrap": "2027-01-24T19:30:00+01:00",
+      "uit": "FC Ingolstadt 04"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2027-01-15T19:00:00+01:00",
+     "thuis": "Alemannia Aachen",
+     "uit": "Hoffenheim II",
+     "stadion": "New Tivoli"
+    },
+    {
+     "aftrap": "2027-01-16T14:00:00+01:00",
+     "thuis": "FC Ingolstadt 04",
+     "uit": "Hansa Rostock",
+     "stadion": "Audi Sportpark"
+    },
+    {
+     "aftrap": "2027-01-16T14:00:00+01:00",
+     "thuis": "Waldhof Mannheim",
+     "uit": "SV Meppen",
+     "stadion": "Carl-Benz Stadion"
+    },
+    {
+     "aftrap": "2027-01-16T14:00:00+01:00",
+     "thuis": "Preußen Münster",
+     "uit": "Würzburger Kickers",
+     "stadion": "Preussenstadion"
+    },
+    {
+     "aftrap": "2027-01-16T14:00:00+01:00",
+     "thuis": "Rot-Weiß Essen",
+     "uit": "Stuttgart II",
+     "stadion": "Stadion an der Hafenstrasse"
+    },
+    {
+     "aftrap": "2027-01-16T14:00:00+01:00",
+     "thuis": "FC Saarbrücken",
+     "uit": "Verl",
+     "stadion": "Ludwigspark Stadion"
+    },
+    {
+     "aftrap": "2027-01-16T16:30:00+01:00",
+     "thuis": "Fortuna Köln",
+     "uit": "MSV Duisburg",
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-17T13:30:00+01:00",
+     "thuis": "SG Sonnenhof Grossaspach",
+     "uit": "SSV Jahn Regensburg",
+     "stadion": "WIRmachenDRUCK Arena"
+    }
+   ]
+  },
+  "179": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "Aberdeen",
+     "stadion": "Pittodrie Stadium",
+     "plaats": "Aberdeen",
+     "volgende": {
+      "aftrap": "2026-12-30T20:45:00+01:00",
+      "uit": "Motherwell"
+     }
+    },
+    {
+     "club": "Celtic",
+     "stadion": "Celtic Park",
+     "plaats": "Glasgow",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Motherwell"
+     }
+    },
+    {
+     "club": "Dundee",
+     "stadion": "Dens Park",
+     "plaats": "Dundee",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "ST Mirren"
+     }
+    },
+    {
+     "club": "Dundee Utd",
+     "stadion": "Tannadice Park",
+     "plaats": "Dundee",
+     "volgende": {
+      "aftrap": "2026-12-30T20:45:00+01:00",
+      "uit": "Celtic"
+     }
+    },
+    {
+     "club": "Falkirk",
+     "stadion": "Falkirk Stadium",
+     "plaats": "Falkirk",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Dundee Utd"
+     }
+    },
+    {
+     "club": "Heart Of Midlothian",
+     "stadion": "Tynecastle Park",
+     "plaats": "Edinburgh",
+     "volgende": {
+      "aftrap": "2026-12-27T13:00:00+01:00",
+      "uit": "Hibernian"
+     }
+    },
+    {
+     "club": "Hibernian",
+     "stadion": "Easter Road",
+     "plaats": "Edinburgh",
+     "volgende": {
+      "aftrap": "2026-12-30T20:45:00+01:00",
+      "uit": "ST Mirren"
+     }
+    },
+    {
+     "club": "Kilmarnock",
+     "stadion": "Rugby Park",
+     "plaats": "Kilmarnock",
+     "volgende": {
+      "aftrap": "2026-12-26T18:45:00+01:00",
+      "uit": "Rangers"
+     }
+    },
+    {
+     "club": "Motherwell",
+     "stadion": "Fir Park",
+     "plaats": "Motherwell",
+     "volgende": {
+      "aftrap": "2027-01-02T16:00:00+01:00",
+      "uit": "ST Johnstone"
+     }
+    },
+    {
+     "club": "Rangers",
+     "stadion": "Ibrox Stadium",
+     "plaats": "Glasgow",
+     "volgende": {
+      "aftrap": "2026-12-30T20:45:00+01:00",
+      "uit": "Dundee"
+     }
+    },
+    {
+     "club": "ST Johnstone",
+     "stadion": "McDiarmid Park",
+     "plaats": "Perth",
+     "volgende": {
+      "aftrap": "2026-12-26T16:00:00+01:00",
+      "uit": "Aberdeen"
+     }
+    },
+    {
+     "club": "ST Mirren",
+     "stadion": "The SMISA Stadium",
+     "plaats": "Paisley",
+     "volgende": {
+      "aftrap": "2027-01-03T15:30:00+01:00",
+      "uit": "Aberdeen"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Celtic",
+     "uit": "Motherwell",
+     "stadion": "Celtic Park"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Dundee",
+     "uit": "ST Mirren",
+     "stadion": "Dens Park"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "Falkirk",
+     "uit": "Dundee Utd",
+     "stadion": "Falkirk Stadium"
+    },
+    {
+     "aftrap": "2026-12-26T16:00:00+01:00",
+     "thuis": "ST Johnstone",
+     "uit": "Aberdeen",
+     "stadion": "McDiarmid Park"
+    },
+    {
+     "aftrap": "2026-12-26T18:45:00+01:00",
+     "thuis": "Kilmarnock",
+     "uit": "Rangers",
+     "stadion": "The BBSP Stadium Rugby Park"
+    },
+    {
+     "aftrap": "2026-12-27T13:00:00+01:00",
+     "thuis": "Heart Of Midlothian",
+     "uit": "Hibernian",
+     "stadion": "Tynecastle Park"
+    },
+    {
+     "aftrap": "2026-12-30T20:45:00+01:00",
+     "thuis": "Aberdeen",
+     "uit": "Motherwell",
+     "stadion": "Pittodrie Stadium"
+    },
+    {
+     "aftrap": "2026-12-30T20:45:00+01:00",
+     "thuis": "Dundee Utd",
+     "uit": "Celtic",
+     "stadion": "Tannadice Park"
+    }
+   ]
+  },
+  "61": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "Angers",
+     "stadion": "Stade Raymond-Kopa",
+     "plaats": "Angers",
+     "volgende": {
+      "aftrap": "2027-01-16T17:15:00+01:00",
+      "uit": "Paris Saint Germain"
+     }
+    },
+    {
+     "club": "Auxerre",
+     "stadion": "Stade de l'Abbé-Deschamps",
+     "plaats": "Auxerre",
+     "volgende": {
+      "aftrap": "2027-01-16T20:45:00+01:00",
+      "uit": "Estac Troyes"
+     }
+    },
+    {
+     "club": "Estac Troyes",
+     "stadion": "Stade de l'Aube",
+     "plaats": "Troyes",
+     "volgende": {
+      "aftrap": "2027-01-02T21:00:00+01:00",
+      "uit": "Rennes"
+     }
+    },
+    {
+     "club": "Le Havre",
+     "stadion": "Stade Océane",
+     "plaats": "Le Havre",
+     "volgende": {
+      "aftrap": "2027-01-24T15:00:00+01:00",
+      "uit": "Rennes"
+     }
+    },
+    {
+     "club": "Le Mans",
+     "stadion": "Stade Marie-Marvingt",
+     "plaats": "Le Mans",
+     "volgende": {
+      "aftrap": "2027-01-03T15:00:00+01:00",
+      "uit": "Lyon"
+     }
+    },
+    {
+     "club": "Lens",
+     "stadion": "Stade Bollaert-Delelis",
+     "plaats": "Lens",
+     "volgende": {
+      "aftrap": "2027-01-03T20:45:00+01:00",
+      "uit": "Paris Saint Germain"
+     }
+    },
+    {
+     "club": "Lille",
+     "stadion": "Stade Pierre-Mauroy",
+     "plaats": "Lille",
+     "volgende": {
+      "aftrap": "2027-01-03T17:15:00+01:00",
+      "uit": "Strasbourg"
+     }
+    },
+    {
+     "club": "Lorient",
+     "stadion": "Stade du Moustoir",
+     "plaats": "Lorient",
+     "volgende": {
+      "aftrap": "2027-01-02T21:00:00+01:00",
+      "uit": "Auxerre"
+     }
+    },
+    {
+     "club": "Lyon",
+     "stadion": "Parc Olympique Lyonnais",
+     "plaats": "Lyon",
+     "volgende": {
+      "aftrap": "2027-01-17T20:45:00+01:00",
+      "uit": "Lorient"
+     }
+    },
+    {
+     "club": "Marseille",
+     "stadion": "Orange Vélodrome",
+     "plaats": "Marseille",
+     "volgende": {
+      "aftrap": "2027-01-15T20:45:00+01:00",
+      "uit": "Lille"
+     }
+    },
+    {
+     "club": "Monaco",
+     "stadion": "Stade Louis II",
+     "plaats": "Monaco",
+     "volgende": {
+      "aftrap": "2027-01-02T21:00:00+01:00",
+      "uit": "Nice"
+     }
+    },
+    {
+     "club": "Nice",
+     "stadion": "Allianz Riviera",
+     "plaats": "Nice",
+     "volgende": {
+      "aftrap": "2027-01-16T20:45:00+01:00",
+      "uit": "Le Havre"
+     }
+    },
+    {
+     "club": "Paris FC",
+     "stadion": "Stade Jean Bouin",
+     "plaats": "Paris",
+     "volgende": {
+      "aftrap": "2027-01-03T17:15:00+01:00",
+      "uit": "Le Havre"
+     }
+    },
+    {
+     "club": "Paris Saint Germain",
+     "stadion": "Parc des Princes",
+     "plaats": "Paris",
+     "volgende": {
+      "aftrap": "2027-01-23T20:45:00+01:00",
+      "uit": "Auxerre"
+     }
+    },
+    {
+     "club": "Rennes",
+     "stadion": "Roazhon Park",
+     "plaats": "Rennes",
+     "volgende": {
+      "aftrap": "2027-01-16T20:45:00+01:00",
+      "uit": "Lens"
+     }
+    },
+    {
+     "club": "Stade Brestois 29",
+     "stadion": "Stade Francis-Le-Blé",
+     "plaats": "Brest",
+     "volgende": {
+      "aftrap": "2027-01-02T17:00:00+01:00",
+      "uit": "Marseille"
+     }
+    },
+    {
+     "club": "Strasbourg",
+     "stadion": "Stade de la Meinau",
+     "plaats": "Strasbourg",
+     "volgende": {
+      "aftrap": "2027-01-16T20:45:00+01:00",
+      "uit": "Le Mans"
+     }
+    },
+    {
+     "club": "Toulouse",
+     "stadion": "Stadium de Toulouse",
+     "plaats": "Toulouse",
+     "volgende": {
+      "aftrap": "2027-01-02T21:00:00+01:00",
+      "uit": "Angers"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2027-01-02T17:00:00+01:00",
+     "thuis": "Stade Brestois 29",
+     "uit": "Marseille",
+     "stadion": "Stade Francis-Le-Blé"
+    },
+    {
+     "aftrap": "2027-01-02T21:00:00+01:00",
+     "thuis": "Lorient",
+     "uit": "Auxerre",
+     "stadion": "Stade du Moustoir"
+    },
+    {
+     "aftrap": "2027-01-02T21:00:00+01:00",
+     "thuis": "Monaco",
+     "uit": "Nice",
+     "stadion": "Stade Louis II"
+    },
+    {
+     "aftrap": "2027-01-02T21:00:00+01:00",
+     "thuis": "Toulouse",
+     "uit": "Angers",
+     "stadion": "Stadium de Toulouse"
+    },
+    {
+     "aftrap": "2027-01-02T21:00:00+01:00",
+     "thuis": "Estac Troyes",
+     "uit": "Rennes",
+     "stadion": "Stade de l'Aube"
+    },
+    {
+     "aftrap": "2027-01-03T15:00:00+01:00",
+     "thuis": "Le Mans",
+     "uit": "Lyon",
+     "stadion": "Stade Marie-Marvingt"
+    },
+    {
+     "aftrap": "2027-01-03T17:15:00+01:00",
+     "thuis": "Lille",
+     "uit": "Strasbourg",
+     "stadion": "Stade Pierre-Mauroy"
+    },
+    {
+     "aftrap": "2027-01-03T17:15:00+01:00",
+     "thuis": "Paris FC",
+     "uit": "Le Havre",
+     "stadion": "Stade Jean Bouin"
+    }
+   ]
+  },
+  "140": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "Alaves",
+     "stadion": "Estadio Mendizorrotza",
+     "plaats": "Vitoria-Gasteiz",
+     "volgende": {
+      "aftrap": "2027-01-10T14:00:00+01:00",
+      "uit": "Real Sociedad"
+     }
+    },
+    {
+     "club": "Athletic Club",
+     "stadion": "San Mamés Stadium",
+     "plaats": "Bilbao",
+     "volgende": {
+      "aftrap": "2027-01-10T18:30:00+01:00",
+      "uit": "Villarreal"
+     }
+    },
+    {
+     "club": "Atletico Madrid",
+     "stadion": "Metropolitano Stadium",
+     "plaats": "Madrid",
+     "volgende": {
+      "aftrap": "2027-01-09T14:00:00+01:00",
+      "uit": "Racing Santander"
+     }
+    },
+    {
+     "club": "Barcelona",
+     "stadion": "Camp Nou",
+     "plaats": "Barcelona",
+     "volgende": {
+      "aftrap": "2027-01-17T17:00:00+01:00",
+      "uit": "Elche"
+     }
+    },
+    {
+     "club": "Celta Vigo",
+     "stadion": "Municipal de Balaídos",
+     "plaats": "Vigo",
+     "volgende": {
+      "aftrap": "2027-01-03T21:00:00+01:00",
+      "uit": "Deportivo La Coruna"
+     }
+    },
+    {
+     "club": "Deportivo La Coruna",
+     "stadion": "Estadio Municipal de Riazor",
+     "plaats": "La Coruna",
+     "volgende": {
+      "aftrap": "2027-01-09T16:15:00+01:00",
+      "uit": "Rayo Vallecano"
+     }
+    },
+    {
+     "club": "Elche",
+     "stadion": "Estadio Manuel Martínez Valero",
+     "plaats": "Elche",
+     "volgende": {
+      "aftrap": "2027-01-08T21:00:00+01:00",
+      "uit": "Getafe"
+     }
+    },
+    {
+     "club": "Espanyol",
+     "stadion": "RCDE Stadium",
+     "plaats": "Cornella de Llobregat",
+     "volgende": {
+      "aftrap": "2027-01-02T21:00:00+01:00",
+      "uit": "Barcelona"
+     }
+    },
+    {
+     "club": "Getafe",
+     "stadion": "Coliseum",
+     "plaats": "Getafe",
+     "volgende": {
+      "aftrap": "2027-01-17T17:00:00+01:00",
+      "uit": "Athletic Club"
+     }
+    },
+    {
+     "club": "Levante",
+     "stadion": "Estadio Ciudad de Valencia",
+     "plaats": "Valencia",
+     "volgende": {
+      "aftrap": "2027-01-02T16:15:00+01:00",
+      "uit": "Valencia"
+     }
+    },
+    {
+     "club": "Malaga",
+     "stadion": "Estadio La Rosaleda",
+     "plaats": "Malaga",
+     "volgende": {
+      "aftrap": "2027-01-03T18:30:00+01:00",
+      "uit": "Elche"
+     }
+    },
+    {
+     "club": "Osasuna",
+     "stadion": "Estadio El Sadar",
+     "plaats": "Pamplona",
+     "volgende": {
+      "aftrap": "2027-01-10T21:00:00+01:00",
+      "uit": "Barcelona"
+     }
+    },
+    {
+     "club": "Racing Santander",
+     "stadion": "Estadio El Sardinero",
+     "plaats": "Santander",
+     "volgende": {
+      "aftrap": "2027-01-03T18:30:00+01:00",
+      "uit": "Athletic Club"
+     }
+    },
+    {
+     "club": "Rayo Vallecano",
+     "stadion": "Campo de Futbol de Vallecas",
+     "plaats": "Madrid",
+     "volgende": {
+      "aftrap": "2027-01-02T14:00:00+01:00",
+      "uit": "Atletico Madrid"
+     }
+    },
+    {
+     "club": "Real Betis",
+     "stadion": "Estadio de La Cartuja",
+     "plaats": "Sevilla",
+     "volgende": {
+      "aftrap": "2027-01-04T21:00:00+01:00",
+      "uit": "Alaves"
+     }
+    },
+    {
+     "club": "Real Madrid",
+     "stadion": "Santiago Bernabéu Stadium",
+     "plaats": "Madrid",
+     "volgende": {
+      "aftrap": "2027-01-03T16:15:00+01:00",
+      "uit": "Getafe"
+     }
+    },
+    {
+     "club": "Real Sociedad",
+     "stadion": "Anoeta",
+     "plaats": "San Sebastian",
+     "volgende": {
+      "aftrap": "2027-01-02T18:30:00+01:00",
+      "uit": "Osasuna"
+     }
+    },
+    {
+     "club": "Sevilla",
+     "stadion": "Estadio Ramón Sánchez-Pizjuán",
+     "plaats": "Sevilla",
+     "volgende": {
+      "aftrap": "2027-01-11T21:00:00+01:00",
+      "uit": "Celta Vigo"
+     }
+    },
+    {
+     "club": "Valencia",
+     "stadion": "Estadio de Mestalla",
+     "plaats": "Valencia",
+     "volgende": {
+      "aftrap": "2027-01-09T18:30:00+01:00",
+      "uit": "Malaga"
+     }
+    },
+    {
+     "club": "Villarreal",
+     "stadion": "Estadio de la Ceramica",
+     "plaats": "Villarreal",
+     "volgende": {
+      "aftrap": "2027-01-03T14:00:00+01:00",
+      "uit": "Sevilla"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2027-01-02T14:00:00+01:00",
+     "thuis": "Rayo Vallecano",
+     "uit": "Atletico Madrid",
+     "stadion": "Campo de Futbol de Vallecas"
+    },
+    {
+     "aftrap": "2027-01-02T16:15:00+01:00",
+     "thuis": "Levante",
+     "uit": "Valencia",
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-02T18:30:00+01:00",
+     "thuis": "Real Sociedad",
+     "uit": "Osasuna",
+     "stadion": "Anoeta"
+    },
+    {
+     "aftrap": "2027-01-02T21:00:00+01:00",
+     "thuis": "Espanyol",
+     "uit": "Barcelona",
+     "stadion": "RCDE Stadium"
+    },
+    {
+     "aftrap": "2027-01-03T14:00:00+01:00",
+     "thuis": "Villarreal",
+     "uit": "Sevilla",
+     "stadion": "Estadio de la Ceramica"
+    },
+    {
+     "aftrap": "2027-01-03T16:15:00+01:00",
+     "thuis": "Real Madrid",
+     "uit": "Getafe",
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-03T18:30:00+01:00",
+     "thuis": "Malaga",
+     "uit": "Elche",
+     "stadion": "Estadio La Rosaleda"
+    },
+    {
+     "aftrap": "2027-01-03T18:30:00+01:00",
+     "thuis": "Racing Santander",
+     "uit": "Athletic Club",
+     "stadion": "Estadio El Sardinero"
+    }
+   ]
+  },
+  "135": {
+   "seizoen": 2026,
+   "clubs": [
+    {
+     "club": "AC Milan",
+     "stadion": "San Siro/Giuseppe Meazza",
+     "plaats": "Milan",
+     "volgende": {
+      "aftrap": "2027-01-05T20:45:00+01:00",
+      "uit": "Fiorentina"
+     }
+    },
+    {
+     "club": "AS Roma",
+     "stadion": "Stadio Olimpico",
+     "plaats": "Rome",
+     "volgende": {
+      "aftrap": "2027-01-02T18:00:00+01:00",
+      "uit": "Frosinone"
+     }
+    },
+    {
+     "club": "Atalanta",
+     "stadion": "New Balance Arena",
+     "plaats": "Bergamo",
+     "volgende": {
+      "aftrap": "2027-01-06T18:00:00+01:00",
+      "uit": "Como"
+     }
+    },
+    {
+     "club": "Bologna",
+     "stadion": "Stadio Renato Dall'Ara",
+     "plaats": "Bologna",
+     "volgende": {
+      "aftrap": "2027-01-03T20:45:00+01:00",
+      "uit": "Juventus"
+     }
+    },
+    {
+     "club": "Cagliari",
+     "stadion": "Unipol Domus",
+     "plaats": "Cagliari",
+     "volgende": {
+      "aftrap": "2027-01-02T12:30:00+01:00",
+      "uit": "Genoa"
+     }
+    },
+    {
+     "club": "Como",
+     "stadion": "Stadio Giuseppe Sinigaglia",
+     "plaats": "Como",
+     "volgende": {
+      "aftrap": "2027-01-03T15:00:00+01:00",
+      "uit": "Lecce"
+     }
+    },
+    {
+     "club": "Fiorentina",
+     "stadion": "Stadio Artemio Franchi",
+     "plaats": "Florence",
+     "volgende": {
+      "aftrap": "2027-01-02T15:00:00+01:00",
+      "uit": "Lazio"
+     }
+    },
+    {
+     "club": "Frosinone",
+     "stadion": "Stadio Benito Stirpe",
+     "plaats": "Frosinone",
+     "volgende": {
+      "aftrap": "2027-01-06T15:00:00+01:00",
+      "uit": "Bologna"
+     }
+    },
+    {
+     "club": "Genoa",
+     "stadion": "Stadio Luigi Ferraris",
+     "plaats": "Genoa",
+     "volgende": {
+      "aftrap": "2027-01-05T18:30:00+01:00",
+      "uit": "Monza"
+     }
+    },
+    {
+     "club": "Inter",
+     "stadion": "San Siro/Giuseppe Meazza",
+     "plaats": "Milan",
+     "volgende": {
+      "aftrap": "2027-01-03T12:30:00+01:00",
+      "uit": "Sassuolo"
+     }
+    },
+    {
+     "club": "Juventus",
+     "stadion": "Allianz Stadium",
+     "plaats": "Turin",
+     "volgende": {
+      "aftrap": "2027-01-06T12:30:00+01:00",
+      "uit": "Torino"
+     }
+    },
+    {
+     "club": "Lazio",
+     "stadion": "Stadio Olimpico",
+     "plaats": "Rome",
+     "volgende": {
+      "aftrap": "2027-01-06T20:45:00+01:00",
+      "uit": "Inter"
+     }
+    },
+    {
+     "club": "Lecce",
+     "stadion": "Stadio Via del Mare",
+     "plaats": "Lecce",
+     "volgende": {
+      "aftrap": "2027-01-06T15:00:00+01:00",
+      "uit": "Parma"
+     }
+    },
+    {
+     "club": "Monza",
+     "stadion": "Stadio Brianteo",
+     "plaats": "Monza",
+     "volgende": {
+      "aftrap": "2027-01-02T20:45:00+01:00",
+      "uit": "AC Milan"
+     }
+    },
+    {
+     "club": "Napoli",
+     "stadion": "Stadio Diego Armando Maradona",
+     "plaats": "Naples",
+     "volgende": {
+      "aftrap": "2027-01-07T20:45:00+01:00",
+      "uit": "Cagliari"
+     }
+    },
+    {
+     "club": "Parma",
+     "stadion": "Stadio Ennio Tardini",
+     "plaats": "Parma",
+     "volgende": {
+      "aftrap": "2027-01-03T18:00:00+01:00",
+      "uit": "Napoli"
+     }
+    },
+    {
+     "club": "Sassuolo",
+     "stadion": "Mapei Stadium – Città del Tricolore",
+     "plaats": "Reggio Emilia",
+     "volgende": {
+      "aftrap": "2027-01-07T18:30:00+01:00",
+      "uit": "Udinese"
+     }
+    },
+    {
+     "club": "Torino",
+     "stadion": "Stadio Olimpico di Torino",
+     "plaats": "Turin",
+     "volgende": {
+      "aftrap": "2027-01-02T15:00:00+01:00",
+      "uit": "Venezia"
+     }
+    },
+    {
+     "club": "Udinese",
+     "stadion": "Bluenergy Stadium - Stadio Friuli",
+     "plaats": "Udine",
+     "volgende": {
+      "aftrap": "2027-01-03T15:00:00+01:00",
+      "uit": "Atalanta"
+     }
+    },
+    {
+     "club": "Venezia",
+     "stadion": "Stadio Pierluigi Penzo",
+     "plaats": "Venice",
+     "volgende": {
+      "aftrap": "2027-01-05T18:30:00+01:00",
+      "uit": "AS Roma"
+     }
+    }
+   ],
+   "komend": [
+    {
+     "aftrap": "2027-01-02T12:30:00+01:00",
+     "thuis": "Cagliari",
+     "uit": "Genoa",
+     "stadion": "Unipol Domus"
+    },
+    {
+     "aftrap": "2027-01-02T15:00:00+01:00",
+     "thuis": "Fiorentina",
+     "uit": "Lazio",
+     "stadion": "Stadio Artemio Franchi"
+    },
+    {
+     "aftrap": "2027-01-02T15:00:00+01:00",
+     "thuis": "Torino",
+     "uit": "Venezia",
+     "stadion": "Stadio Olimpico di Torino"
+    },
+    {
+     "aftrap": "2027-01-02T18:00:00+01:00",
+     "thuis": "AS Roma",
+     "uit": "Frosinone",
+     "stadion": "Stadio Olimpico"
+    },
+    {
+     "aftrap": "2027-01-02T20:45:00+01:00",
+     "thuis": "Monza",
+     "uit": "AC Milan",
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-03T12:30:00+01:00",
+     "thuis": "Inter",
+     "uit": "Sassuolo",
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-03T15:00:00+01:00",
+     "thuis": "Como",
+     "uit": "Lecce",
+     "stadion": "Stadio Giuseppe Sinigaglia"
+    },
+    {
+     "aftrap": "2027-01-03T15:00:00+01:00",
+     "thuis": "Udinese",
+     "uit": "Atalanta",
+     "stadion": "Bluenergy Stadium - Stadio Friuli"
+    }
+   ]
+  }
+ }
+}
