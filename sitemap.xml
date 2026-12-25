@@ -45,14 +45,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/de/stadien/allsvenskan</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/allsvenskan"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/allsvenskan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/allsvenskan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/allsvenskan"/>
-  </url>
-  <url>
     <loc>https://weddiesapp.com/de/stadien/austrian-bundesliga</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/austrian-bundesliga"/>
@@ -93,14 +85,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/czech-first-league"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/de/stadien/derde-divisie</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/derde-divisie"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/derde-divisie"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/derde-divisie"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/derde-divisie"/>
-  </url>
-  <url>
     <loc>https://weddiesapp.com/de/stadien/eerste-divisie</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/eerste-divisie"/>
@@ -117,28 +101,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/ekstraklasa"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/de/stadien/eliteserien</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/eliteserien"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/eliteserien"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/eliteserien"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/eliteserien"/>
-  </url>
-  <url>
     <loc>https://weddiesapp.com/de/stadien/eredivisie</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/eredivisie"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/eredivisie"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/eredivisie"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/eredivisie"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/de/stadien/highland-league</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/highland-league"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/highland-league"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/highland-league"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/highland-league"/>
   </url>
   <url>
     <loc>https://weddiesapp.com/de/stadien/jupiler-pro-league</loc>
@@ -227,54 +195,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/primeira-liga"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/primeira-liga"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/primeira-liga"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/de/stadien/regionalliga-bayern</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-bayern"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-bayern"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-bayern"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-bayern"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/de/stadien/regionalliga-nord</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-nord"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-nord"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-nord"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-nord"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/de/stadien/regionalliga-nordost</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-nordost"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-nordost"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-nordost"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-nordost"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/de/stadien/regionalliga-suedwest</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-suedwest"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-suedwest"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-suedwest"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-suedwest"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/de/stadien/regionalliga-west</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-west"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-west"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-west"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-west"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/de/stadien/scottish-championship</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/scottish-championship"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/scottish-championship"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/scottish-championship"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/scottish-championship"/>
   </url>
   <url>
     <loc>https://weddiesapp.com/de/stadien/scottish-league-one</loc>
@@ -401,14 +321,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/en/grounds/allsvenskan</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/allsvenskan"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/allsvenskan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/allsvenskan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/allsvenskan"/>
-  </url>
-  <url>
     <loc>https://weddiesapp.com/en/grounds/austrian-bundesliga</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/austrian-bundesliga"/>
@@ -449,14 +361,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/czech-first-league"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/en/grounds/derde-divisie</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/derde-divisie"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/derde-divisie"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/derde-divisie"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/derde-divisie"/>
-  </url>
-  <url>
     <loc>https://weddiesapp.com/en/grounds/eerste-divisie</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/eerste-divisie"/>
@@ -473,28 +377,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/ekstraklasa"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/en/grounds/eliteserien</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/eliteserien"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/eliteserien"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/eliteserien"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/eliteserien"/>
-  </url>
-  <url>
     <loc>https://weddiesapp.com/en/grounds/eredivisie</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/eredivisie"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/eredivisie"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/eredivisie"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/eredivisie"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/en/grounds/highland-league</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/highland-league"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/highland-league"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/highland-league"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/highland-league"/>
   </url>
   <url>
     <loc>https://weddiesapp.com/en/grounds/jupiler-pro-league</loc>
@@ -583,54 +471,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/primeira-liga"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/primeira-liga"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/primeira-liga"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/en/grounds/regionalliga-bayern</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-bayern"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-bayern"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-bayern"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-bayern"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/en/grounds/regionalliga-nord</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-nord"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-nord"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-nord"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-nord"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/en/grounds/regionalliga-nordost</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-nordost"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-nordost"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-nordost"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-nordost"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/en/grounds/regionalliga-suedwest</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-suedwest"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-suedwest"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-suedwest"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-suedwest"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/en/grounds/regionalliga-west</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-west"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-west"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-west"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-west"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/en/grounds/scottish-championship</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/scottish-championship"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/scottish-championship"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/scottish-championship"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/scottish-championship"/>
   </url>
   <url>
     <loc>https://weddiesapp.com/en/grounds/scottish-league-one</loc>
@@ -763,14 +603,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/stadions/allsvenskan</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/allsvenskan"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/allsvenskan"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/allsvenskan"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/allsvenskan"/>
-  </url>
-  <url>
     <loc>https://weddiesapp.com/stadions/austrian-bundesliga</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/austrian-bundesliga"/>
@@ -811,14 +643,6 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/czech-first-league"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/stadions/derde-divisie</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/derde-divisie"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/derde-divisie"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/derde-divisie"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/derde-divisie"/>
-  </url>
-  <url>
     <loc>https://weddiesapp.com/stadions/eerste-divisie</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/eerste-divisie"/>
@@ -835,28 +659,12 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/ekstraklasa"/>
   </url>
   <url>
-    <loc>https://weddiesapp.com/stadions/eliteserien</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/eliteserien"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/eliteserien"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/eliteserien"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/eliteserien"/>
-  </url>
-  <url>
     <loc>https://weddiesapp.com/stadions/eredivisie</loc>
     <lastmod>2026-12-25</lastmod>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/eredivisie"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/eredivisie"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/eredivisie"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/eredivisie"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/stadions/highland-league</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/highland-league"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/highland-league"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/highland-league"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/highland-league"/>
   </url>
   <url>
     <loc>https://weddiesapp.com/stadions/jupiler-pro-league</loc>
@@ -945,54 +753,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/primeira-liga"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/primeira-liga"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/primeira-liga"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/stadions/regionalliga-bayern</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-bayern"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-bayern"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-bayern"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-bayern"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/stadions/regionalliga-nord</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-nord"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-nord"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-nord"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-nord"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/stadions/regionalliga-nordost</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-nordost"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-nordost"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-nordost"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-nordost"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/stadions/regionalliga-suedwest</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-suedwest"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-suedwest"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-suedwest"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-suedwest"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/stadions/regionalliga-west</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/regionalliga-west"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/regionalliga-west"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/regionalliga-west"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/regionalliga-west"/>
-  </url>
-  <url>
-    <loc>https://weddiesapp.com/stadions/scottish-championship</loc>
-    <lastmod>2026-12-25</lastmod>
-    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/stadions/scottish-championship"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/grounds/scottish-championship"/>
-    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/stadien/scottish-championship"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/scottish-championship"/>
   </url>
   <url>
     <loc>https://weddiesapp.com/stadions/scottish-league-one</loc>

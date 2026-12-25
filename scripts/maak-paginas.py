@@ -74,15 +74,29 @@ HERSTEL = {
     "Osnabruck": "Osnabrück", "Dusseldorf": "Düsseldorf", "Munster": "Münster", "Wurzburger": "Würzburg", "Stoke-On-Trent": "Stoke-on-Trent",
     "Stoke on Trent": "Stoke-on-Trent", "La Coruna": "A Coruña", "Malaga": "Málaga", "San Sebastian": "San Sebastián",
     "Cornella de Llobregat": "Cornellà de Llobregat",
+    "Ijsselmeervogels": "IJsselmeervogels", "PAU": "Pau", "RED Star FC 93": "Red Star FC", "Saint Etienne": "Saint-Étienne", "Montbeliard": "Montbéliard",
+    "GIL Vicente": "Gil Vicente", "Famalicao": "Famalicão", "Vila Nova de Famalicao": "Vila Nova de Famalicão", "Estadio Municipal de Famalicao": "Estádio Municipal de Famalicão",
+    "Maritimo": "Marítimo", "Academico Viseu": "Académico de Viseu", "Moreira de Conegos": "Moreira de Cónegos",
+    "Cadiz": "Cádiz", "Almeria": "Almería", "Cordoba": "Córdoba", "Leganes": "Leganés", "Sporting Gijon": "Sporting Gijón", "Gijon": "Gijón", "Castellon": "Castellón",
+    "Sudtirol": "Südtirol", "Brondby": "Brøndby", "FC Nordsjaelland": "FC Nordsjælland", "Sonderjyske": "Sønderjyske",
+    "FC ST. Gallen": "FC St. Gallen", "FC Zurich": "FC Zürich", "Zurich": "Zürich", "Stade de la Tuiliere": "Stade de la Tuilière",
+    "Austria Vienna": "Austria Wien", "Rapid Vienna": "Rapid Wien", "Lask Linz": "LASK", "Reed": "Ried im Innkreis",
+    "Krakow": "Kraków", "Cracovia Krakow": "Cracovia", "Wisla Krakow": "Wisła Kraków", "Lodz": "Łódź", "Poznan": "Poznań", "Lech Poznan": "Lech Poznań", "Stadion Poznan": "Stadion Poznań",
+    "Slask Wroclaw": "Śląsk Wrocław", "Wroclaw": "Wrocław", "Gornik Zabrze": "Górnik Zabrze", "Bialystok": "Białystok", "Wisla Plock": "Wisła Płock", "Plock": "Płock",
+    "Pogon Szczecin": "Pogoń Szczecin", "Zaglebie Lubin": "Zagłębie Lubin", "KGHM Zaglebie Arena": "KGHM Zagłębie Arena",
+    "Plzen": "Plzeň", "Hradec Kralove": "Hradec Králové", "Uherske Hradiste": "Uherské Hradiště", "Zlin": "Zlín", "Mlada Boleslav": "Mladá Boleslav",
 }
-# Clubs waarvan de plaats in de brondata ontbreekt
-PLAATS_CLUB = {"Standard Liège": "Liège"}
+# Clubs waarvan de plaats in de brondata ontbreekt of niet klopt
+PLAATS_CLUB = {"Standard Liège": "Liège", "AFC Amsterdam": "Amsterdam", "Barendrecht": "Barendrecht", "Sparta Rotterdam II": "Rotterdam",
+               "King's Lynn Town": "King's Lynn", "Scarborough Athletic": "Scarborough", "Spalding United": "Spalding", "Harborough Town": "Market Harborough",
+               "Chelmsford City": "Chelmsford", "Truro City": "Truro", "Billericay Town": "Billericay", "Walton & Hersham": "Walton-on-Thames",
+               "Weston-super-Mare": "Weston-super-Mare", "Raków Częstochowa": "Częstochowa"}
 # Plaatsnamen per taal (sleutel = naam in de brondata)
 PLAATS = {
-    "nl": {"The Hague": "Den Haag", "Brussels": "Brussel", "Liège": "Luik", "Cologne": "Keulen", "Munich": "München", "Nuremberg": "Neurenberg", "London": "Londen",
+    "nl": {"Vienna": "Wenen", "Warsaw": "Warschau", "Prague": "Praag", "Lisbon": "Lissabon", "Copenhagen": "Kopenhagen", "Geneva": "Genève", "Antwerp": "Antwerpen", "Bruges": "Brugge", "The Hague": "Den Haag", "Brussels": "Brussel", "Liège": "Luik", "Cologne": "Keulen", "Munich": "München", "Nuremberg": "Neurenberg", "London": "Londen",
            "Milan": "Milaan", "Turin": "Turijn", "Venice": "Venetië", "Naples": "Napels", "Genoa": "Genua", "Lille": "Rijsel", "Strasbourg": "Straatsburg"},
     "en": {"Den Haag": "The Hague", "Brugge": "Bruges", "Gent": "Ghent", "Sevilla": "Seville", "Hannover": "Hanover"},
-    "de": {"The Hague": "Den Haag", "Brussels": "Brüssel", "Brugge": "Brügge", "Liège": "Lüttich", "Cologne": "Köln", "Munich": "München", "Nuremberg": "Nürnberg",
+    "de": {"Vienna": "Wien", "Warsaw": "Warschau", "Prague": "Prag", "Lisbon": "Lissabon", "Copenhagen": "Kopenhagen", "Geneva": "Genf", "Antwerp": "Antwerpen", "Bruges": "Brügge", "The Hague": "Den Haag", "Brussels": "Brüssel", "Brugge": "Brügge", "Liège": "Lüttich", "Cologne": "Köln", "Munich": "München", "Nuremberg": "Nürnberg",
            "Milan": "Mailand", "Rome": "Rom", "Venice": "Venedig", "Naples": "Neapel", "Genoa": "Genua", "Florence": "Florenz", "Strasbourg": "Straßburg", "Nice": "Nizza"},
 }
 MAAND = {
@@ -131,12 +145,13 @@ def goed(x):
 
 
 def plaats(c, taal):
-    p = c["plaats"] or PLAATS_CLUB.get(c["club"], "")
+    p = PLAATS_CLUB.get(c["club"]) or c["plaats"]
     return PLAATS[taal].get(p, p)
 
 
 def ophalen():
     """Per club het stadion waar de meeste thuiswedstrijden zijn, plus de eerstvolgende wedstrijden."""
+    oud = json.loads(DATA.read_text(encoding="utf-8"))["competities"] if DATA.exists() else {}
     seizoen, uit, nu = haal("seizoen.json")["competities"], {}, datetime.now(timezone.utc)
     for cid in COMPETITIES:
         info = seizoen.get(str(cid))
@@ -156,11 +171,17 @@ def ophalen():
             v = next((m for m in komend if str(m["thuis"]["id"]) == club), None)
             clubs.append({"id": int(club), "club": goed(naam), "stadion": goed(stadion), "plaats": goed(plek[0][0]) if plek else "",
                           "volgende": v and {"aftrap": v["aftrap"], "uit": goed(v["uit"]["naam"]), "uit_id": v["uit"]["id"]}})
+        # Alleen competities waarvan we elk stadion kennen: een halve lijst helpt niemand. Was hij eerder wel compleet, dan blijft die staan.
+        if len(clubs) < len(info["clubs"]):
+            print(f"{COMPETITIES[cid][1]}: {len(clubs)} van de {len(info['clubs'])} stadions bekend, {'oude lijst blijft' if str(cid) in oud else 'geen pagina'}")
+            if str(cid) in oud:
+                uit[str(cid)] = oud[str(cid)]
+            continue
         uit[str(cid)] = {
             "seizoen": info["seizoen"], "clubs": sorted(clubs, key=lambda c: c["club"].lower()),
             "komend": [{"aftrap": m["aftrap"], "thuis": goed(m["thuis"]["naam"]), "thuis_id": m["thuis"]["id"], "uit": goed(m["uit"]["naam"]), "uit_id": m["uit"]["id"],
                         "stadion": goed(m.get("stadion", ""))} for m in komend[:8]]}
-    if len(uit) < len(COMPETITIES) - 2:
+    if len(uit) < 20:
         sys.exit("Te weinig competities gevonden: de oude pagina's blijven staan.")
     DATA.parent.mkdir(exist_ok=True)
     DATA.write_text(json.dumps({"op": nu.astimezone(ZoneInfo("Europe/Amsterdam")).date().isoformat(), "competities": uit},
@@ -514,6 +535,13 @@ def stadionpaginas(d):
             inhoud = "\n".join(sectie(COMPETITIES[c][1], lijst(comps[c]["clubs"], taal, "eng")).replace("<section", f'<section id="{COMPETITIES[c][0]}"', 1) for c in THE_92)
             schrijf(taal, paden, titel, oms, h1, intro, inhoud + f'<div class="pag-in">{noot(taal)}</div>' + voet(taal, "the-92"),
                     kruimel(taal, "The 92", paden[taal]), volgende_kaart(eerst, taal, "eng", "The 92") if eerst else kaartbeeld(taal, "eng", LAND[taal]["eng"]), "eng", segment(taal, "the-92", "eng"), datum_=d["op"])
+
+    # Pagina's van competities die er niet meer bij zijn, weghalen
+    goede = {"index", "the-92"} | {COMPETITIES[c][0] for c in comps}
+    for t in TALEN:
+        for f in (ROOT / PAD[t]["std"]).glob("*.html"):
+            if f.stem not in goede:
+                f.unlink()
 
     # Overzicht: per land de competities
     def overzicht(taal):
