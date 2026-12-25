@@ -40,14 +40,14 @@ LAND = {
 HERSTEL = {
     "GO Ahead Eagles": "Go Ahead Eagles", "FC OSS": "FC Oss", "Jong PSV U21": "Jong PSV", "Accrington ST": "Accrington Stanley",
     "ST Johnstone": "St Johnstone", "ST Mirren": "St Mirren", "Heart Of Midlothian": "Heart of Midlothian", "Estac Troyes": "Troyes",
-    "Alaves": "Alavés", "Atletico Madrid": "Atlético Madrid", "Deportivo La Coruna": "Deportivo La Coruña", "Standard Liege": "Standard Luik",
+    "Alaves": "Alavés", "Atletico Madrid": "Atlético Madrid", "Deportivo La Coruna": "Deportivo La Coruña", "Standard Liege": "Standard Liège",
     "Sitard": "Sittard", "'S-Hertogenbosch": "'s-Hertogenbosch", "La Louviere": "La Louvière", "Monchengladbach": "Mönchengladbach",
     "Osnabruck": "Osnabrück", "Dusseldorf": "Düsseldorf", "Munster": "Münster", "Wurzburger": "Würzburg", "Stoke-On-Trent": "Stoke-on-Trent",
     "Stoke on Trent": "Stoke-on-Trent", "La Coruna": "A Coruña", "Malaga": "Málaga", "San Sebastian": "San Sebastián",
     "Cornella de Llobregat": "Cornellà de Llobregat",
 }
 # Clubs waarvan de plaats in de brondata ontbreekt
-PLAATS_CLUB = {"Standard Luik": "Liège"}
+PLAATS_CLUB = {"Standard Liège": "Liège"}
 # Plaatsnamen per taal (sleutel = naam in de brondata)
 PLAATS = {
     "nl": {"The Hague": "Den Haag", "Brussels": "Brussel", "Liège": "Luik", "Cologne": "Keulen", "Munich": "München", "Nuremberg": "Neurenberg", "London": "Londen",
