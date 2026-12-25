@@ -34,10 +34,10 @@
   if (t === "en" || t === "de") location.replace(t + "/" + location.hash);
 })();
 </script><!--/alleen-nl-->
-<link rel="stylesheet" href="style.css?v=25">
+<link rel="stylesheet" href="style.css?v=26">
 </head>
 <body class="voorpagina">
-<div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"><span class="pin p0" style="left:12%;top:18%"></span><span class="pin p1" style="left:78%;top:12%"></span><span class="pin p2" style="left:88%;top:46%"></span><span class="pin p3" style="left:8%;top:62%"></span><span class="pin p0" style="left:64%;top:74%"></span><span class="pin p1" style="left:35%;top:40%"></span><span class="pin p2" style="left:52%;top:22%"></span><span class="pin p3" style="left:24%;top:88%"></span></div></div>
+<div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
 
 <!-- Banner die meebeweegt: doorzichtig bovenaan, groen met vervaging zodra je scrolt -->
 <header class="kopbalk" id="kopbalk">
@@ -97,47 +97,39 @@
 </section>
 
 <main class="kenmerken" id="functies">
-  <div class="veldvlak" aria-hidden="true"><div class="goalmelding" aria-hidden="true"><span data-t="goal">GOAL!</span><i style="--h:0deg;--d:120px"></i><i style="--h:35deg;--d:95px"></i><i style="--h:70deg;--d:130px"></i><i style="--h:110deg;--d:100px"></i><i style="--h:150deg;--d:125px"></i><i style="--h:190deg;--d:90px"></i><i style="--h:230deg;--d:120px"></i><i style="--h:270deg;--d:105px"></i><i style="--h:310deg;--d:130px"></i><i style="--h:345deg;--d:95px"></i></div><span class="zijlijn links"><span class="zijlijn-lijn"></span><span class="balbaan"><span class="balhouder"><span class="bal"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="#F9F5EB"/><path d="M12 7.2l3.9 2.8-1.5 4.6H9.6L8.1 10z" fill="#012417"/><path d="M12 7.2V2.5M15.9 10l4.4-1.5M14.4 14.6l2.8 3.8M9.6 14.6l-2.8 3.8M8.1 10L3.7 8.5" stroke="#012417" stroke-width="1.2" fill="none"/><circle cx="12" cy="12" r="11" fill="none" stroke="#012417" stroke-opacity=".25"/></svg></span></span></span></span><span class="zijlijn rechts"><span class="zijlijn-lijn"></span></span><div class="veldkant boven onthul"><span class="doellijn"></span><svg class="hoekboog links" viewBox="0 0 40 40" width="40" height="40"><path class="lijntje" pathLength="1" d="M0 34A34 34 0 0 0 34 0"/><path class="vlagpaal" d="M0 0V-22"/><path class="vlag" d="M0 -22l-14 5 14 5z"/></svg><svg class="hoekboog rechts" viewBox="0 0 40 40" width="40" height="40"><path class="lijntje" pathLength="1" d="M6 0A34 34 0 0 0 40 34"/><path class="vlagpaal" d="M40 0V-22"/><path class="vlag" d="M40 -22l14 5-14 5z"/></svg><svg class="zestien-groep" viewBox="-180 -30 360 210" width="360" height="210"><path class="lijntje" pathLength="1" d="M-130 0V150H130V0"/><path class="lijntje" pathLength="1" d="M-60 0V52H60V0"/><path class="lijntje" pathLength="1" d="M-46 150A60 60 0 0 0 46 150"/><path class="lijntje" pathLength="1" d="M-36 0V-22H36V0"/><circle class="stip" cx="0" cy="106" r="3.5"/></svg></div><div class="middenlijn onthul"><span class="lijn"></span><svg class="middencirkel" viewBox="-110 -110 220 220" width="220" height="220"><path class="lijntje" pathLength="1" d="M0 -95A95 95 0 1 1 0 95A95 95 0 1 1 0 -95"/><circle class="stip" cx="0" cy="0" r="4.5"/></svg></div><div class="veldkant onder onthul"><span class="doellijn"></span><svg class="hoekboog links" viewBox="0 0 40 40" width="40" height="40"><path class="lijntje" pathLength="1" d="M0 34A34 34 0 0 0 34 0"/><path class="vlagpaal" d="M0 0V-22"/><path class="vlag" d="M0 -22l-14 5 14 5z"/></svg><svg class="hoekboog rechts" viewBox="0 0 40 40" width="40" height="40"><path class="lijntje" pathLength="1" d="M6 0A34 34 0 0 0 40 34"/><path class="vlagpaal" d="M40 0V-22"/><path class="vlag" d="M40 -22l14 5-14 5z"/></svg><svg class="zestien-groep" viewBox="-180 -30 360 210" width="360" height="210"><path class="lijntje" pathLength="1" d="M-130 0V150H130V0"/><path class="lijntje" pathLength="1" d="M-60 0V52H60V0"/><path class="lijntje" pathLength="1" d="M-46 150A60 60 0 0 0 46 150"/><path class="lijntje" pathLength="1" d="M-36 0V-22H36V0"/><circle class="stip" cx="0" cy="106" r="3.5"/></svg></div></div>
-  <section class="blok onthul">
+  <section class="blok blok-logboek">
     <div class="tekst">
-      <p class="label"><span class="nr">01</span><span data-t="k0_label">Logboek</span></p>
       <h2 data-t="k0_titel">Elke wedstrijd in je logboek</h2>
       <p class="uitleg" data-t="k0_uitleg">Leg met één tik vast dat je erbij was. Weddies houdt automatisch je grounds, wedstrijden, landen en doelpunten bij, met je beoordeling van sfeer, eten en bier, en notities en foto's per bezoek.</p>
     </div>
     <div class="podium"><div class="telefoon"><img src="img/en-beoordeling.webp" data-scherm="beoordeling" width="640" height="1387" loading="lazy" data-t-alt="alt_beoordeling" alt="Een bezoek beoordelen op sfeer, eten en bier"></div></div>
   </section>
-  <section class="blok onthul">
-    <svg class="dugout links onthul" viewBox="-4 -12 50 144" width="50" height="144" aria-hidden="true"><rect class="zone" x="-2" y="-8" width="46" height="136" rx="6"/><path class="lijntje" pathLength="1" d="M38 0H8A8 8 0 0 0 0 8V112A8 8 0 0 0 8 120H38"/><path class="stoel" d="M7 14H15M7 26H15M7 38H15M7 50H15M7 62H15M7 74H15M7 86H15M7 98H15M7 110H15"/></svg>
+  <section class="blok blok-kaart">
     <div class="tekst">
-      <p class="label"><span class="nr">02</span><span data-t="k1_label">Kaart</span></p>
       <h2 data-t="k1_titel">Aftrap, stand en route in één tik</h2>
       <p class="uitleg" data-t="k1_uitleg">Bekijk alle wedstrijden van vandaag, morgen of later in de week. Tik op een wedstrijd voor de aftrap, de stand en de route naar het stadion. Met “Zin in voetbal?” kies je een moment en een maximale reistijd, en Weddies kiest een wedstrijd voor je.</p>
     </div>
     <div class="podium"><div class="telefoon"><img src="img/en-wedstrijd.webp" data-scherm="wedstrijd" width="640" height="1387" loading="lazy" data-t-alt="alt_wedstrijd" alt="Een wedstrijdkaartje boven het stadion in 3D"></div></div>
   </section>
 
-  <section class="blok onthul">
+  <section class="blok blok-paspoort">
     <div class="tekst">
-      <p class="label"><span class="nr">03</span><span data-t="k2_label">Paspoort</span></p>
       <h2 data-t="k2_titel">Houd elk stadion bij</h2>
       <p class="uitleg" data-t="k2_uitleg">Elk bezoek komt in je paspoort: een kaart met al je grounds, badges en je voortgang per competitie, inclusief The 92. Alleen wedstrijden die je in het stadion hebt gezien tellen mee.</p>
     </div>
     <div class="podium"><div class="telefoon"><img src="img/en-paspoort.webp" data-scherm="paspoort" width="640" height="1387" loading="lazy" data-t-alt="alt_paspoort" alt="Het paspoort met 94 bezochte grounds op de kaart van Europa"></div></div>
   </section>
 
-  <section class="blok onthul">
-    <svg class="dugout rechts onthul" viewBox="-4 -12 50 144" width="50" height="144" aria-hidden="true"><rect class="zone" x="-2" y="-8" width="46" height="136" rx="6"/><path class="lijntje" pathLength="1" d="M38 0H8A8 8 0 0 0 0 8V112A8 8 0 0 0 8 120H38"/><path class="stoel" d="M7 14H15M7 26H15M7 38H15M7 50H15M7 62H15M7 74H15M7 86H15M7 98H15M7 110H15"/></svg>
+  <section class="blok blok-story">
     <div class="tekst">
-      <p class="label"><span class="nr">04</span><span data-t="k3_label">Delen</span></p>
       <h2 data-t="k3_titel">Deel je bezoek als story</h2>
       <p class="uitleg" data-t="k3_uitleg">Maak na afloop met één tik een story met de uitslag, het stadion en je groundnummer, en deel die direct op Instagram.</p>
     </div>
     <div class="podium"><div class="telefoon"><img src="img/en-story.webp" data-scherm="story" width="640" height="1387" loading="lazy" data-t-alt="alt_story" alt="Een story van een wedstrijd op Stamford Bridge"></div></div>
   </section>
 
-  <section class="blok onthul">
+  <section class="blok blok-club">
     <div class="tekst">
-      <p class="label"><span class="nr">05</span><span data-t="k4_label">Mijn club</span></p>
       <h2 data-t="k4_titel">Je eigen club altijd in beeld</h2>
       <p class="uitleg" data-t="k4_uitleg">De volgende wedstrijd, het programma en de uitwedstrijden van je club en van de clubs die je volgt, in één overzicht.</p>
     </div>
@@ -148,7 +140,6 @@
 <section class="opstelling" id="opstelling">
   <div class="opstelling-in">
     <div class="opstelling-tekst onthul">
-      <p class="label" data-t="op_label">Het elftal</p>
       <h2 data-t="op_kop">Elf functies, één team</h2>
       <p class="uitleg" data-t="op_hint">Tik op een speler voor uitleg.</p>
       <div class="spelerkaart" aria-live="polite">
@@ -166,10 +157,9 @@
 <section class="europa">
   <div class="europa-in">
     <div class="europa-tekst onthul">
-      <p class="label" data-t="eu_label">Op de kaart</p>
       <h2 data-t="eu_kop">2.659 stadions in zestien landen</h2>
       <p class="uitleg" data-t="eu_tekst">Elke stip is een stadion in Weddies, van de Premier League tot de Highland League. En dit is pas het begin: er komen nog meer landen en competities bij.</p>
-      <p class="uitleg"><a href="stadions/" data-pad="std" data-t="eu_link">Bekijk alle stadions per competitie</a></p>
+      <p class="uitleg"><a class="pil" href="stadions/" data-pad="std" data-t="eu_link">Bekijk alle stadions per competitie</a></p>
       <ul class="landen"><li><button type="button" data-land="nl"><img class="vlag" src="img/vlag/nl.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_nl">Nederland</span><span class="land-meta" data-meta="4|94"></span></button></li><li><button type="button" data-land="be"><img class="vlag" src="img/vlag/be.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_be">België</span><span class="land-meta" data-meta="6|103"></span></button></li><li><button type="button" data-land="de"><img class="vlag" src="img/vlag/de.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_de">Duitsland</span><span class="land-meta" data-meta="22|434"></span></button></li><li><button type="button" data-land="eng"><img class="vlag" src="img/vlag/eng.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_eng">Engeland</span><span class="land-meta" data-meta="11|279"></span></button></li><li><button type="button" data-land="sco"><img class="vlag" src="img/vlag/sco.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_sco">Schotland</span><span class="land-meta" data-meta="6|89"></span></button></li><li><button type="button" data-land="fr"><img class="vlag" src="img/vlag/fr.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_fr">Frankrijk</span><span class="land-meta" data-meta="6|100"></span></button></li><li><button type="button" data-land="es"><img class="vlag" src="img/vlag/es.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_es">Spanje</span><span class="land-meta" data-meta="27|467"></span></button></li><li><button type="button" data-land="it"><img class="vlag" src="img/vlag/it.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_it">Italië</span><span class="land-meta" data-meta="14|245"></span></button></li><li><button type="button" data-land="dk"><img class="vlag" src="img/vlag/dk.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_dk">Denemarken</span><span class="land-meta" data-meta="4|46"></span></button></li><li><button type="button" data-land="pt"><img class="vlag" src="img/vlag/pt.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_pt">Portugal</span><span class="land-meta" data-meta="7|108"></span></button></li><li><button type="button" data-land="at"><img class="vlag" src="img/vlag/at.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_at">Oostenrijk</span><span class="land-meta" data-meta="6|83"></span></button></li><li><button type="button" data-land="ch"><img class="vlag" src="img/vlag/ch.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_ch">Zwitserland</span><span class="land-meta" data-meta="6|80"></span></button></li><li><button type="button" data-land="pl"><img class="vlag" src="img/vlag/pl.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_pl">Polen</span><span class="land-meta" data-meta="7|117"></span></button></li><li><button type="button" data-land="cz"><img class="vlag" src="img/vlag/cz.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_cz">Tsjechië</span><span class="land-meta" data-meta="11|163"></span></button></li><li><button type="button" data-land="se"><img class="vlag" src="img/vlag/se.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_se">Zweden</span><span class="land-meta" data-meta="10|126"></span></button></li><li><button type="button" data-land="no"><img class="vlag" src="img/vlag/no.svg" alt="" width="24" height="16"><span class="land-naam" data-t="land_no">Noorwegen</span><span class="land-meta" data-meta="10|125"></span></button></li><li class="meer"><div class="meer-vak"><span class="plus" aria-hidden="true">+</span><span class="land-naam" data-t="eu_meer">Meer op komst</span><span class="land-meta" data-t="eu_meer_meta">Nieuwe landen en competities</span></div></li></ul>
     </div>
     <div class="europa-kaart onthul" data-bron="img/stadionkaart.svg?v=3" style="aspect-ratio: 600 / 1099"></div>
@@ -655,7 +645,7 @@ document.addEventListener("taal", function (e) {
 </script>
 <script src="extra.js?v=18"></script>
 <script src="taal.js?v=25"></script>
-<script src="beweging.js?v=22"></script>
+<script src="beweging.js?v=23"></script>
 <script src="downloadbalk.js?v=1"></script>
 <script src="live.js?v=17"></script>
 </body>

@@ -6,31 +6,6 @@
   var cssScroll = window.CSS && CSS.supports && CSS.supports("animation-timeline: view()");
 
   // 0. Stadion (bovenaanzicht) rond de telefoons: tribunes, veldlijnen en vier lichtmasten
-  var STADION =
-    '<svg class="stadion" viewBox="0 0 400 560" aria-hidden="true">' +
-    '<defs><radialGradient id="lichtgloed"><stop offset="0" stop-color="#F9F5EB" stop-opacity=".55"/><stop offset="1" stop-color="#F9F5EB" stop-opacity="0"/></radialGradient></defs>' +
-    '<rect class="teken tribune" pathLength="1" x="8" y="8" width="384" height="544" rx="150"/>' +
-    '<rect class="rijen" x="26" y="26" width="348" height="508" rx="132"/>' +
-    '<rect class="teken binnen" pathLength="1" x="44" y="44" width="312" height="472" rx="112"/>' +
-    '<g class="veld">' +
-      '<rect class="teken" pathLength="1" x="88" y="78" width="224" height="404"/>' +
-      '<path class="teken" pathLength="1" d="M88 280H312"/>' +
-      '<circle class="teken" pathLength="1" cx="200" cy="280" r="38"/>' +
-      '<rect class="teken" pathLength="1" x="134" y="78" width="132" height="64"/>' +
-      '<rect class="teken" pathLength="1" x="168" y="78" width="64" height="22"/>' +
-      '<path class="teken" pathLength="1" d="M168 142A38 38 0 0 0 232 142"/>' +
-      '<rect class="teken" pathLength="1" x="134" y="418" width="132" height="64"/>' +
-      '<rect class="teken" pathLength="1" x="168" y="460" width="64" height="22"/>' +
-      '<path class="teken" pathLength="1" d="M168 418A38 38 0 0 1 232 418"/>' +
-    '</g>' +
-    '<g class="lichten">' +
-      [[52, 60], [348, 60], [52, 500], [348, 500]].map(function (p) {
-        return '<g class="mast"><circle class="lichtgloed" cx="' + p[0] + '" cy="' + p[1] + '" r="26"/><circle class="licht" cx="' + p[0] + '" cy="' + p[1] + '" r="3.5"/></g>';
-      }).join("") +
-    '</g></svg>';
-  document.querySelectorAll(".toestellen").forEach(function (el) {
-    el.insertAdjacentHTML("afterbegin", STADION);
-  });
   // 1. Banner: groen met vervaging zodra je een stukje scrolt; de kaart op de achtergrond schuift langzamer mee
   var kop = document.getElementById("kopbalk");
   var laag = document.querySelector(".kaartlaag-in");
