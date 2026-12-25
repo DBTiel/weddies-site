@@ -350,7 +350,7 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
 
 /* ---------- Voettekst (alle pagina's) ---------- */
 .voet { border-top: 1px solid rgba(249, 245, 235, .1); background: #011c12; color: var(--zacht); font-size: 15px; }
-.voet-in { max-width: 1120px; margin: 0 auto; padding: 56px 16px 40px; display: grid; grid-template-columns: 1.6fr 1fr 1fr 1fr; gap: 40px; }
+.voet-in { max-width: 1120px; margin: 0 auto; padding: 56px 16px 40px; display: grid; grid-template-columns: 1.6fr 1fr 1.3fr 1fr 1fr; gap: 32px; }
 .voet-merk .merk { color: var(--creme); margin-bottom: 14px; }
 .voet-merk p { margin: 0; max-width: 22em; line-height: 1.6; }
 .voet-kolom { display: flex; flex-direction: column; gap: 10px; }
@@ -703,3 +703,26 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
   .vraag summary { padding-top: 18px; padding-bottom: 18px; }
 }
 @media (max-width: 380px) { .landen { grid-template-columns: 1fr; } }
+
+/* ---------- Inhoudspagina's (scripts/maak-paginas.py) ---------- */
+.pagina-intro { max-width: 36em; margin: 16px auto 0; color: var(--zacht); font-size: 18px; line-height: 1.6; }
+.pagina-actie { margin: 36px 0 0; text-align: center; }
+.tekstpagina ol { padding-left: 22px; margin: 6px 0; }
+
+/* ---------- Vaste downloadknop op de telefoon (downloadbalk.js) ---------- */
+.downloadbalk { display: none; }
+@media (max-width: 760px) {
+  .downloadbalk {
+    position: fixed; left: 12px; right: 12px; bottom: calc(12px + env(safe-area-inset-bottom)); z-index: 60;
+    display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 10px 10px 10px 18px;
+    border: 1px solid var(--rand); border-radius: 18px; background: rgba(1, 36, 23, .96); box-shadow: 0 10px 30px rgba(0, 0, 0, .45);
+    visibility: hidden; opacity: 0; transform: translateY(20px); transition: transform .2s ease, opacity .2s ease, visibility .2s;
+  }
+  .downloadbalk.aan { visibility: visible; opacity: 1; transform: none; }
+  .downloadbalk strong, .downloadbalk small { display: block; line-height: 1.3; }
+  .downloadbalk small { color: var(--zacht); font-size: 13px; }
+  .downloadbalk a { padding: 12px 20px; border-radius: 12px; background: var(--creme); color: var(--groen); font-weight: 700; text-decoration: none; }
+  /* Kortere voorpagina: onderkant van de telefoons loopt weg */
+  .kenmerken .podium { max-height: 360px; overflow: hidden; -webkit-mask-image: linear-gradient(#000 78%, transparent); mask-image: linear-gradient(#000 78%, transparent); }
+}
+@media (prefers-reduced-motion: reduce) { .downloadbalk { transition: none; } }
