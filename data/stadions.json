@@ -1,5 +1,5 @@
 {
- "op": "2026-12-25",
+ "op": "2026-12-26",
  "competities": {
   "88": {
    "seizoen": 2026,
@@ -778,7 +778,7 @@
      "thuis_id": 3930,
      "uit": "AFC Amsterdam",
      "uit_id": 1252,
-     "stadion": ""
+     "stadion": "Sportpark Wesselopark"
     },
     {
      "aftrap": "2027-01-09T14:30:00+01:00",
@@ -810,7 +810,7 @@
      "thuis_id": 1238,
      "uit": "Quick Boys",
      "uit_id": 1272,
-     "stadion": "KWABO-stadion"
+     "stadion": "Hein Koning Stadion"
     },
     {
      "aftrap": "2027-01-09T15:00:00+01:00",
@@ -6702,7 +6702,7 @@
      "thuis_id": 899,
      "uit": "Palermo",
      "uit_id": 522,
-     "stadion": "Stadio Alberto Braglia"
+     "stadion": "Alberto Braglia"
     },
     {
      "aftrap": "2026-12-27T15:00:00+01:00",
@@ -6710,7 +6710,7 @@
      "thuis_id": 876,
      "uit": "Vicenza Virtus",
      "uit_id": 1584,
-     "stadion": "Citta di Arezzo"
+     "stadion": "Stadio Città di Arezzo"
     },
     {
      "aftrap": "2026-12-27T15:00:00+01:00",
@@ -6750,7 +6750,7 @@
      "thuis_id": 1578,
      "uit": "Carrarese",
      "uit_id": 1581,
-     "stadion": "Stadio Marco Druso"
+     "stadion": "Stadio Druso"
     }
    ]
   },
@@ -7166,7 +7166,7 @@
      "thuis_id": 227,
      "uit": "Estrela",
      "uit_id": 15130,
-     "stadion": ""
+     "stadion": "Estádio de São Miguel"
     },
     {
      "aftrap": "2026-12-28T19:00:00+01:00",
