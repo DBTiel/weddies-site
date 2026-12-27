@@ -1092,3 +1092,5 @@ html[data-thema="licht"] .pag-kaart img { filter: brightness(.6) saturate(1.3); 
 html:not(.js) .themas { display: none; }
 html[data-thema="licht"] .landen .plus { color: var(--knoptekst); }
 html[data-thema="licht"] .voet-onder { color: rgb(var(--inkt) / .7); }
+/* Menu open: de downloadknop onderaan gaat weg, anders ligt hij over de taal- en themaknoppen */
+body:has(.menu[open]) .downloadbalk { visibility: hidden; opacity: 0; transform: translateY(20px); pointer-events: none; }
