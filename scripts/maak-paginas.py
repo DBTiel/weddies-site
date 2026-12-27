@@ -109,9 +109,9 @@ LANGE_DAG = {"nl": "maandag dinsdag woensdag donderdag vrijdag zaterdag zondag".
 DAG = {"nl": "ma di wo do vr za zo".split(), "en": "Mon Tue Wed Thu Fri Sat Sun".split(), "de": "Mo. Di. Mi. Do. Fr. Sa. So.".split()}
 TIJDZONE = {"pt": "Europe/Lisbon", "eng": "Europe/London", "sco": "Europe/London"}
 PAD = {
-    "nl": {"thuis": "", "hop": "groundhopping", "over": "overstappen", "std": "stadions/"},
-    "en": {"thuis": "en/", "hop": "en/groundhopping", "over": "en/switch-from-futbology", "std": "en/grounds/"},
-    "de": {"thuis": "de/", "hop": "de/groundhopping", "over": "de/wechsel-von-futbology", "std": "de/stadien/"},
+    "nl": {"thuis": "", "hop": "groundhopping", "over": "overstappen", "std": "stadions/", "ons": "over-ons"},
+    "en": {"thuis": "en/", "hop": "en/groundhopping", "over": "en/switch-from-futbology", "std": "en/grounds/", "ons": "en/about"},
+    "de": {"thuis": "de/", "hop": "de/groundhopping", "over": "de/wechsel-von-futbology", "std": "de/stadien/", "ons": "de/ueber-uns"},
 }
 # Aantal competities in de app: totaal en per land (zelfde cijfers als op de voorpagina)
 IN_APP, IN_APP_LAND = 157, {"nl": 4, "be": 6, "de": 22, "eng": 11, "sco": 6, "fr": 6, "es": 27, "it": 14, "dk": 4, "pt": 7, "at": 6, "ch": 6, "pl": 7, "cz": 11, "se": 10, "no": 10}
@@ -774,10 +774,71 @@ def vaste_paginas():
 <p class="klein">Weddies steht in keiner Verbindung zu Futbology.</p>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="Die Weddies-Karte mit Spielen rund um London"></div>')
 
 
+def over_ons():
+    """Over ons: wie Weddies maakt, waarom, en waar we voor staan. Zonder namen of foto."""
+    ons = {t: PAD[t]["ons"] for t in TALEN}
+    beeld = '<div class="telefoon"><img src="{op}img/en-paspoort.webp" width="640" height="1387" alt="%s"></div>'
+    mail = '<a href="mailto:weddiesapp@gmail.com">weddiesapp@gmail.com</a>'
+    ld = [{"@type": "Organization", "@id": SITE + "#organization", "name": "Weddies", "url": SITE, "logo": SITE + "img/logo.png", "email": "weddiesapp@gmail.com",
+           "sameAs": ["https://www.instagram.com/weddiesapp/", "https://www.tiktok.com/@weddiesapp"]}]
+    schrijf("nl", ons, "Over ons | Weddies groundhopping-app", "Weddies wordt gemaakt door een klein team van twee voetbalfans in Nederland. Lees waarom we de app maken en waar we voor staan.",
+            "Over Weddies", "Weddies wordt gemaakt door een team van twee voetbalfans in Nederland. We bouwen de app, houden de gegevens bij en lezen elk bericht zelf.", f"""
+<h2>Waarom Weddies</h2>
+<p>Bijna elk weekend wordt er bij jou in de buurt gevoetbald, vaak in een stadion waar je nog nooit bent geweest. Zo’n wedstrijd vinden is lastiger dan het zou moeten zijn: je zoekt langs clubsites, speelschema’s en routes.</p>
+<p>Weddies zet al die wedstrijden op één kaart, van de hoogste divisie tot de lagere klassen. En ben je geweest, dan onthoudt de app het voor je: het stadion, de uitslag en hoe het was.</p>
+<h2>Waar we voor staan</h2>
+<ul>
+<li><strong>De basis is gratis.</strong> De kaart, het logboek en het paspoort kosten niets.</li>
+<li><strong>Geen reclame, geen tracking.</strong> Weddies Plus is een optioneel abonnement. Daarmee betalen we de app, niet met jouw gegevens.</li>
+<li><strong>Je logboek is van jou.</strong> Je hebt geen account nodig en je exporteert alles wanneer je wilt.</li>
+<li><strong>Elk stadion telt.</strong> Een veld met één tribune hoort net zo goed op de kaart als een stadion in de Premier League.</li>
+</ul>
+<h2>Weddies nu</h2>
+<p>Weddies is er voor iPhone, in het Nederlands, Engels en Duits. Je vindt er {IN_APP} competities en 2.659 stadions in zestien landen. Er komen landen en competities bij, en in 2027 verwachten we de Android-versie.</p>
+<h2>Contact</h2>
+<p>Mis je een stadion, klopt er iets niet of heb je een idee? Mail ons op {mail}. De beste verbeteringen komen van mensen die er elk weekend op uit gaan.</p>
+<p>Schrijf je over voetbal of groundhopping? We sturen je graag het logo, schermafbeeldingen en antwoord op je vragen.</p>""", beeld=beeld % "Het paspoort in Weddies met bezochte stadions op de kaart", ld_extra=ld)
+    schrijf("en", ons, "About us | Weddies groundhopping app", "Weddies is made by a small team of two football fans in the Netherlands. Read why we make the app and what we stand for.",
+            "About Weddies", "Weddies is made by a team of two football fans in the Netherlands. We build the app, look after the data and read every message ourselves.", f"""
+<h2>Why Weddies</h2>
+<p>There’s football near you almost every weekend, often at a ground you’ve never been to. Finding that match is harder than it should be: you end up searching club websites, fixture lists and directions.</p>
+<p>Weddies puts all those matches on one map, from the top flight down to the lower leagues. And once you’ve been, the app remembers it for you: the ground, the score and what it was like.</p>
+<h2>What we stand for</h2>
+<ul>
+<li><strong>The essentials are free.</strong> The map, the logbook and the passport cost nothing.</li>
+<li><strong>No ads, no tracking.</strong> Weddies Plus is an optional subscription. That’s how we pay for the app, not with your data.</li>
+<li><strong>Your logbook is yours.</strong> You don’t need an account, and you can export everything whenever you like.</li>
+<li><strong>Every ground counts.</strong> A pitch with a single stand belongs on the map just as much as a Premier League stadium.</li>
+</ul>
+<h2>Weddies today</h2>
+<p>Weddies is available for iPhone in English, Dutch and German. It covers {IN_APP} leagues and 2,659 grounds in sixteen countries. More countries and leagues are on the way, and we expect the Android version in 2027.</p>
+<h2>Get in touch</h2>
+<p>Missing a ground, spotted a mistake or got an idea? Email us at {mail}. The best improvements come from people who are out at a match every weekend.</p>
+<p>Writing about football or groundhopping? We’re happy to send you our logo, screenshots and answers to your questions.</p>""", beeld=beeld % "The Weddies passport with visited grounds on the map", ld_extra=ld)
+    schrijf("de", ons, "Über uns | Weddies Groundhopping-App", "Weddies wird von einem kleinen Team aus zwei Fußballfans in den Niederlanden gemacht. Lies, warum wir die App machen und wofür wir stehen.",
+            "Über Weddies", "Weddies wird von einem Team aus zwei Fußballfans in den Niederlanden gemacht. Wir bauen die App, pflegen die Daten und lesen jede Nachricht selbst.", f"""
+<h2>Warum Weddies</h2>
+<p>Fast jedes Wochenende wird in deiner Nähe Fußball gespielt, oft in einem Stadion, in dem du noch nie warst. So ein Spiel zu finden ist schwieriger, als es sein sollte: Man sucht auf Vereinsseiten, in Spielplänen und nach dem Weg.</p>
+<p>Weddies zeigt all diese Spiele auf einer Karte, von der höchsten Liga bis in die unteren Klassen. Und warst du dort, merkt sich die App alles für dich: das Stadion, das Ergebnis und wie es war.</p>
+<h2>Wofür wir stehen</h2>
+<ul>
+<li><strong>Das Wichtigste ist kostenlos.</strong> Karte, Logbuch und Pass kosten nichts.</li>
+<li><strong>Keine Werbung, kein Tracking.</strong> Weddies Plus ist ein optionales Abo. Damit finanzieren wir die App, nicht mit deinen Daten.</li>
+<li><strong>Dein Logbuch gehört dir.</strong> Du brauchst keinen Account und kannst jederzeit alles exportieren.</li>
+<li><strong>Jeder Ground zählt.</strong> Ein Platz mit nur einer Tribüne gehört genauso auf die Karte wie ein Stadion der Premier League.</li>
+</ul>
+<h2>Weddies heute</h2>
+<p>Weddies gibt es fürs iPhone auf Deutsch, Englisch und Niederländisch. Du findest dort {IN_APP} Ligen und 2.659 Stadien in sechzehn Ländern. Weitere Länder und Ligen folgen, und 2027 erwarten wir die Android-Version.</p>
+<h2>Kontakt</h2>
+<p>Fehlt ein Stadion, stimmt etwas nicht oder hast du eine Idee? Schreib uns an {mail}. Die besten Verbesserungen kommen von Leuten, die jedes Wochenende unterwegs sind.</p>
+<p>Du schreibst über Fußball oder Groundhopping? Wir schicken dir gern Logo, Screenshots und Antworten auf deine Fragen.</p>""", beeld=beeld % "Der Weddies-Pass mit besuchten Stadien auf der Karte", ld_extra=ld)
+
+
 if "--ophalen" in sys.argv:
     ophalen()
     logos_ophalen()
 vaste_paginas()
+over_ons()
 if DATA.exists():
     stadionpaginas(goed(json.loads(DATA.read_text(encoding="utf-8"))))
 subprocess.run([sys.executable, str(ROOT / "scripts" / "maak-talen.py")], check=True)

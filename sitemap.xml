@@ -277,6 +277,13 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/grounds/tweede-divisie"/>
   </url>
   <url>
+    <loc>https://weddiesapp.com/de/ueber-uns</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/over-ons"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/about"/>
+  </url>
+  <url>
     <loc>https://weddiesapp.com/de/wechsel-von-futbology</loc>
     <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/overstappen"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/switch-from-futbology"/>
@@ -289,6 +296,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/"/>
+  </url>
+  <url>
+    <loc>https://weddiesapp.com/en/about</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/over-ons"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/about"/>
   </url>
   <url>
     <loc>https://weddiesapp.com/en/groundhopping</loc>
@@ -565,6 +579,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/groundhopping"/>
     <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/groundhopping"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/groundhopping"/>
+  </url>
+  <url>
+    <loc>https://weddiesapp.com/over-ons</loc>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://weddiesapp.com/over-ons"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://weddiesapp.com/en/about"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://weddiesapp.com/de/ueber-uns"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://weddiesapp.com/en/about"/>
   </url>
   <url>
     <loc>https://weddiesapp.com/overstappen</loc>
