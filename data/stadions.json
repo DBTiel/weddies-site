@@ -1509,9 +1509,9 @@
      "stadion": "Old Trafford",
      "plaats": "Manchester",
      "volgende": {
-      "aftrap": "2026-12-27T17:30:00+01:00",
-      "uit": "Nottingham Forest",
-      "uit_id": 65
+      "aftrap": "2026-12-30T20:30:00+01:00",
+      "uit": "Sunderland",
+      "uit_id": 746
      }
     },
     {
@@ -1560,14 +1560,6 @@
     }
    ],
    "komend": [
-    {
-     "aftrap": "2026-12-27T17:30:00+01:00",
-     "thuis": "Manchester United",
-     "thuis_id": 33,
-     "uit": "Nottingham Forest",
-     "uit_id": 65,
-     "stadion": "Old Trafford"
-    },
     {
      "aftrap": "2026-12-27T20:00:00+01:00",
      "thuis": "Crystal Palace",
@@ -1623,6 +1615,14 @@
      "uit": "Arsenal",
      "uit_id": 42,
      "stadion": "Craven Cottage"
+    },
+    {
+     "aftrap": "2026-12-30T20:30:00+01:00",
+     "thuis": "Manchester United",
+     "thuis_id": 33,
+     "uit": "Sunderland",
+     "uit_id": 746,
+     "stadion": "Old Trafford"
     }
    ]
   },
@@ -6538,9 +6538,9 @@
      "stadion": "Stadio Dino Manuzzi",
      "plaats": "Cesena",
      "volgende": {
-      "aftrap": "2026-12-27T17:15:00+01:00",
-      "uit": "Pisa",
-      "uit_id": 801
+      "aftrap": "2027-01-09T15:00:00+01:00",
+      "uit": "Modena",
+      "uit_id": 899
      }
     },
     {
@@ -6689,14 +6689,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-27T17:15:00+01:00",
-     "thuis": "Cesena",
-     "thuis_id": 509,
-     "uit": "Pisa",
-     "uit_id": 801,
-     "stadion": "Dino Manuzzi"
-    },
-    {
      "aftrap": "2026-12-27T19:30:00+01:00",
      "thuis": "Sampdoria",
      "thuis_id": 498,
@@ -6751,6 +6743,14 @@
      "uit": "Benevento",
      "uit_id": 506,
      "stadion": "Stadio Marco Druso"
+    },
+    {
+     "aftrap": "2027-01-09T17:15:00+01:00",
+     "thuis": "Palermo",
+     "thuis_id": 522,
+     "uit": "Empoli",
+     "uit_id": 511,
+     "stadion": "Stadio Renzo Barbera"
     }
    ]
   },
@@ -7120,9 +7120,9 @@
      "stadion": "Estádio de São Miguel",
      "plaats": "Ponta Delgada",
      "volgende": {
-      "aftrap": "2026-12-27T16:30:00+01:00",
-      "uit": "Estrela",
-      "uit_id": 15130
+      "aftrap": "2027-01-24T17:00:00+01:00",
+      "uit": "Académico de Viseu",
+      "uit_id": 238
      }
     },
     {
@@ -7160,14 +7160,6 @@
     }
    ],
    "komend": [
-    {
-     "aftrap": "2026-12-27T16:30:00+01:00",
-     "thuis": "Santa Clara",
-     "thuis_id": 227,
-     "uit": "Estrela",
-     "uit_id": 15130,
-     "stadion": "Estádio de São Miguel"
-    },
     {
      "aftrap": "2026-12-28T19:00:00+01:00",
      "thuis": "Marítimo",
@@ -7223,6 +7215,14 @@
      "uit": "Santa Clara",
      "uit_id": 227,
      "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-03T16:30:00+01:00",
+     "thuis": "Moreirense",
+     "thuis_id": 215,
+     "uit": "Académico de Viseu",
+     "uit_id": 238,
+     "stadion": "Parque Joaquim de Almeida Freitas"
     }
    ]
   },
