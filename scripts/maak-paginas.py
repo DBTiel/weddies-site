@@ -298,7 +298,15 @@ def schrijf(taal, paden, titel, omschrijving, h1, intro, inhoud, kruimel=None, b
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6825059918">
 <script type="application/ld+json">{json.dumps({"@context": "https://schema.org", "@graph": ld}, ensure_ascii=False)}</script>
-<script>document.documentElement.classList.add("js");</script>
+<script>
+(function (d) {{
+  d.classList.add("js");
+  // Thema: eigen keuze, anders de instelling van het apparaat, anders donker (thema.js doet de knoppen)
+  var t; try {{ t = localStorage.getItem("thema"); }} catch (e) {{}}
+  if (t !== "licht" && t !== "donker") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "licht" : "donker";
+  d.setAttribute("data-thema", t);
+}})(document.documentElement);
+</script>
 <link rel="stylesheet" href="{op}{CSS}">
 </head>
 <body class="voorpagina subpagina">

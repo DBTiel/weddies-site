@@ -3,7 +3,7 @@
 <html lang="en" data-vaste-taal>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WZRJfWvsnNCPcxzZwvyhovnZGqhZaC+8gPGPRbx6wTk=' 'sha256-QCMr144Hsjtv2LgIMHPXFvC9Egr8F84KwiYrO9YBJTs=' 'sha256-tIfXrewCVGCSVdsQj+CRKtGGSFezJgYVTmElDqlexog='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zTS6mhSyq/HEujq1h7ayIUC1YMvolUI4cbj2k2LjwTw=' 'sha256-QCMr144Hsjtv2LgIMHPXFvC9Egr8F84KwiYrO9YBJTs=' 'sha256-tIfXrewCVGCSVdsQj+CRKtGGSFezJgYVTmElDqlexog='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Weddies: groundhopping app for football matches near you</title>
 <meta name="description" content="Weddies is a free groundhopping app for iPhone. See every football match near you on one map and keep a log of every ground you visit.">
@@ -27,8 +27,16 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6825059918">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://weddiesapp.com/#website", "name": "Weddies", "alternateName": ["Weddies Groundhopping", "Weddies app"], "url": "https://weddiesapp.com/", "inLanguage": ["nl", "en", "de"], "publisher": {"@id": "https://weddiesapp.com/#organisatie"}}, {"@type": "Organization", "@id": "https://weddiesapp.com/#organisatie", "name": "Weddies", "url": "https://weddiesapp.com/", "logo": "https://weddiesapp.com/img/logo.png", "email": "weddiesapp@gmail.com", "sameAs": ["https://www.instagram.com/weddiesapp/", "https://www.tiktok.com/@weddiesapp"]}, {"@type": "MobileApplication", "@id": "https://weddiesapp.com/#app", "name": "Weddies - Groundhopping", "alternateName": "Weddies", "operatingSystem": "iOS", "applicationCategory": "SportsApplication", "description": "Weddies is a free groundhopping app for iPhone. See every football match near you on one map and keep a log of every ground you visit.", "url": "https://weddiesapp.com/", "installUrl": "https://apps.apple.com/app/weddies-groundhopping/id6825059918", "downloadUrl": "https://apps.apple.com/app/weddies-groundhopping/id6825059918", "sameAs": "https://apps.apple.com/app/weddies-groundhopping/id6825059918", "image": "https://weddiesapp.com/img/og.jpg", "inLanguage": ["nl", "en", "de"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@id": "https://weddiesapp.com/#organisatie"}}]}</script>
-<script>document.documentElement.classList.add("js");</script>
-<link rel="stylesheet" href="../style.css?v=35">
+<script>
+(function (d) {
+  d.classList.add("js");
+  // Thema: eigen keuze, anders de instelling van het apparaat, anders donker (thema.js doet de knoppen)
+  var t; try { t = localStorage.getItem("thema"); } catch (e) {}
+  if (t !== "licht" && t !== "donker") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "licht" : "donker";
+  d.setAttribute("data-thema", t);
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="../style.css?v=36">
 </head>
 <body class="voorpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
@@ -58,6 +66,10 @@
             <a href="../" hreflang="nl" data-kies="nl">NL</a>
             <a href="../en/" hreflang="en" data-kies="en" aria-current="true">EN</a>
             <a href="../de/" hreflang="de" data-kies="de">DE</a>
+          </div>
+          <div class="themas" role="group" aria-label="Thema / Theme / Design">
+            <button type="button" data-kies-thema="donker" aria-pressed="true" data-t="th_donker">Dark</button>
+            <button type="button" data-kies-thema="licht" aria-pressed="false" data-t="th_licht">Light</button>
           </div>
         </div>
       </details>
@@ -676,7 +688,8 @@ document.addEventListener("taal", function (e) {
 });
 </script>
 <script src="../extra.js?v=20"></script>
-<script src="../taal.js?v=27"></script>
+<script src="../thema.js?v=1"></script>
+<script src="../taal.js?v=28"></script>
 <script src="../beweging.js?v=25"></script>
 <script src="../downloadbalk.js?v=2"></script>
 <script src="../live.js?v=19"></script>
