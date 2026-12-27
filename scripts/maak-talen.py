@@ -107,7 +107,7 @@ def beveilig():
         hashes = " ".join(dict.fromkeys(
             "'sha256-" + base64.b64encode(hashlib.sha256(x.encode()).digest()).decode() + "'" for x in scripts))
         policy = ("default-src 'self'; script-src 'self' " + hashes + "; style-src 'self' 'unsafe-inline'; img-src 'self' data:; "
-                  "connect-src 'self' https://kithaversweddies.github.io https://formsubmit.co; "
+                  "connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; "
                   "form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'")
         s = s.replace('<meta charset="utf-8">\n', f'<meta charset="utf-8">\n<meta http-equiv="Content-Security-Policy" content="{policy}">\n', 1)
         if s != oud:

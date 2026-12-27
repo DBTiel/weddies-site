@@ -1,8 +1,10 @@
 // Echte wedstrijden van vandaag op de voorpagina: de teller boven de band en de band zelf.
-// Bron: dezelfde openbare bestanden als de app (GitHub Pages van weddies-data). Lukt het ophalen niet,
-// dan blijft de band met competitienamen gewoon staan.
+// Bron: dezelfde openbare bestanden als de app (Supabase, live elke paar minuten bijgewerkt). Lukt dat niet, dan de
+// kopie op GitHub Pages: die loopt uren achter, dus daaruit tonen we geen LIVE of stand. Lukt niets, dan blijft de
+// band met competitienamen gewoon staan.
 (function () {
-  var BRON = "https://kithaversweddies.github.io/weddies-data/wedstrijden/";
+  var BRON = "https://fltzibppgreiyuvtssro.supabase.co/storage/v1/object/public/data/wedstrijden/";
+  var RESERVE = "https://kithaversweddies.github.io/weddies-data/wedstrijden/";
   // Vlag per land (naam zoals in de bestanden). De bestanden bevatten precies de competities die Weddies volgt,
   // dus we tellen alles, net als de app. Eerst stond hier een vaste lijst van 100 competities: die liep achter
   // toen er landen bijkwamen (site 31 wedstrijden, app 43).
@@ -19,9 +21,19 @@
     // de bestanden zijn per Nederlandse datum
     return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Amsterdam" }).format(d);
   }
+  function lees(bron, dag) {
+    return fetch(bron + dag + ".json?t=" + Math.floor(Date.now() / 6e4), { cache: "no-store" })
+      .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); });
+  }
   function haal(dag) {
-    return fetch(BRON + dag + ".json?t=" + Math.floor(Date.now() / 6e4), { cache: "no-store" })
-      .then(function (r) { return r.ok ? r.json() : { wedstrijden: [] }; })
+    return lees(BRON, dag)
+      .catch(function () {
+        return lees(RESERVE, dag).then(function (j) {
+          (j.wedstrijden || []).forEach(function (m) { if (LIVE[m.status]) m.status = "NS"; });
+          return j;
+        });
+      })
+      .catch(function () { return { wedstrijden: [] }; })
       .then(function (j) {
         var comps = j.competities || {};
         return (j.wedstrijden || []).map(function (m) {
@@ -33,6 +45,7 @@
   function T() { return (window.TEKSTEN || {})[document.documentElement.lang] || {}; }
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]; }); }
 
+  var vorige = "";
   var staat = null; // { vandaag: [...], morgen: [...] }
 
   function telTekst() {
@@ -75,6 +88,8 @@
     var html = items.map(function (i) { return "<li>" + i.html + "</li>"; }).join("");
     var kopie = items.map(function (i) { return '<li aria-hidden="true">' + i.html + "</li>"; }).join("");
     var rustig = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (html === vorige) return; // niets veranderd: de band loopt gewoon door
+    vorige = html;
     spoor.innerHTML = html + (rustig ? "" : kopie);
     spoor.style.animationDuration = Math.max(40, items.length * 4.5) + "s";
     spoor.classList.add("wedstrijden");
@@ -87,10 +102,16 @@
     bouwBand();
   }
 
-  Promise.all([haal(datum(0)), haal(datum(1))]).then(function (r) {
-    staat = { vandaag: r[0], morgen: r[1] };
-    zet();
-  }).catch(function () { /* geen verbinding: band met competities blijft */ });
+  function ververs() {
+    return Promise.all([haal(datum(0)), haal(datum(1))]).then(function (r) {
+      if (staat && !r[0].length && !r[1].length) return; // even geen verbinding: laat staan wat er staat
+      staat = { vandaag: r[0], morgen: r[1] };
+      zet();
+    }).catch(function () { /* geen verbinding: band met competities blijft */ });
+  }
+  ververs();
+  // Standen bijhouden zolang de pagina open en zichtbaar is
+  setInterval(function () { if (!document.hidden) ververs(); }, 12e4);
 
   document.addEventListener("taal", function () { zet(); });
 })();
