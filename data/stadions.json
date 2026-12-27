@@ -839,9 +839,9 @@
      "stadion": "Lotto Park",
      "plaats": "Anderlecht",
      "volgende": {
-      "aftrap": "2026-12-27T13:30:00+01:00",
-      "uit": "St. Truiden",
-      "uit_id": 735
+      "aftrap": "2027-01-30T17:00:00+01:00",
+      "uit": "Gent",
+      "uit_id": 631
      }
     },
     {
@@ -894,9 +894,9 @@
      "stadion": "Cegeka Arena",
      "plaats": "Genk",
      "volgende": {
-      "aftrap": "2026-12-27T16:00:00+01:00",
-      "uit": "Lommel United",
-      "uit_id": 259
+      "aftrap": "2027-01-23T17:00:00+01:00",
+      "uit": "Zulte Waregem",
+      "uit_id": 600
      }
     },
     {
@@ -1034,22 +1034,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-27T13:30:00+01:00",
-     "thuis": "Anderlecht",
-     "thuis_id": 554,
-     "uit": "St. Truiden",
-     "uit_id": 735,
-     "stadion": "Lotto Park"
-    },
-    {
-     "aftrap": "2026-12-27T16:00:00+01:00",
-     "thuis": "Genk",
-     "thuis_id": 742,
-     "uit": "Lommel United",
-     "uit_id": 259,
-     "stadion": "Cegeka Arena"
-    },
-    {
      "aftrap": "2026-12-27T18:30:00+01:00",
      "thuis": "Gent",
      "thuis_id": 631,
@@ -1096,6 +1080,22 @@
      "uit": "KV Mechelen",
      "uit_id": 266,
      "stadion": "Bosuilstadion"
+    },
+    {
+     "aftrap": "2027-01-16T20:45:00+01:00",
+     "thuis": "KVC Westerlo",
+     "thuis_id": 261,
+     "uit": "Kortrijk",
+     "uit_id": 734,
+     "stadion": "Het Kuipje"
+    },
+    {
+     "aftrap": "2027-01-17T13:30:00+01:00",
+     "thuis": "St. Truiden",
+     "thuis_id": 735,
+     "uit": "Standard Liège",
+     "uit_id": 733,
+     "stadion": "Daio Wasabi Stayen"
     }
    ]
   },
@@ -1410,9 +1410,9 @@
      "stadion": "Coventry Building Society Arena",
      "plaats": "Coventry",
      "volgende": {
-      "aftrap": "2026-12-27T15:00:00+01:00",
-      "uit": "Chelsea",
-      "uit_id": 49
+      "aftrap": "2026-12-30T20:30:00+01:00",
+      "uit": "Brentford",
+      "uit_id": 55
      }
     },
     {
@@ -1561,14 +1561,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-27T15:00:00+01:00",
-     "thuis": "Coventry",
-     "thuis_id": 1346,
-     "uit": "Chelsea",
-     "uit_id": 49,
-     "stadion": "Coventry Building Society Arena"
-    },
-    {
      "aftrap": "2026-12-27T17:30:00+01:00",
      "thuis": "Manchester United",
      "thuis_id": 33,
@@ -1623,6 +1615,14 @@
      "uit": "Bournemouth",
      "uit_id": 35,
      "stadion": "Selhurst Park"
+    },
+    {
+     "aftrap": "2026-12-30T20:30:00+01:00",
+     "thuis": "Fulham",
+     "thuis_id": 36,
+     "uit": "Arsenal",
+     "uit_id": 42,
+     "stadion": "Craven Cottage"
     }
    ]
   },
@@ -1925,7 +1925,7 @@
      "thuis_id": 69,
      "uit": "Sheffield Utd",
      "uit_id": 62,
-     "stadion": "Pride Park"
+     "stadion": "Pride Park Stadium"
     },
     {
      "aftrap": "2026-12-29T20:45:00+01:00",
@@ -2236,7 +2236,7 @@
      "thuis_id": 1333,
      "uit": "Luton",
      "uit_id": 1359,
-     "stadion": "The Cherry Red Records Stadium"
+     "stadion": "Plough Lane"
     },
     {
      "aftrap": "2026-12-29T20:45:00+01:00",
@@ -2244,7 +2244,7 @@
      "thuis_id": 747,
      "uit": "Burton Albion",
      "uit_id": 748,
-     "stadion": "Oakwell"
+     "stadion": "Oakwell Ground"
     },
     {
      "aftrap": "2026-12-29T20:45:00+01:00",
@@ -2260,7 +2260,7 @@
      "thuis_id": 1832,
      "uit": "Oxford United",
      "uit_id": 1338,
-     "stadion": "Hayes Lane"
+     "stadion": "Copperjax Community Stadium"
     },
     {
      "aftrap": "2026-12-29T20:45:00+01:00",
@@ -2276,7 +2276,7 @@
      "thuis_id": 1373,
      "uit": "Leicester",
      "uit_id": 46,
-     "stadion": "Brisbane Road"
+     "stadion": "Matchroom Stadium"
     },
     {
      "aftrap": "2026-12-29T20:45:00+01:00",
@@ -2292,7 +2292,7 @@
      "thuis_id": 74,
      "uit": "Mansfield Town",
      "uit_id": 1374,
-     "stadion": "Hillsborough"
+     "stadion": "Hillsborough Stadium"
     }
    ]
   },
@@ -2571,7 +2571,7 @@
      "thuis_id": 1360,
      "uit": "Rotherham",
      "uit_id": 73,
-     "stadion": "The Wham Stadium"
+     "stadion": "The Crown Ground"
     },
     {
      "aftrap": "2026-12-29T20:45:00+01:00",
@@ -2579,7 +2579,7 @@
      "thuis_id": 1361,
      "uit": "Crawley Town",
      "uit_id": 1362,
-     "stadion": ""
+     "stadion": "Colchester Community Stadium"
     },
     {
      "aftrap": "2026-12-29T20:45:00+01:00",
@@ -4529,9 +4529,9 @@
      "stadion": "Tynecastle Park",
      "plaats": "Edinburgh",
      "volgende": {
-      "aftrap": "2026-12-27T13:00:00+01:00",
-      "uit": "Hibernian",
-      "uit_id": 249
+      "aftrap": "2027-01-02T16:00:00+01:00",
+      "uit": "Kilmarnock",
+      "uit_id": 250
      }
     },
     {
@@ -4603,14 +4603,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-27T13:00:00+01:00",
-     "thuis": "Heart of Midlothian",
-     "thuis_id": 254,
-     "uit": "Hibernian",
-     "uit_id": 249,
-     "stadion": "Tynecastle Park"
-    },
-    {
      "aftrap": "2026-12-30T20:45:00+01:00",
      "thuis": "Aberdeen",
      "thuis_id": 252,
@@ -4665,6 +4657,14 @@
      "uit": "Dundee Utd",
      "uit_id": 1386,
      "stadion": "Dens Park"
+    },
+    {
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Falkirk",
+     "thuis_id": 1389,
+     "uit": "Hibernian",
+     "uit_id": 249,
+     "stadion": "Falkirk Stadium"
     }
    ]
   },
@@ -6472,9 +6472,9 @@
      "stadion": "Citta di Arezzo",
      "plaats": "Arezzo",
      "volgende": {
-      "aftrap": "2026-12-27T15:00:00+01:00",
-      "uit": "Vicenza Virtus",
-      "uit_id": 1584
+      "aftrap": "2027-01-09T19:30:00+01:00",
+      "uit": "Hellas Verona",
+      "uit_id": 504
      }
     },
     {
@@ -6527,9 +6527,9 @@
      "stadion": "Stadio Nicola Ceravolo",
      "plaats": "Catanzaro",
      "volgende": {
-      "aftrap": "2026-12-27T15:00:00+01:00",
-      "uit": "Empoli",
-      "uit_id": 511
+      "aftrap": "2027-01-16T17:15:00+01:00",
+      "uit": "Cesena",
+      "uit_id": 509
      }
     },
     {
@@ -6549,9 +6549,9 @@
      "stadion": "Stadio Giovanni Zini",
      "plaats": "Cremona",
      "volgende": {
-      "aftrap": "2026-12-27T15:00:00+01:00",
-      "uit": "Ascoli",
-      "uit_id": 507
+      "aftrap": "2027-01-17T17:15:00+01:00",
+      "uit": "Vicenza Virtus",
+      "uit_id": 1584
      }
     },
     {
@@ -6593,9 +6593,9 @@
      "stadion": "Stadio Danilo Martelli",
      "plaats": "Mantova",
      "volgende": {
-      "aftrap": "2026-12-27T15:00:00+01:00",
-      "uit": "Padova",
-      "uit_id": 870
+      "aftrap": "2027-01-09T15:00:00+01:00",
+      "uit": "Carrarese",
+      "uit_id": 1581
      }
     },
     {
@@ -6604,9 +6604,9 @@
      "stadion": "Stadio Alberto Braglia",
      "plaats": "Modena",
      "volgende": {
-      "aftrap": "2026-12-27T12:30:00+01:00",
-      "uit": "Palermo",
-      "uit_id": 522
+      "aftrap": "2027-01-23T15:00:00+01:00",
+      "uit": "Carrarese",
+      "uit_id": 1581
      }
     },
     {
@@ -6659,9 +6659,9 @@
      "stadion": "Stadio Marco Druso",
      "plaats": "Bolzano",
      "volgende": {
-      "aftrap": "2026-12-27T15:00:00+01:00",
-      "uit": "Carrarese",
-      "uit_id": 1581
+      "aftrap": "2027-01-09T15:00:00+01:00",
+      "uit": "Benevento",
+      "uit_id": 506
      }
     },
     {
@@ -6681,69 +6681,13 @@
      "stadion": "Stadio Comunale",
      "plaats": "Chiavari",
      "volgende": {
-      "aftrap": "2026-12-27T15:00:00+01:00",
-      "uit": "Benevento",
-      "uit_id": 506
+      "aftrap": "2027-01-23T19:30:00+01:00",
+      "uit": "Sampdoria",
+      "uit_id": 498
      }
     }
    ],
    "komend": [
-    {
-     "aftrap": "2026-12-27T12:30:00+01:00",
-     "thuis": "Modena",
-     "thuis_id": 899,
-     "uit": "Palermo",
-     "uit_id": 522,
-     "stadion": "Alberto Braglia"
-    },
-    {
-     "aftrap": "2026-12-27T15:00:00+01:00",
-     "thuis": "Arezzo",
-     "thuis_id": 876,
-     "uit": "Vicenza Virtus",
-     "uit_id": 1584,
-     "stadion": "Stadio Città di Arezzo"
-    },
-    {
-     "aftrap": "2026-12-27T15:00:00+01:00",
-     "thuis": "Catanzaro",
-     "thuis_id": 1687,
-     "uit": "Empoli",
-     "uit_id": 511,
-     "stadion": "Stadio Nicola Ceravolo"
-    },
-    {
-     "aftrap": "2026-12-27T15:00:00+01:00",
-     "thuis": "Cremonese",
-     "thuis_id": 520,
-     "uit": "Ascoli",
-     "uit_id": 507,
-     "stadion": "Stadio Giovanni Zini"
-    },
-    {
-     "aftrap": "2026-12-27T15:00:00+01:00",
-     "thuis": "Virtus Entella",
-     "thuis_id": 527,
-     "uit": "Benevento",
-     "uit_id": 506,
-     "stadion": "Stadio Comunale"
-    },
-    {
-     "aftrap": "2026-12-27T15:00:00+01:00",
-     "thuis": "Mantova",
-     "thuis_id": 1693,
-     "uit": "Padova",
-     "uit_id": 870,
-     "stadion": "Stadio Danilo Martelli"
-    },
-    {
-     "aftrap": "2026-12-27T15:00:00+01:00",
-     "thuis": "Südtirol",
-     "thuis_id": 1578,
-     "uit": "Carrarese",
-     "uit_id": 1581,
-     "stadion": "Stadio Druso"
-    },
     {
      "aftrap": "2026-12-27T17:15:00+01:00",
      "thuis": "Cesena",
@@ -6751,6 +6695,62 @@
      "uit": "Pisa",
      "uit_id": 801,
      "stadion": "Dino Manuzzi"
+    },
+    {
+     "aftrap": "2026-12-27T19:30:00+01:00",
+     "thuis": "Sampdoria",
+     "thuis_id": 498,
+     "uit": "Hellas Verona",
+     "uit_id": 504,
+     "stadion": "Luigi Ferraris"
+    },
+    {
+     "aftrap": "2027-01-09T15:00:00+01:00",
+     "thuis": "Cesena",
+     "thuis_id": 509,
+     "uit": "Modena",
+     "uit_id": 899,
+     "stadion": "Stadio Dino Manuzzi"
+    },
+    {
+     "aftrap": "2027-01-09T15:00:00+01:00",
+     "thuis": "Juve Stabia",
+     "thuis_id": 863,
+     "uit": "Sampdoria",
+     "uit_id": 498,
+     "stadion": "Stadio Romeo Menti"
+    },
+    {
+     "aftrap": "2027-01-09T15:00:00+01:00",
+     "thuis": "Vicenza Virtus",
+     "thuis_id": 1584,
+     "uit": "Virtus Entella",
+     "uit_id": 527,
+     "stadion": "Stadio Romeo Menti"
+    },
+    {
+     "aftrap": "2027-01-09T15:00:00+01:00",
+     "thuis": "Mantova",
+     "thuis_id": 1693,
+     "uit": "Carrarese",
+     "uit_id": 1581,
+     "stadion": "Stadio Danilo Martelli"
+    },
+    {
+     "aftrap": "2027-01-09T15:00:00+01:00",
+     "thuis": "Padova",
+     "thuis_id": 870,
+     "uit": "Cremonese",
+     "uit_id": 520,
+     "stadion": "Stadio Euganeo"
+    },
+    {
+     "aftrap": "2027-01-09T15:00:00+01:00",
+     "thuis": "Südtirol",
+     "thuis_id": 1578,
+     "uit": "Benevento",
+     "uit_id": 506,
+     "stadion": "Stadio Marco Druso"
     }
    ]
   },
@@ -7198,7 +7198,7 @@
      "thuis_id": 4716,
      "uit": "Famalicão",
      "uit_id": 242,
-     "stadion": ""
+     "stadion": "Estadio Municipal de Rio Maior"
     },
     {
      "aftrap": "2026-12-29T21:45:00+01:00",
@@ -7206,7 +7206,7 @@
      "thuis_id": 211,
      "uit": "Sporting CP",
      "uit_id": 228,
-     "stadion": ""
+     "stadion": "Estádio da Luz"
     },
     {
      "aftrap": "2026-12-30T21:15:00+01:00",
