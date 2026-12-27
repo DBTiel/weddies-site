@@ -28,3 +28,26 @@
   window.addEventListener("storage", function (e) { if (e.key === "thema") zet(bewaard() || apparaat()); });
   zet(d.getAttribute("data-thema") || "donker");
 })();
+
+/* Veelgestelde vragen: soepel open- en dichtschuiven. Zonder dit script werken ze gewoon, maar dan zonder beweging. */
+document.querySelectorAll("details.vraag").forEach(function (vraag) {
+  var kop = vraag.querySelector("summary"), beweging = null;
+  kop.addEventListener("click", function (e) {
+    if (!vraag.animate || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    e.preventDefault();
+    var van = vraag.offsetHeight, openen = !vraag.open || vraag.classList.contains("sluit");
+    if (beweging) beweging.cancel();
+    vraag.open = true;
+    vraag.classList.toggle("sluit", !openen);
+    var rand = vraag.offsetHeight - vraag.clientHeight;
+    var naar = openen ? vraag.offsetHeight : kop.offsetHeight + rand;
+    vraag.style.overflow = "hidden";
+    beweging = vraag.animate({ height: [van + "px", naar + "px"] }, { duration: 280, easing: "cubic-bezier(.3,.7,.2,1)" });
+    beweging.onfinish = function () {
+      beweging = null;
+      if (!openen) vraag.open = false;
+      vraag.classList.remove("sluit");
+      vraag.style.overflow = "";
+    };
+  });
+});
