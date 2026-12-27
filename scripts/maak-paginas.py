@@ -669,7 +669,6 @@ def vaste_paginas():
             "Van Futbology naar Weddies", "Alle wedstrijden bij jou in de buurt, gratis op één kaart. En je hoeft niet opnieuw te beginnen: je bezoeken uit Futbology neem je mee.", """
 <h2>Wedstrijden in de buurt zijn gratis</h2>
 <p>In Weddies open je de kaart en zie je meteen welke wedstrijden er bij jou in de buurt zijn, vandaag of later in de week. Zonder abonnement en zonder account. Tik op een wedstrijd voor de aftraptijd en de route.</p>
-<p class="klein">Futbology noemt “Nearby fixtures” (wedstrijden in de buurt) in de <a href="https://apps.apple.com/app/futbology/id489247406">App Store</a> als onderdeel van het betaalde Futbology Premium. Bekeken op 8 november 2026.</p>
 <h2>Zo stap je over</h2>
 <ol class="stappen">
 <li>Open Futbology en ga naar je statistieken (<strong>Stats</strong>).</li>
@@ -703,7 +702,6 @@ def vaste_paginas():
             "From Futbology to Weddies", "Every match near you, on one map, for free. And you don’t have to start from scratch: your Futbology visits come with you.", """
 <h2>Matches near you are free</h2>
 <p>Open the map in Weddies and you’ll see which matches are near you, today or later in the week. No subscription and no account needed. Tap a match for the kick-off time and directions.</p>
-<p class="klein">In the <a href="https://apps.apple.com/app/futbology/id489247406">App Store</a>, Futbology lists “Nearby fixtures” as part of its paid Futbology Premium. Checked on 8 November 2026.</p>
 <h2>How to switch</h2>
 <ol class="stappen">
 <li>Open Futbology and go to <strong>Stats</strong>.</li>
@@ -737,7 +735,6 @@ def vaste_paginas():
             "Von Futbology zu Weddies", "Alle Spiele in deiner Nähe, kostenlos auf einer Karte. Und du musst nicht von vorn anfangen: Deine Besuche aus Futbology kommen mit.", """
 <h2>Spiele in deiner Nähe sind kostenlos</h2>
 <p>Öffne in Weddies die Karte und du siehst sofort, welche Spiele es in deiner Nähe gibt, heute oder später in der Woche. Ohne Abo und ohne Account. Tippe auf ein Spiel für Anstoßzeit und Route.</p>
-<p class="klein">Futbology nennt „Nearby fixtures“ (Spiele in der Nähe) im <a href="https://apps.apple.com/app/futbology/id489247406">App Store</a> als Teil des kostenpflichtigen Futbology Premium. Stand: 8. November 2026.</p>
 <h2>So wechselst du</h2>
 <ol class="stappen">
 <li>Öffne Futbology und geh zu deinen Statistiken (<strong>Stats</strong>).</li>
