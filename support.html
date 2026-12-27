@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WZRJfWvsnNCPcxzZwvyhovnZGqhZaC+8gPGPRbx6wTk=' 'sha256-QCMr144Hsjtv2LgIMHPXFvC9Egr8F84KwiYrO9YBJTs=' 'sha256-N+tedKQvF9iwU/yGsKipPgyT3xzkQNrBlp1hQwBTJz8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zTS6mhSyq/HEujq1h7ayIUC1YMvolUI4cbj2k2LjwTw=' 'sha256-QCMr144Hsjtv2LgIMHPXFvC9Egr8F84KwiYrO9YBJTs=' 'sha256-N+tedKQvF9iwU/yGsKipPgyT3xzkQNrBlp1hQwBTJz8='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Support en contact | Weddies groundhopping-app</title>
 <meta name="description" content="Hulp nodig met Weddies? Lees de veelgestelde vragen over je logboek, account en Weddies Plus, of neem contact op met de maker.">
@@ -18,8 +18,16 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ContactPage", "url": "https://weddiesapp.com/support", "name": "Support en contact | Weddies groundhopping-app", "description": "Hulp nodig met Weddies? Lees de veelgestelde vragen over je logboek, account en Weddies Plus, of neem contact op met de maker.", "isPartOf": {"@id": "https://weddiesapp.com/#website"}}</script>
 <link rel="icon" type="image/png" href="img/favicon-64.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<script>document.documentElement.classList.add("js");</script>
-<link rel="stylesheet" href="style.css?v=35">
+<script>
+(function (d) {
+  d.classList.add("js");
+  // Thema: eigen keuze, anders de instelling van het apparaat, anders donker (thema.js doet de knoppen)
+  var t; try { t = localStorage.getItem("thema"); } catch (e) {}
+  if (t !== "licht" && t !== "donker") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "licht" : "donker";
+  d.setAttribute("data-thema", t);
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="style.css?v=36">
 </head>
 <body class="voorpagina subpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
@@ -47,6 +55,10 @@
             <button type="button" data-kies="nl" aria-pressed="true">NL</button>
             <button type="button" data-kies="en" aria-pressed="false">EN</button>
             <button type="button" data-kies="de" aria-pressed="false">DE</button>
+          </div>
+          <div class="themas" role="group" aria-label="Thema / Theme / Design">
+            <button type="button" data-kies-thema="donker" aria-pressed="true" data-t="th_donker">Donker</button>
+            <button type="button" data-kies-thema="licht" aria-pressed="false" data-t="th_licht">Licht</button>
           </div>
         </div>
       </details>
@@ -178,7 +190,8 @@ window.TEKSTEN = {
   de: { titel: "Support und Kontakt | Weddies Groundhopping-App", omschrijving: "Brauchst du Hilfe mit Weddies? Lies die Antworten zu Logbuch, Account und Weddies Plus oder nimm Kontakt auf.", f_home: "Start", f_privacy: "Datenschutz" }
 };
 </script>
-<script src="taal.js?v=27"></script>
+<script src="thema.js?v=1"></script>
+<script src="taal.js?v=28"></script>
 <script src="beweging.js?v=25"></script>
 </body>
 </html>

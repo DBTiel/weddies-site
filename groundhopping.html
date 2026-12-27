@@ -3,7 +3,7 @@
 <html lang="nl" data-vaste-taal>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WZRJfWvsnNCPcxzZwvyhovnZGqhZaC+8gPGPRbx6wTk=' 'sha256-QCMr144Hsjtv2LgIMHPXFvC9Egr8F84KwiYrO9YBJTs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zTS6mhSyq/HEujq1h7ayIUC1YMvolUI4cbj2k2LjwTw=' 'sha256-QCMr144Hsjtv2LgIMHPXFvC9Egr8F84KwiYrO9YBJTs='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Wat is groundhopping? Uitleg en tips om te beginnen</title>
 <meta name="description" content="Groundhopping is zoveel mogelijk voetbalstadions bezoeken en bijhouden. Lees wat een ground is, wanneer hij telt en hoe je begint.">
@@ -24,8 +24,16 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6825059918">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebPage", "@id": "https://weddiesapp.com/groundhopping", "url": "https://weddiesapp.com/groundhopping", "name": "Wat is groundhopping? Uitleg en tips om te beginnen", "description": "Groundhopping is zoveel mogelijk voetbalstadions bezoeken en bijhouden. Lees wat een ground is, wanneer hij telt en hoe je begint.", "inLanguage": "nl", "isPartOf": {"@id": "https://weddiesapp.com/#website"}, "about": {"@id": "https://weddiesapp.com/#app"}}]}</script>
-<script>document.documentElement.classList.add("js");</script>
-<link rel="stylesheet" href="style.css?v=35">
+<script>
+(function (d) {
+  d.classList.add("js");
+  // Thema: eigen keuze, anders de instelling van het apparaat, anders donker (thema.js doet de knoppen)
+  var t; try { t = localStorage.getItem("thema"); } catch (e) {}
+  if (t !== "licht" && t !== "donker") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "licht" : "donker";
+  d.setAttribute("data-thema", t);
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="style.css?v=36">
 </head>
 <body class="voorpagina subpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
@@ -53,6 +61,10 @@
             <a href="groundhopping" hreflang="nl" data-kies="nl" aria-current="true">NL</a>
         <a href="en/groundhopping" hreflang="en" data-kies="en">EN</a>
         <a href="de/groundhopping" hreflang="de" data-kies="de">DE</a>
+          </div>
+          <div class="themas" role="group" aria-label="Thema / Theme / Design">
+            <button type="button" data-kies-thema="donker" aria-pressed="true" data-t="th_donker">Donker</button>
+            <button type="button" data-kies-thema="licht" aria-pressed="false" data-t="th_licht">Licht</button>
           </div>
         </div>
       </details>
@@ -150,7 +162,8 @@
     <span data-t="v_merken">Clubnamen en -logo’s zijn eigendom van de betreffende clubs. Apple, iPhone en App Store zijn handelsmerken van Apple Inc. Google Play is een handelsmerk van Google LLC.</span>
   </div>
 </footer>
-<script src="taal.js?v=27"></script>
+<script src="thema.js?v=1"></script>
+<script src="taal.js?v=28"></script>
 <script src="beweging.js?v=25"></script>
 <script src="downloadbalk.js?v=2"></script>
 </body>

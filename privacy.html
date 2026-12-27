@@ -2,7 +2,7 @@
 <html lang="nl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WZRJfWvsnNCPcxzZwvyhovnZGqhZaC+8gPGPRbx6wTk=' 'sha256-QCMr144Hsjtv2LgIMHPXFvC9Egr8F84KwiYrO9YBJTs=' 'sha256-FP4hCW/oH8Ghfv7t7VNNTx4VQaTEJgv4t+aj394L2Zw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zTS6mhSyq/HEujq1h7ayIUC1YMvolUI4cbj2k2LjwTw=' 'sha256-QCMr144Hsjtv2LgIMHPXFvC9Egr8F84KwiYrO9YBJTs=' 'sha256-FP4hCW/oH8Ghfv7t7VNNTx4VQaTEJgv4t+aj394L2Zw='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Privacybeleid | Weddies groundhopping-app</title>
 <meta name="description" content="Lees welke gegevens Weddies gebruikt, waarvoor en hoe lang. Zonder account blijft je logboek op je iPhone; geen reclame, geen tracking.">
@@ -18,8 +18,16 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://weddiesapp.com/privacy", "name": "Privacybeleid | Weddies groundhopping-app", "description": "Lees welke gegevens Weddies gebruikt, waarvoor en hoe lang. Zonder account blijft je logboek op je iPhone; geen reclame, geen tracking.", "isPartOf": {"@id": "https://weddiesapp.com/#website"}}</script>
 <link rel="icon" type="image/png" href="img/favicon-64.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
-<script>document.documentElement.classList.add("js");</script>
-<link rel="stylesheet" href="style.css?v=35">
+<script>
+(function (d) {
+  d.classList.add("js");
+  // Thema: eigen keuze, anders de instelling van het apparaat, anders donker (thema.js doet de knoppen)
+  var t; try { t = localStorage.getItem("thema"); } catch (e) {}
+  if (t !== "licht" && t !== "donker") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "licht" : "donker";
+  d.setAttribute("data-thema", t);
+})(document.documentElement);
+</script>
+<link rel="stylesheet" href="style.css?v=36">
 </head>
 <body class="voorpagina subpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
@@ -47,6 +55,10 @@
             <button type="button" data-kies="nl" aria-pressed="true">NL</button>
             <button type="button" data-kies="en" aria-pressed="false">EN</button>
             <button type="button" data-kies="de" aria-pressed="false">DE</button>
+          </div>
+          <div class="themas" role="group" aria-label="Thema / Theme / Design">
+            <button type="button" data-kies-thema="donker" aria-pressed="true" data-t="th_donker">Donker</button>
+            <button type="button" data-kies-thema="licht" aria-pressed="false" data-t="th_licht">Licht</button>
           </div>
         </div>
       </details>
@@ -288,7 +300,7 @@
 <section class="jur-sectie">
 <h2>Deze website</h2>
 <div class="jur-kaart">
-<ul><li>Deze website gebruikt geen cookies, geen analyse en geen tracking. Hij onthoudt alleen in je eigen browser welke taal je kiest. De voorpagina haalt de wedstrijden van vandaag op uit dezelfde openbare bestanden als de app, bij Supabase (EU); de website staat op GitHub Pages, en zoals bij elke website ontvangen GitHub en Supabase daarbij technische gegevens zoals je IP-adres.</li><li><strong>Android-wachtlijst:</strong> meld je je aan, dan gebruiken we je e-mailadres alleen om je één keer te mailen zodra Weddies er is voor Android. Het formulier wordt verstuurd via FormSubmit, dat inzendingen 30 dagen bewaart, en komt binnen in de mailbox van Weddies (Gmail). Daarna wissen we je adres. Wil je er eerder af, mail dan naar weddiesapp@gmail.com.</li>
+<ul><li>Deze website gebruikt geen cookies, geen analyse en geen tracking. Hij onthoudt alleen in je eigen browser welke taal en welk thema (donker of licht) je kiest. De voorpagina haalt de wedstrijden van vandaag op uit dezelfde openbare bestanden als de app, bij Supabase (EU); de website staat op GitHub Pages, en zoals bij elke website ontvangen GitHub en Supabase daarbij technische gegevens zoals je IP-adres.</li><li><strong>Android-wachtlijst:</strong> meld je je aan, dan gebruiken we je e-mailadres alleen om je één keer te mailen zodra Weddies er is voor Android. Het formulier wordt verstuurd via FormSubmit, dat inzendingen 30 dagen bewaart, en komt binnen in de mailbox van Weddies (Gmail). Daarna wissen we je adres. Wil je er eerder af, mail dan naar weddiesapp@gmail.com.</li>
 </ul>
 </div>
 </section>
@@ -518,7 +530,7 @@
 <section class="jur-sectie">
 <h2>This website</h2>
 <div class="jur-kaart">
-<ul><li>This website uses no cookies, no analytics and no tracking. It only remembers, in your own browser, which language you choose. The homepage loads today’s matches from the same public files as the app, stored at Supabase (EU); the website is hosted on GitHub Pages, and as with any website, GitHub and Supabase receive technical data such as your IP address.</li><li><strong>Android waitlist:</strong> if you sign up, we only use your email address to email you once when Weddies is available for Android. The form is sent through FormSubmit, which keeps submissions for 30 days, and arrives in the Weddies mailbox (Gmail). After that we delete your address. To be removed sooner, email weddiesapp@gmail.com.</li>
+<ul><li>This website uses no cookies, no analytics and no tracking. It only remembers, in your own browser, which language and theme (dark or light) you choose. The homepage loads today’s matches from the same public files as the app, stored at Supabase (EU); the website is hosted on GitHub Pages, and as with any website, GitHub and Supabase receive technical data such as your IP address.</li><li><strong>Android waitlist:</strong> if you sign up, we only use your email address to email you once when Weddies is available for Android. The form is sent through FormSubmit, which keeps submissions for 30 days, and arrives in the Weddies mailbox (Gmail). After that we delete your address. To be removed sooner, email weddiesapp@gmail.com.</li>
 </ul>
 </div>
 </section>
@@ -748,7 +760,7 @@
 <section class="jur-sectie">
 <h2>Diese Website</h2>
 <div class="jur-kaart">
-<ul><li>Diese Website verwendet keine Cookies, keine Analyse und kein Tracking. Sie merkt sich nur in deinem eigenen Browser, welche Sprache du wählst. Die Startseite lädt die heutigen Spiele aus denselben öffentlichen Dateien wie die App bei Supabase (EU); die Website liegt auf GitHub Pages, und wie bei jeder Website erhalten GitHub und Supabase dabei technische Daten wie deine IP-Adresse.</li><li><strong>Android-Warteliste:</strong> Wenn du dich einträgst, nutzen wir deine E-Mail-Adresse nur, um dir einmal zu schreiben, sobald es Weddies für Android gibt. Das Formular wird über FormSubmit versendet, das Einsendungen 30 Tage speichert, und landet im Postfach von Weddies (Gmail). Danach löschen wir deine Adresse. Möchtest du früher gelöscht werden, schreib an weddiesapp@gmail.com.</li>
+<ul><li>Diese Website verwendet keine Cookies, keine Analyse und kein Tracking. Sie merkt sich nur in deinem eigenen Browser, welche Sprache und welches Design (dunkel oder hell) du wählst. Die Startseite lädt die heutigen Spiele aus denselben öffentlichen Dateien wie die App bei Supabase (EU); die Website liegt auf GitHub Pages, und wie bei jeder Website erhalten GitHub und Supabase dabei technische Daten wie deine IP-Adresse.</li><li><strong>Android-Warteliste:</strong> Wenn du dich einträgst, nutzen wir deine E-Mail-Adresse nur, um dir einmal zu schreiben, sobald es Weddies für Android gibt. Das Formular wird über FormSubmit versendet, das Einsendungen 30 Tage speichert, und landet im Postfach von Weddies (Gmail). Danach löschen wir deine Adresse. Möchtest du früher gelöscht werden, schreib an weddiesapp@gmail.com.</li>
 </ul>
 </div>
 </section>
@@ -799,7 +811,8 @@ window.TEKSTEN = {
   de: { titel: "Datenschutzerklärung | Weddies Groundhopping-App", omschrijving: "Lies, welche Daten Weddies nutzt, wofür und wie lange. Ohne Account bleibt dein Logbuch auf dem iPhone; keine Werbung, kein Tracking.", kop: "Datenschutzerklärung", bijgewerkt: "Zuletzt aktualisiert: 27. Dezember 2026", f_home: "Start", f_privacy: "Datenschutz" }
 };
 </script>
-<script src="taal.js?v=27"></script>
+<script src="thema.js?v=1"></script>
+<script src="taal.js?v=28"></script>
 <script src="beweging.js?v=25"></script>
 </body>
 </html>

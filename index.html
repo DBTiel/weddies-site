@@ -2,7 +2,7 @@
 <html lang="nl" data-vaste-taal>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-WZRJfWvsnNCPcxzZwvyhovnZGqhZaC+8gPGPRbx6wTk=' 'sha256-dcNIo8EB0N3QUO7mTrMPAF1siEfbipLbTyqVmHvFfMg=' 'sha256-QCMr144Hsjtv2LgIMHPXFvC9Egr8F84KwiYrO9YBJTs=' 'sha256-4yiNErQiY6CGjlYq59QFEFMQXe/f6hcfqW5ADLVi53w='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-zTS6mhSyq/HEujq1h7ayIUC1YMvolUI4cbj2k2LjwTw=' 'sha256-dcNIo8EB0N3QUO7mTrMPAF1siEfbipLbTyqVmHvFfMg=' 'sha256-QCMr144Hsjtv2LgIMHPXFvC9Egr8F84KwiYrO9YBJTs=' 'sha256-4yiNErQiY6CGjlYq59QFEFMQXe/f6hcfqW5ADLVi53w='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self' https://fltzibppgreiyuvtssro.supabase.co https://kithaversweddies.github.io https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; object-src 'none'; frame-src 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Weddies: groundhopping-app voor voetbalwedstrijden in de buurt</title>
 <meta name="description" content="Weddies is een gratis groundhopping-app voor iPhone. Zie alle voetbalwedstrijden in de buurt op één kaart en houd elk stadion bij dat je bezoekt.">
@@ -26,7 +26,15 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="apple-itunes-app" content="app-id=6825059918">
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://weddiesapp.com/#website", "name": "Weddies", "alternateName": ["Weddies Groundhopping", "Weddies app"], "url": "https://weddiesapp.com/", "inLanguage": ["nl", "en", "de"], "publisher": {"@id": "https://weddiesapp.com/#organisatie"}}, {"@type": "Organization", "@id": "https://weddiesapp.com/#organisatie", "name": "Weddies", "url": "https://weddiesapp.com/", "logo": "https://weddiesapp.com/img/logo.png", "email": "weddiesapp@gmail.com", "sameAs": ["https://www.instagram.com/weddiesapp/", "https://www.tiktok.com/@weddiesapp"]}, {"@type": "MobileApplication", "@id": "https://weddiesapp.com/#app", "name": "Weddies - Groundhopping", "alternateName": "Weddies", "operatingSystem": "iOS", "applicationCategory": "SportsApplication", "description": "Weddies is een gratis groundhopping-app voor iPhone. Zie alle voetbalwedstrijden in de buurt op één kaart en houd elk stadion bij dat je bezoekt.", "url": "https://weddiesapp.com/", "installUrl": "https://apps.apple.com/app/weddies-groundhopping/id6825059918", "downloadUrl": "https://apps.apple.com/app/weddies-groundhopping/id6825059918", "sameAs": "https://apps.apple.com/app/weddies-groundhopping/id6825059918", "image": "https://weddiesapp.com/img/og.jpg", "inLanguage": ["nl", "en", "de"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "publisher": {"@id": "https://weddiesapp.com/#organisatie"}}]}</script>
-<script>document.documentElement.classList.add("js");</script>
+<script>
+(function (d) {
+  d.classList.add("js");
+  // Thema: eigen keuze, anders de instelling van het apparaat, anders donker (thema.js doet de knoppen)
+  var t; try { t = localStorage.getItem("thema"); } catch (e) {}
+  if (t !== "licht" && t !== "donker") t = window.matchMedia && matchMedia("(prefers-color-scheme: light)").matches ? "licht" : "donker";
+  d.setAttribute("data-thema", t);
+})(document.documentElement);
+</script>
 <!--alleen-nl--><script>
 // Eerder gekozen taal (of ?lang=en / ?lang=de): door naar die versie. Nooit op browsertaal doorsturen: dan ziet Google deze pagina niet.
 (function () {
@@ -35,7 +43,7 @@
   if (t === "en" || t === "de") location.replace(t + "/" + location.hash);
 })();
 </script><!--/alleen-nl-->
-<link rel="stylesheet" href="style.css?v=35">
+<link rel="stylesheet" href="style.css?v=36">
 </head>
 <body class="voorpagina">
 <div class="kaartlaag" aria-hidden="true"><div class="kaartlaag-in"></div></div>
@@ -65,6 +73,10 @@
             <a href="./" hreflang="nl" data-kies="nl" aria-current="true">NL</a>
             <a href="en/" hreflang="en" data-kies="en">EN</a>
             <a href="de/" hreflang="de" data-kies="de">DE</a>
+          </div>
+          <div class="themas" role="group" aria-label="Thema / Theme / Design">
+            <button type="button" data-kies-thema="donker" aria-pressed="true" data-t="th_donker">Donker</button>
+            <button type="button" data-kies-thema="licht" aria-pressed="false" data-t="th_licht">Licht</button>
           </div>
         </div>
       </details>
@@ -682,7 +694,8 @@ document.addEventListener("taal", function (e) {
 });
 </script>
 <script src="extra.js?v=20"></script>
-<script src="taal.js?v=27"></script>
+<script src="thema.js?v=1"></script>
+<script src="taal.js?v=28"></script>
 <script src="beweging.js?v=25"></script>
 <script src="downloadbalk.js?v=2"></script>
 <script src="live.js?v=19"></script>
