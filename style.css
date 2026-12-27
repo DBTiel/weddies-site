@@ -597,15 +597,16 @@ h2 { font-size: clamp(30px, 3.8vw, 46px); line-height: 1.08; letter-spacing: -.0
 .vraag { border-top: 1px solid rgb(var(--inkt) / .14); }
 .vraag:last-child { border-bottom: 1px solid rgb(var(--inkt) / .14); }
 .vraag summary {
-  list-style: none; cursor: pointer; padding: 22px 40px 22px 0; position: relative; font-weight: 700; font-size: 18px;
+  -webkit-tap-highlight-color: transparent; list-style: none; cursor: pointer; padding: 22px 40px 22px 0; position: relative; font-weight: 700; font-size: 18px;
 }
 .vraag summary::-webkit-details-marker { display: none; }
 .vraag summary::after {
-  content: ""; position: absolute; right: 6px; top: 50%; width: 12px; height: 12px; margin-top: -8px;
-  border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: rotate(45deg); transition: transform .25s ease;
+  content: ""; position: absolute; right: 6px; top: 50%; width: 10px; height: 10px; margin-top: -5px;
+  border-right: 2px solid var(--accent); border-bottom: 2px solid var(--accent); transform: translateY(-3px) rotate(45deg); transition: transform .28s ease;
 }
-.vraag[open] summary::after { transform: rotate(-135deg); margin-top: -2px; }
-.vraag p { margin: -6px 0 22px; color: var(--zacht); font-size: 17px; line-height: 1.6; max-width: 40em; }
+.vraag[open]:not(.sluit) summary::after { transform: translateY(3px) rotate(225deg); }
+.vraag summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -4px; border-radius: 10px; }
+.vraag p, .jur-sectie .vraag p { margin: 0; padding: 0 0 24px; color: var(--zacht); font-size: 17px; line-height: 1.6; max-width: 40em; }
 .vraag a { color: var(--creme); font-weight: 600; }
 
 /* ---------- Slot: bèta en mail bij lancering ---------- */
