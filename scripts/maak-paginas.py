@@ -665,8 +665,10 @@ def vaste_paginas():
 <h2>Weiterlesen</h2>
 <ul><li><a href="{op}de/stadien/">Stadien nach Liga</a></li><li><a href="{op}de/wechsel-von-futbology">Von Futbology zu Weddies wechseln</a></li></ul>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="Die Weddies-Karte mit Spielen in London"></div>')
 
-    schrijf("nl", over, "Overstappen van Futbology naar Weddies", "Neem je bezochte wedstrijden mee van Futbology naar Weddies met een CSV-bestand. Zo werkt het, en dit zijn de verschillen.",
-            "Van Futbology naar Weddies", "Je hoeft niet opnieuw te beginnen. Exporteer je wedstrijden uit Futbology als CSV-bestand en haal ze binnen in Weddies.", """
+    schrijf("nl", over, "Overstappen van Futbology naar Weddies", "Wedstrijden bij jou in de buurt zie je in Weddies gratis op de kaart. Neem je bezoeken mee uit Futbology met een CSV-bestand. Zo werkt het.",
+            "Van Futbology naar Weddies", "Alle wedstrijden bij jou in de buurt, gratis op één kaart. En je hoeft niet opnieuw te beginnen: je bezoeken uit Futbology neem je mee.", """
+<h2>Wedstrijden in de buurt zijn gratis</h2>
+<p>In Weddies open je de kaart en zie je meteen welke wedstrijden er bij jou in de buurt zijn, vandaag of later in de week. Zonder abonnement en zonder account. Tik op een wedstrijd voor de aftraptijd en de route.</p>
 <h2>Zo stap je over</h2>
 <ol class="stappen">
 <li>Open Futbology en ga naar je statistieken (<strong>Stats</strong>).</li>
@@ -685,7 +687,7 @@ def vaste_paginas():
 <h2>Wanneer blijf je beter bij Futbology?</h2>
 <ul>
 <li>Je hebt een Android-telefoon. Weddies is er nu alleen voor iPhone; Android wordt in 2027 verwacht.</li>
-<li>Je bezoekt vooral wedstrijden buiten de zestien landen in Weddies.</li>
+<li>Je bezoekt vooral wedstrijden buiten de zestien landen in Weddies, of in heel lage competities. Futbology kent veel meer competities.</li>
 </ul>
 <h2>Veelgestelde vragen over overstappen</h2>
 <h3>Raak ik mijn gegevens in Futbology kwijt?</h3>
@@ -695,9 +697,11 @@ def vaste_paginas():
 <h3>Kan ik later ook weer weg bij Weddies?</h3>
 <p>Ja. Je exporteert je logboek op elk moment als CSV-bestand.</p>
 <p>Lukt het importeren niet? <a href="{op}support">Neem contact op</a>, dan kijken we mee.</p>
-<p class="klein">Weddies is niet verbonden aan Futbology.</p>""", beeld='<div class="telefoon"><img src="{op}img/en-logboek.webp" width="640" height="1387" alt="Het logboek in Weddies met de laatste bezoeken"></div>')
-    schrijf("en", over, "Switch from Futbology to Weddies", "Bring your matches from Futbology to Weddies with a CSV file. Here’s how it works, step by step, and how the two apps differ.",
-            "From Futbology to Weddies", "You don’t have to start from scratch. Export your matches from Futbology as a CSV file and bring them into Weddies.", """
+<p class="klein">Weddies is niet verbonden aan Futbology.</p>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="De kaart in Weddies met wedstrijden rond Londen"></div>')
+    schrijf("en", over, "Switch from Futbology to Weddies", "See matches near you on the map for free in Weddies, and bring your visits over from Futbology with a CSV file. Here’s how it works.",
+            "From Futbology to Weddies", "Every match near you, on one map, for free. And you don’t have to start from scratch: your Futbology visits come with you.", """
+<h2>Matches near you are free</h2>
+<p>Open the map in Weddies and you’ll see which matches are near you, today or later in the week. No subscription and no account needed. Tap a match for the kick-off time and directions.</p>
 <h2>How to switch</h2>
 <ol class="stappen">
 <li>Open Futbology and go to <strong>Stats</strong>.</li>
@@ -716,7 +720,7 @@ def vaste_paginas():
 <h2>When should you stay with Futbology?</h2>
 <ul>
 <li>You have an Android phone. Weddies is iPhone-only for now; Android is expected in 2027.</li>
-<li>You mostly watch football outside the sixteen countries in Weddies.</li>
+<li>You mostly watch football outside the sixteen countries in Weddies, or in very low divisions. Futbology covers many more leagues.</li>
 </ul>
 <h2>Questions about switching</h2>
 <h3>Will I lose my data in Futbology?</h3>
@@ -726,9 +730,11 @@ def vaste_paginas():
 <h3>Can I leave Weddies again later?</h3>
 <p>Yes. You can export your logbook as a CSV file at any time.</p>
 <p>Import not working? <a href="{op}support">Get in touch</a> and we’ll help.</p>
-<p class="klein">Weddies is not affiliated with Futbology.</p>""", beeld='<div class="telefoon"><img src="{op}img/en-logboek.webp" width="640" height="1387" alt="The Weddies logbook with the latest visits"></div>')
-    schrijf("de", over, "Von Futbology zu Weddies wechseln", "Nimm deine Spiele per CSV-Datei von Futbology zu Weddies mit. So geht’s Schritt für Schritt, und das sind die Unterschiede.",
-            "Von Futbology zu Weddies", "Du musst nicht von vorn anfangen. Exportiere deine Spiele aus Futbology als CSV-Datei und importiere sie in Weddies.", """
+<p class="klein">Weddies is not affiliated with Futbology.</p>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="The Weddies map with matches around London"></div>')
+    schrijf("de", over, "Von Futbology zu Weddies wechseln", "Spiele in deiner Nähe siehst du in Weddies kostenlos auf der Karte. Deine Besuche aus Futbology nimmst du per CSV-Datei mit. So geht’s.",
+            "Von Futbology zu Weddies", "Alle Spiele in deiner Nähe, kostenlos auf einer Karte. Und du musst nicht von vorn anfangen: Deine Besuche aus Futbology kommen mit.", """
+<h2>Spiele in deiner Nähe sind kostenlos</h2>
+<p>Öffne in Weddies die Karte und du siehst sofort, welche Spiele es in deiner Nähe gibt, heute oder später in der Woche. Ohne Abo und ohne Account. Tippe auf ein Spiel für Anstoßzeit und Route.</p>
 <h2>So wechselst du</h2>
 <ol class="stappen">
 <li>Öffne Futbology und geh zu deinen Statistiken (<strong>Stats</strong>).</li>
@@ -747,7 +753,7 @@ def vaste_paginas():
 <h2>Wann bleibst du besser bei Futbology?</h2>
 <ul>
 <li>Du hast ein Android-Handy. Weddies gibt es bisher nur fürs iPhone; Android wird 2027 erwartet.</li>
-<li>Du siehst vor allem Spiele außerhalb der sechzehn Länder in Weddies.</li>
+<li>Du schaust vor allem Fußball außerhalb der sechzehn Länder in Weddies oder in sehr niedrigen Ligen. Futbology kennt viel mehr Ligen.</li>
 </ul>
 <h2>Fragen zum Wechsel</h2>
 <h3>Verliere ich meine Daten in Futbology?</h3>
@@ -757,7 +763,7 @@ def vaste_paginas():
 <h3>Kann ich Weddies später wieder verlassen?</h3>
 <p>Ja. Du kannst dein Logbuch jederzeit als CSV-Datei exportieren.</p>
 <p>Der Import klappt nicht? <a href="{op}support">Schreib uns</a>, wir helfen dir.</p>
-<p class="klein">Weddies steht in keiner Verbindung zu Futbology.</p>""", beeld='<div class="telefoon"><img src="{op}img/en-logboek.webp" width="640" height="1387" alt="Das Weddies-Logbuch mit den letzten Besuchen"></div>')
+<p class="klein">Weddies steht in keiner Verbindung zu Futbology.</p>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="Die Weddies-Karte mit Spielen rund um London"></div>')
 
 
 if "--ophalen" in sys.argv:
