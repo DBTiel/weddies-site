@@ -905,9 +905,9 @@
      "stadion": "Planet Group Arena",
      "plaats": "Gent",
      "volgende": {
-      "aftrap": "2026-12-27T18:30:00+01:00",
-      "uit": "Antwerp",
-      "uit_id": 740
+      "aftrap": "2027-01-23T17:00:00+01:00",
+      "uit": "Cercle Brugge",
+      "uit_id": 741
      }
     },
     {
@@ -1034,14 +1034,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-27T18:30:00+01:00",
-     "thuis": "Gent",
-     "thuis_id": 631,
-     "uit": "Antwerp",
-     "uit_id": 740,
-     "stadion": "Planet Group Arena"
-    },
-    {
      "aftrap": "2026-12-27T19:15:00+01:00",
      "thuis": "KV Mechelen",
      "thuis_id": 266,
@@ -1096,6 +1088,14 @@
      "uit": "Standard Liège",
      "uit_id": 733,
      "stadion": "Daio Wasabi Stayen"
+    },
+    {
+     "aftrap": "2027-01-17T16:00:00+01:00",
+     "thuis": "Cercle Brugge",
+     "thuis_id": 741,
+     "uit": "Genk",
+     "uit_id": 742,
+     "stadion": "Jan Breydel Stadion"
     }
    ]
   },
