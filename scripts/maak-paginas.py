@@ -783,9 +783,9 @@ def over_ons():
            "sameAs": ["https://www.instagram.com/weddiesapp/", "https://www.tiktok.com/@weddiesapp"]}]
     schrijf("nl", ons, "Over ons | Weddies groundhopping-app", "Weddies wordt gemaakt door een klein team van twee voetbalfans in Nederland. Lees waarom we de app maken en waar we voor staan.",
             "Over Weddies", "Weddies wordt gemaakt door een team van twee voetbalfans in Nederland. We bouwen de app, houden de gegevens bij en lezen elk bericht zelf.", f"""
-<h2>Waarom Weddies</h2>
-<p>Bijna elk weekend wordt er bij jou in de buurt gevoetbald, vaak in een stadion waar je nog nooit bent geweest. Zo’n wedstrijd vinden is lastiger dan het zou moeten zijn: je zoekt langs clubsites, speelschema’s en routes.</p>
-<p>Weddies zet al die wedstrijden op één kaart, van de hoogste divisie tot de lagere klassen. En ben je geweest, dan onthoudt de app het voor je: het stadion, de uitslag en hoe het was.</p>
+<h2>Hoe het begon</h2>
+<p>We zijn allebei voetbalfan en wilden samen wedstrijden bezoeken. Maar om te zien wat er in de buurt werd gespeeld, moesten we een hele rij websites langs of een abonnement nemen.</p>
+<p>Daarom maakten we Weddies: alle wedstrijden bij jou in de buurt, gratis op één kaart. En ben je geweest, dan onthoudt de app het voor je: het stadion, de uitslag en hoe het was.</p>
 <h2>Waar we voor staan</h2>
 <ul>
 <li><strong>De basis is gratis.</strong> De kaart, het logboek en het paspoort kosten niets.</li>
@@ -800,9 +800,9 @@ def over_ons():
 <p>Schrijf je over voetbal of groundhopping? We sturen je graag het logo, schermafbeeldingen en antwoord op je vragen.</p>""", beeld=beeld % "Het paspoort in Weddies met bezochte stadions op de kaart", ld_extra=ld)
     schrijf("en", ons, "About us | Weddies groundhopping app", "Weddies is made by a small team of two football fans in the Netherlands. Read why we make the app and what we stand for.",
             "About Weddies", "Weddies is made by a team of two football fans in the Netherlands. We build the app, look after the data and read every message ourselves.", f"""
-<h2>Why Weddies</h2>
-<p>There’s football near you almost every weekend, often at a ground you’ve never been to. Finding that match is harder than it should be: you end up searching club websites, fixture lists and directions.</p>
-<p>Weddies puts all those matches on one map, from the top flight down to the lower leagues. And once you’ve been, the app remembers it for you: the ground, the score and what it was like.</p>
+<h2>How it started</h2>
+<p>We’re both football fans, and we wanted to go to matches together. But to find out what was on nearby, we had to check a lot of websites or pay for a subscription.</p>
+<p>So we made Weddies: every match near you, on one map, for free. And once you’ve been, the app remembers it for you: the ground, the score and what it was like.</p>
 <h2>What we stand for</h2>
 <ul>
 <li><strong>The essentials are free.</strong> The map, the logbook and the passport cost nothing.</li>
@@ -817,9 +817,9 @@ def over_ons():
 <p>Writing about football or groundhopping? We’re happy to send you our logo, screenshots and answers to your questions.</p>""", beeld=beeld % "The Weddies passport with visited grounds on the map", ld_extra=ld)
     schrijf("de", ons, "Über uns | Weddies Groundhopping-App", "Weddies wird von einem kleinen Team aus zwei Fußballfans in den Niederlanden gemacht. Lies, warum wir die App machen und wofür wir stehen.",
             "Über Weddies", "Weddies wird von einem Team aus zwei Fußballfans in den Niederlanden gemacht. Wir bauen die App, pflegen die Daten und lesen jede Nachricht selbst.", f"""
-<h2>Warum Weddies</h2>
-<p>Fast jedes Wochenende wird in deiner Nähe Fußball gespielt, oft in einem Stadion, in dem du noch nie warst. So ein Spiel zu finden ist schwieriger, als es sein sollte: Man sucht auf Vereinsseiten, in Spielplänen und nach dem Weg.</p>
-<p>Weddies zeigt all diese Spiele auf einer Karte, von der höchsten Liga bis in die unteren Klassen. Und warst du dort, merkt sich die App alles für dich: das Stadion, das Ergebnis und wie es war.</p>
+<h2>Wie es begann</h2>
+<p>Wir sind beide Fußballfans und wollten zusammen Spiele besuchen. Aber um zu sehen, was in der Nähe gespielt wird, mussten wir viele Websites durchsuchen oder ein Abo abschließen.</p>
+<p>Deshalb haben wir Weddies gemacht: alle Spiele in deiner Nähe, kostenlos auf einer Karte. Und warst du dort, merkt sich die App alles für dich: das Stadion, das Ergebnis und wie es war.</p>
 <h2>Wofür wir stehen</h2>
 <ul>
 <li><strong>Das Wichtigste ist kostenlos.</strong> Karte, Logbuch und Pass kosten nichts.</li>
