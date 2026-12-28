@@ -1,5 +1,5 @@
 {
- "op": "2026-12-27",
+ "op": "2026-12-28",
  "competities": {
   "88": {
    "seizoen": 2026,
@@ -927,9 +927,9 @@
      "stadion": "Achter de Kazerne",
      "plaats": "Mechelen",
      "volgende": {
-      "aftrap": "2026-12-27T19:15:00+01:00",
-      "uit": "Zulte Waregem",
-      "uit_id": 600
+      "aftrap": "2027-01-23T17:00:00+01:00",
+      "uit": "Lommel United",
+      "uit_id": 259
      }
     },
     {
@@ -1034,14 +1034,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-27T19:15:00+01:00",
-     "thuis": "KV Mechelen",
-     "thuis_id": 266,
-     "uit": "Zulte Waregem",
-     "uit_id": 600,
-     "stadion": "Achter de Kazerne"
-    },
-    {
      "aftrap": "2027-01-15T20:45:00+01:00",
      "thuis": "SK Beveren",
      "thuis_id": 738,
@@ -1096,6 +1088,14 @@
      "uit": "Genk",
      "uit_id": 742,
      "stadion": "Jan Breydel Stadion"
+    },
+    {
+     "aftrap": "2027-01-17T18:30:00+01:00",
+     "thuis": "Charleroi",
+     "thuis_id": 736,
+     "uit": "Gent",
+     "uit_id": 631,
+     "stadion": "Stade du Pays de Charleroi"
     }
    ]
   },
@@ -1421,9 +1421,9 @@
      "stadion": "Selhurst Park",
      "plaats": "London",
      "volgende": {
-      "aftrap": "2026-12-27T20:00:00+01:00",
-      "uit": "Arsenal",
-      "uit_id": 42
+      "aftrap": "2026-12-30T20:30:00+01:00",
+      "uit": "Bournemouth",
+      "uit_id": 35
      }
     },
     {
@@ -1561,14 +1561,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-27T20:00:00+01:00",
-     "thuis": "Crystal Palace",
-     "thuis_id": 52,
-     "uit": "Arsenal",
-     "uit_id": 42,
-     "stadion": "Selhurst Park"
-    },
-    {
      "aftrap": "2026-12-29T20:30:00+01:00",
      "thuis": "Hull City",
      "thuis_id": 64,
@@ -1623,6 +1615,14 @@
      "uit": "Sunderland",
      "uit_id": 746,
      "stadion": "Old Trafford"
+    },
+    {
+     "aftrap": "2026-12-30T20:30:00+01:00",
+     "thuis": "Newcastle",
+     "thuis_id": 34,
+     "uit": "Nottingham Forest",
+     "uit_id": 65,
+     "stadion": "St. James' Park"
     }
    ]
   },
@@ -2946,7 +2946,7 @@
      "thuis_id": 1835,
      "uit": "Southend",
      "uit_id": 1341,
-     "stadion": "VBS Community Stadium"
+     "stadion": "360 Engage Stadium"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3249,7 +3249,7 @@
      "thuis_id": 7616,
      "uit": "King's Lynn Town",
      "uit_id": 8655,
-     "stadion": ""
+     "stadion": "The New Eyrie"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3257,7 +3257,7 @@
      "thuis_id": 7706,
      "uit": "Radcliffe",
      "uit_id": 7740,
-     "stadion": ""
+     "stadion": "The Silverlands"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3265,7 +3265,7 @@
      "thuis_id": 7721,
      "uit": "Chorley",
      "uit_id": 4679,
-     "stadion": ""
+     "stadion": "Keys Park"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3273,7 +3273,7 @@
      "thuis_id": 7732,
      "uit": "Brackley Town",
      "uit_id": 4701,
-     "stadion": ""
+     "stadion": "Penydarren Park"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3281,7 +3281,7 @@
      "thuis_id": 1375,
      "uit": "Marine",
      "uit_id": 7656,
-     "stadion": "The Mazuma Stadium"
+     "stadion": "Globe Arena"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3289,7 +3289,7 @@
      "thuis_id": 4684,
      "uit": "Hereford",
      "uit_id": 4692,
-     "stadion": "RAW Charging Stadium"
+     "stadion": "Court Place Farm"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3297,7 +3297,7 @@
      "thuis_id": 7745,
      "uit": "Worksop Town",
      "uit_id": 7266,
-     "stadion": ""
+     "stadion": "Flamingo Land Stadium"
     }
    ]
   },
@@ -3576,7 +3576,7 @@
      "thuis_id": 7612,
      "uit": "Farnborough",
      "uit_id": 7715,
-     "stadion": ""
+     "stadion": "Testwood Stadium"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3584,7 +3584,7 @@
      "thuis_id": 4678,
      "uit": "Chelmsford City",
      "uit_id": 4689,
-     "stadion": ""
+     "stadion": "New Lodge"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3592,7 +3592,7 @@
      "thuis_id": 1831,
      "uit": "Folkestone Invicta",
      "uit_id": 7716,
-     "stadion": "Rare Breed Meat Co. Stadium"
+     "stadion": "Avanti Stadium"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3608,7 +3608,7 @@
      "thuis_id": 1821,
      "uit": "Maidstone Utd",
      "uit_id": 1825,
-     "stadion": "Victoria Road"
+     "stadion": "Chigwell Construction Stadium"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3616,7 +3616,7 @@
      "thuis_id": 1829,
      "uit": "Ebbsfleet United",
      "uit_id": 1840,
-     "stadion": ""
+     "stadion": "Crabble Athletic Ground"
     },
     {
      "aftrap": "2026-12-28T16:00:00+01:00",
@@ -3632,7 +3632,7 @@
      "thuis_id": 4680,
      "uit": "Hemel Hempstead Town",
      "uit_id": 8660,
-     "stadion": ""
+     "stadion": "Beveree Stadium"
     }
    ]
   },
@@ -5775,7 +5775,7 @@
      "stadion": "Estadio de Mestalla",
      "plaats": "Valencia",
      "volgende": {
-      "aftrap": "2027-01-09T18:30:00+01:00",
+      "aftrap": "2027-01-10T16:15:00+01:00",
       "uit": "Málaga",
       "uit_id": 535
      }
@@ -5868,7 +5868,7 @@
      "stadion": "Estadio Municipal Alfonso Murube",
      "plaats": "Ceuta",
      "volgende": {
-      "aftrap": "2027-01-10T17:00:00+01:00",
+      "aftrap": "2027-01-09T21:00:00+01:00",
       "uit": "Girona",
       "uit_id": 547
      }
@@ -5879,7 +5879,7 @@
      "stadion": "Estadio Carlos Belmonte",
      "plaats": "Albacete",
      "volgende": {
-      "aftrap": "2027-01-10T17:00:00+01:00",
+      "aftrap": "2027-01-09T16:15:00+01:00",
       "uit": "FC Andorra",
       "uit_id": 8157
      }
@@ -5890,7 +5890,7 @@
      "stadion": "UD Almería Stadium",
      "plaats": "Almería",
      "volgende": {
-      "aftrap": "2027-01-10T17:00:00+01:00",
+      "aftrap": "2027-01-09T18:30:00+01:00",
       "uit": "Las Palmas",
       "uit_id": 534
      }
@@ -5912,7 +5912,7 @@
      "stadion": "Estadio Municipal de Castalia",
      "plaats": "Castellón",
      "volgende": {
-      "aftrap": "2027-01-10T17:00:00+01:00",
+      "aftrap": "2027-01-10T21:00:00+01:00",
       "uit": "Cádiz",
       "uit_id": 724
      }
@@ -5923,7 +5923,7 @@
      "stadion": "Municipal de Barreiro",
      "plaats": "Vigo",
      "volgende": {
-      "aftrap": "2027-01-10T17:00:00+01:00",
+      "aftrap": "2027-01-09T14:00:00+01:00",
       "uit": "Granada CF",
       "uit_id": 715
      }
@@ -5934,7 +5934,7 @@
      "stadion": "JP Financial Estadio",
      "plaats": "Cádiz",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-03T16:15:00+01:00",
       "uit": "Albacete",
       "uit_id": 722
      }
@@ -5945,7 +5945,7 @@
      "stadion": "Estadio Nuevo Arcángel",
      "plaats": "Córdoba",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-03T14:00:00+01:00",
       "uit": "FC Andorra",
       "uit_id": 8157
      }
@@ -5956,7 +5956,7 @@
      "stadion": "Estadio Municipal de Ipurua",
      "plaats": "Eibar",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-02T14:00:00+01:00",
       "uit": "Real Sociedad II",
       "uit_id": 9585
      }
@@ -5967,7 +5967,7 @@
      "stadion": "Estadio Nuevo Pepico Amat",
      "plaats": "Elda",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-04T21:00:00+01:00",
       "uit": "AD Ceuta FC",
       "uit_id": 10139
      }
@@ -5989,7 +5989,7 @@
      "stadion": "Estadio Municipal de Montilivi",
      "plaats": "Girona",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-02T16:15:00+01:00",
       "uit": "Sabadell",
       "uit_id": 9593
      }
@@ -6000,7 +6000,7 @@
      "stadion": "Nuevo Los Cármenes",
      "plaats": "Granada",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-02T21:00:00+01:00",
       "uit": "Almería",
       "uit_id": 723
      }
@@ -6011,7 +6011,7 @@
      "stadion": "Estadio de Gran Canaria",
      "plaats": "Las Palmas",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-03T18:30:00+01:00",
       "uit": "Tenerife",
       "uit_id": 719
      }
@@ -6022,7 +6022,7 @@
      "stadion": "Estadio Municipal de Butarque",
      "plaats": "Leganés",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-04T19:00:00+01:00",
       "uit": "Celta de Vigo II",
       "uit_id": 9571
      }
@@ -6033,7 +6033,7 @@
      "stadion": "Estadi Mallorca Son Moix",
      "plaats": "Palma de Mallorca",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-03T21:00:00+01:00",
       "uit": "Sporting Gijón",
       "uit_id": 731
      }
@@ -6044,7 +6044,7 @@
      "stadion": "Estadio Nuevo Carlos Tartiere",
      "plaats": "Oviedo",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-03T18:30:00+01:00",
       "uit": "Castellón",
       "uit_id": 5254
      }
@@ -6052,10 +6052,10 @@
     {
      "id": 9585,
      "club": "Real Sociedad II",
-     "stadion": "Anoeta",
+     "stadion": "Estadio Zubieta",
      "plaats": "San Sebastián",
      "volgende": {
-      "aftrap": "2027-01-10T17:00:00+01:00",
+      "aftrap": "2027-01-11T20:30:00+01:00",
       "uit": "Eldense",
       "uit_id": 9692
      }
@@ -6066,7 +6066,7 @@
      "stadion": "Estadi de la Nova Creu Alta",
      "plaats": "Sabadell",
      "volgende": {
-      "aftrap": "2027-01-10T17:00:00+01:00",
+      "aftrap": "2027-01-08T20:30:00+01:00",
       "uit": "Valladolid",
       "uit_id": 720
      }
@@ -6077,7 +6077,7 @@
      "stadion": "El Molinón-Enrique Castro Quini",
      "plaats": "Gijón",
      "volgende": {
-      "aftrap": "2027-01-10T17:00:00+01:00",
+      "aftrap": "2027-01-10T18:30:00+01:00",
       "uit": "Córdoba",
       "uit_id": 713
      }
@@ -6088,7 +6088,7 @@
      "stadion": "Heliodoro Rodríguez López",
      "plaats": "Santa Cruz de Tenerife",
      "volgende": {
-      "aftrap": "2027-01-10T17:00:00+01:00",
+      "aftrap": "2027-01-10T14:00:00+01:00",
       "uit": "Burgos",
       "uit_id": 9580
      }
@@ -6099,7 +6099,7 @@
      "stadion": "Estadio José Zorrilla",
      "plaats": "Valladolid",
      "volgende": {
-      "aftrap": "2027-01-03T17:00:00+01:00",
+      "aftrap": "2027-01-02T18:30:00+01:00",
       "uit": "Burgos",
       "uit_id": 9580
      }
@@ -6107,23 +6107,7 @@
    ],
    "komend": [
     {
-     "aftrap": "2027-01-03T17:00:00+01:00",
-     "thuis": "Cádiz",
-     "thuis_id": 724,
-     "uit": "Albacete",
-     "uit_id": 722,
-     "stadion": "JP Financial Estadio"
-    },
-    {
-     "aftrap": "2027-01-03T17:00:00+01:00",
-     "thuis": "Córdoba",
-     "thuis_id": 713,
-     "uit": "FC Andorra",
-     "uit_id": 8157,
-     "stadion": ""
-    },
-    {
-     "aftrap": "2027-01-03T17:00:00+01:00",
+     "aftrap": "2027-01-02T14:00:00+01:00",
      "thuis": "Eibar",
      "thuis_id": 545,
      "uit": "Real Sociedad II",
@@ -6131,15 +6115,7 @@
      "stadion": "Estadio Municipal de Ipurua"
     },
     {
-     "aftrap": "2027-01-03T17:00:00+01:00",
-     "thuis": "Eldense",
-     "thuis_id": 9692,
-     "uit": "AD Ceuta FC",
-     "uit_id": 10139,
-     "stadion": "Estadio Nuevo Pepico Amat"
-    },
-    {
-     "aftrap": "2027-01-03T17:00:00+01:00",
+     "aftrap": "2027-01-02T16:15:00+01:00",
      "thuis": "Girona",
      "thuis_id": 547,
      "uit": "Sabadell",
@@ -6147,7 +6123,15 @@
      "stadion": "Estadio Municipal de Montilivi"
     },
     {
-     "aftrap": "2027-01-03T17:00:00+01:00",
+     "aftrap": "2027-01-02T18:30:00+01:00",
+     "thuis": "Valladolid",
+     "thuis_id": 720,
+     "uit": "Burgos",
+     "uit_id": 9580,
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-02T21:00:00+01:00",
      "thuis": "Granada CF",
      "thuis_id": 715,
      "uit": "Almería",
@@ -6155,7 +6139,23 @@
      "stadion": ""
     },
     {
-     "aftrap": "2027-01-03T17:00:00+01:00",
+     "aftrap": "2027-01-03T14:00:00+01:00",
+     "thuis": "Córdoba",
+     "thuis_id": 713,
+     "uit": "FC Andorra",
+     "uit_id": 8157,
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-03T16:15:00+01:00",
+     "thuis": "Cádiz",
+     "thuis_id": 724,
+     "uit": "Albacete",
+     "uit_id": 722,
+     "stadion": "JP Financial Estadio"
+    },
+    {
+     "aftrap": "2027-01-03T18:30:00+01:00",
      "thuis": "Las Palmas",
      "thuis_id": 534,
      "uit": "Tenerife",
@@ -6163,12 +6163,12 @@
      "stadion": "Estadio de Gran Canaria"
     },
     {
-     "aftrap": "2027-01-03T17:00:00+01:00",
-     "thuis": "Leganés",
-     "thuis_id": 537,
-     "uit": "Celta de Vigo II",
-     "uit_id": 9571,
-     "stadion": "Estadio Municipal de Butarque"
+     "aftrap": "2027-01-03T18:30:00+01:00",
+     "thuis": "Oviedo",
+     "thuis_id": 718,
+     "uit": "Castellón",
+     "uit_id": 5254,
+     "stadion": "Estadio Nuevo Carlos Tartiere"
     }
    ]
   },
@@ -6648,9 +6648,9 @@
      "stadion": "Stadio Luigi Ferraris",
      "plaats": "Genoa",
      "volgende": {
-      "aftrap": "2026-12-27T19:30:00+01:00",
-      "uit": "Hellas Verona",
-      "uit_id": 504
+      "aftrap": "2027-01-15T20:30:00+01:00",
+      "uit": "Mantova",
+      "uit_id": 1693
      }
     },
     {
@@ -6688,14 +6688,6 @@
     }
    ],
    "komend": [
-    {
-     "aftrap": "2026-12-27T19:30:00+01:00",
-     "thuis": "Sampdoria",
-     "thuis_id": 498,
-     "uit": "Hellas Verona",
-     "uit_id": 504,
-     "stadion": "Luigi Ferraris"
-    },
     {
      "aftrap": "2027-01-09T15:00:00+01:00",
      "thuis": "Cesena",
@@ -6751,6 +6743,14 @@
      "uit": "Empoli",
      "uit_id": 511,
      "stadion": "Stadio Renzo Barbera"
+    },
+    {
+     "aftrap": "2027-01-09T19:30:00+01:00",
+     "thuis": "Arezzo",
+     "thuis_id": 876,
+     "uit": "Hellas Verona",
+     "uit_id": 504,
+     "stadion": "Citta di Arezzo"
     }
    ]
   },
