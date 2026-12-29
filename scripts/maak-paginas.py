@@ -59,6 +59,7 @@ def cnaam(cid, taal):
     return NAAM.get(cid, {}).get(taal, COMPETITIES[cid][1])
 
 
+ZOEK_CLUBS = {"championship", "national-league-north", "national-league-south"}
 THE_92 = (39, 40, 41, 42)
 LAND = {
     "nl": {"nl": "Nederland", "be": "België", "eng": "Engeland", "de": "Duitsland", "sco": "Schotland", "fr": "Frankrijk", "es": "Spanje", "it": "Italië", "dk": "Denemarken", "pt": "Portugal", "at": "Oostenrijk", "ch": "Zwitserland", "pl": "Polen", "cz": "Tsjechië", "se": "Zweden", "no": "Noorwegen"},
@@ -519,6 +520,10 @@ def stadionpaginas(d):
                        f"Alle {n} Vereine: {naam} {jaar} mit Stadion, Ort und nächstem Heimspiel. Finde deinen nächsten Ground und hake ihn ab.",
                        f"Alle Stadien: {naam}", f"In der Saison {jaar} spielen {n} Vereine in dieser Liga in {L}. Hier findest du zu jedem Verein Stadion, Ort und nächstes Heimspiel.", f"Stadien {jaar}"),
             }[taal]
+            if taal == "en" and slug in ZOEK_CLUBS:  # hier zoeken mensen op "clubs" en "list", niet op "stadiums"
+                titel = past(f"{naam} clubs {jaar}: all {n} teams and grounds | Weddies", f"{naam} clubs {jaar}: all {n} teams and grounds", f"{naam} {jaar}: all {n} clubs and grounds")
+                oms = f"List of all {n} {naam} clubs in {jaar}: every team’s stadium, where it is and the next home match. Free, updated daily."
+                h1 = f"All {n} {naam} clubs and grounds"
             k = c["komend"]
             zij = f'<aside><h2>{T[taal]["straks"]}</h2>{schema(k[1:], taal, land)}</aside>' if len(k) > 1 else ""
             inhoud = (f'<section class="pag-sectie"><div class="pag-in twee"><div><h2>{kop}</h2>{lijst(c["clubs"], taal, land)}{noot(taal)}</div>{zij}</div></section>'
@@ -530,11 +535,12 @@ def stadionpaginas(d):
     # The 92
     paden = {t: PAD[t]["std"] + "the-92" for t in TALEN}
     if all(c in comps for c in THE_92):
+        jaar92 = f'{comps[THE_92[0]]["seizoen"]}/{(comps[THE_92[0]]["seizoen"] + 1) % 100:02d}'
         for taal in TALEN:
             titel, oms, h1, intro = {
                 "nl": ("The 92: alle stadions van de Engelse profdivisies", "De 92 clubs van de Premier League, Championship, League One en League Two met hun stadion en volgende thuiswedstrijd.", "The 92: alle stadions op een rij",
                        "Groundhoppers noemen de 92 clubs in de vier hoogste Engelse divisies samen “The 92”. Het doel: in elk van die stadions een wedstrijd zien. Omdat er elk jaar clubs promoveren en degraderen, verandert de lijst elk seizoen."),
-                "en": ("The 92: every Premier League and EFL ground", "All 92 clubs in the Premier League, Championship, League One and League Two with their ground and next home match.", "The 92: every ground on the list",
+                "en": (f"All 92 English football teams and grounds: {jaar92} list", "List of all 92 English football teams in the Premier League, Championship, League One and League Two, with every ground and next home match. Updated daily.", "The 92: all English league teams and their grounds",
                        "The 92 are the clubs in the top four divisions of English football. The goal: see a match at every one of their grounds. Clubs go up and down each year, so the list changes every season."),
                 "de": ("The 92: alle Stadien der englischen Profiligen", "Alle 92 Vereine aus Premier League, Championship, League One und League Two mit Stadion und nächstem Heimspiel.", "The 92: alle Stadien im Überblick",
                        "„The 92“ sind die 92 Vereine der vier höchsten englischen Ligen. Das Ziel: in jedem dieser Stadien ein Spiel sehen. Durch Auf- und Abstieg ändert sich die Liste jede Saison."),
@@ -642,11 +648,11 @@ def vaste_paginas():
 <p>Use a notebook, a spreadsheet or an app. <a href="{op}en/">Weddies</a> is a free groundhopping app for iPhone: see matches near you on a map, log a visit in one tap and follow your progress through each league.</p>
 <h2>Read next</h2>
 <ul><li><a href="{op}en/grounds/">Grounds by league</a></li><li><a href="{op}en/switch-from-futbology">Switching from Futbology to Weddies</a></li></ul>""", beeld='<div class="telefoon"><img src="{op}img/en-kaart.webp" width="640" height="1387" alt="The Weddies map with matches in London"></div>')
-    schrijf("de", hop, "Was ist Groundhopping? Erklärung und Tipps", "Groundhopping heißt, Fußball in möglichst vielen Stadien zu sehen. Lies, was als Ground zählt, wie du anfängst und wie du alles festhältst.",
+    schrijf("de", hop, "Groundhopping: Bedeutung, Regeln und Tipps für Einsteiger", "Was ist Groundhopping? Einfach erklärt: wann ein Ground zählt, wie du in Deutschland anfängst, was es kostet und wie du deine Stadien festhältst.",
             "Was ist Groundhopping?", "Beim Groundhopping besuchst du Spiele in möglichst vielen verschiedenen Stadien und hältst fest, wo du schon warst.", """
 <h2>Was ist ein Ground?</h2>
 <p>Ein Ground ist ein Stadion oder Sportplatz, auf dem du ein Spiel gesehen hast. Ein volles Bundesligastadion zählt genauso wie ein Platz mit nur einer Tribüne in der Oberliga.</p>
-<h2>Wann zählt ein Besuch?</h2>
+<h2>Welche Regeln gelten beim Groundhopping?</h2>
 <p>Eine offizielle Regel gibt es nicht. Die meisten Groundhopper zählen einen Ground erst, wenn sie dort ein Spiel gesehen haben; eine Stadionführung reicht also nicht. Manche bestehen auf vollen neunzig Minuten, andere sehen das lockerer. Leg deine eigenen Regeln fest und bleib dabei.</p>
 <h2>Wie fängst du an?</h2>
 <ol class="stappen">
@@ -655,6 +661,9 @@ def vaste_paginas():
 <li><strong>Kombiniere Spiele.</strong> Mit Spielen am Freitag, Samstag und Sonntag schaffst du drei Grounds an einem Wochenende.</li>
 <li><strong>Setz dir ein Ziel.</strong> Zum Beispiel <a href="{op}de/stadien/bundesliga">alle Stadien der Bundesliga</a> oder <a href="{op}de/stadien/the-92">The 92</a> in England.</li>
 </ol>
+<h2>Groundhopping in Deutschland: Wo fängst du an?</h2>
+<p>Die drei höchsten Ligen sind ein gutes erstes Ziel: <a href="{op}de/stadien/bundesliga">Bundesliga</a> und <a href="{op}de/stadien/2-bundesliga">2. Bundesliga</a> haben je 18 Vereine, die <a href="{op}de/stadien/3-liga">3. Liga</a> hat 20. Das sind zusammen 56 Vereine. Darunter folgen die Regionalligen und die Oberligen: Dort ist der Weg oft kürzer und die Karte günstiger.</p>
+<p>Wohnst du nah an der Grenze? Dann liegen die Stadien der <a href="{op}de/stadien/eredivisie">Eredivisie</a>, der <a href="{op}de/stadien/jupiler-pro-league">belgischen Pro League</a> oder der <a href="{op}de/stadien/austrian-bundesliga">österreichischen Bundesliga</a> vielleicht näher, als du denkst.</p>
 <h2>Wie planst du eine Hopping-Tour?</h2>
 <p>Fang mit den Anstoßzeiten an, nicht mit den Stadien. Such dir ein Spiel aus, das du unbedingt sehen willst, und schau dann, was vorher oder nachher in der Nähe läuft. Plane Puffer ein: Verspätungen und volle Parkplätze gehören dazu.</p>
 <p>In England beginnen viele Spiele samstags um 15 Uhr Ortszeit, da schaffst du meist nur eines pro Nachmittag. In Deutschland und den Niederlanden sind die Anstoßzeiten stärker verteilt, und ein Doppler klappt leichter. Prüfe am Spieltag immer, ob das Spiel stattfindet, vor allem bei Amateurvereinen im Winter.</p>

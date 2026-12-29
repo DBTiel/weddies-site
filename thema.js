@@ -1,3 +1,6 @@
+// weddiesapp.com/index toont dezelfde pagina als weddiesapp.com/. GitHub Pages kan niet doorsturen, dus dat doen we hier.
+if (/\/index(\.html)?$/.test(location.pathname)) location.replace(location.pathname.replace(/index(\.html)?$/, "") + location.search + location.hash);
+
 // Donker of licht. Het vroege script in de <head> zet het thema al vóór het tekenen; dit bestand doet de knoppen in het menu.
 // Volgorde: eigen keuze (localStorage "thema"), anders de instelling van het apparaat, anders donker.
 (function () {
