@@ -63,7 +63,8 @@ document.querySelectorAll(".kaartblok").forEach(function (kaart) {
     plaatsen.forEach(function (p, i) {
       var x = p.px * b, y = p.py * h, zij = p.b / 2 + 22, past = null;
       // Staat er een club op de stad zelf, dan de naam eronder, erboven of ernaast
-      var plekken = [[0, 0], [0, 27], [0, -27], [zij, 0], [-zij, 0]], vak;
+      var bij = klaar.some(function (g) { return Math.hypot(g.x * b - x, g.y * h - y) < 17; });
+      var plekken = bij ? [[0, 27], [0, -27], [zij, 0], [-zij, 0]] : [[0, 0]], vak;
       if (i < 14 + z * 14) past = plekken.find(function (q) {
         vak = [x + q[0] - p.b / 2, y + q[1] - 9, x + q[0] + p.b / 2, y + q[1] + 9];
         return vak[0] >= 0 && vak[2] <= b && vak[1] >= 0 && vak[3] <= h && !vol.some(function (v) { return raakt(v, vak); });
