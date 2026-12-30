@@ -1,5 +1,5 @@
 {
- "op": "2026-12-29",
+ "op": "2026-12-30",
  "competities": {
   "88": {
    "seizoen": 2026,
@@ -1432,9 +1432,9 @@
      "stadion": "Hill Dickinson Stadium",
      "plaats": "Liverpool",
      "volgende": {
-      "aftrap": "2026-12-29T21:15:00+01:00",
-      "uit": "Manchester City",
-      "uit_id": 50
+      "aftrap": "2027-01-05T20:30:00+01:00",
+      "uit": "Aston Villa",
+      "uit_id": 66
      }
     },
     {
@@ -1561,14 +1561,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-29T21:15:00+01:00",
-     "thuis": "Everton",
-     "thuis_id": 45,
-     "uit": "Manchester City",
-     "uit_id": 50,
-     "stadion": "Hill Dickinson Stadium"
-    },
-    {
      "aftrap": "2026-12-30T20:30:00+01:00",
      "thuis": "Coventry",
      "thuis_id": 1346,
@@ -1623,6 +1615,14 @@
      "uit": "Chelsea",
      "uit_id": 49,
      "stadion": "Portman Road Stadium"
+    },
+    {
+     "aftrap": "2027-01-01T21:00:00+01:00",
+     "thuis": "Leeds",
+     "thuis_id": 63,
+     "uit": "Everton",
+     "uit_id": 45,
+     "stadion": "Elland Road"
     }
    ]
   },
@@ -1811,9 +1811,9 @@
      "stadion": "St. Mary's Stadium",
      "plaats": "Southampton",
      "volgende": {
-      "aftrap": "2026-12-29T21:15:00+01:00",
-      "uit": "West Ham",
-      "uit_id": 48
+      "aftrap": "2027-01-01T16:00:00+01:00",
+      "uit": "Cardiff",
+      "uit_id": 43
      }
     },
     {
@@ -1896,14 +1896,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-29T21:15:00+01:00",
-     "thuis": "Southampton",
-     "thuis_id": 41,
-     "uit": "West Ham",
-     "uit_id": 48,
-     "stadion": "St. Mary's Stadium"
-    },
-    {
      "aftrap": "2027-01-01T13:30:00+01:00",
      "thuis": "Millwall",
      "thuis_id": 58,
@@ -1917,7 +1909,7 @@
      "thuis_id": 54,
      "uit": "Portsmouth",
      "uit_id": 1355,
-     "stadion": ""
+     "stadion": "St. Andrew's Stadium"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -1933,7 +1925,7 @@
      "thuis_id": 69,
      "uit": "Blackburn",
      "uit_id": 67,
-     "stadion": "Pride Park"
+     "stadion": "Pride Park Stadium"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -1957,7 +1949,15 @@
      "thuis_id": 41,
      "uit": "Cardiff",
      "uit_id": 43,
-     "stadion": ""
+     "stadion": "St. Mary's Stadium"
+    },
+    {
+     "aftrap": "2027-01-01T16:00:00+01:00",
+     "thuis": "Swansea",
+     "thuis_id": 76,
+     "uit": "Charlton",
+     "uit_id": 1335,
+     "stadion": "Swansea.com Stadium"
     }
    ]
   },
@@ -2236,7 +2236,7 @@
      "thuis_id": 1333,
      "uit": "Peterborough",
      "uit_id": 1350,
-     "stadion": "The Cherry Red Records Stadium"
+     "stadion": "Plough Lane"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -2244,7 +2244,7 @@
      "thuis_id": 747,
      "uit": "Notts County",
      "uit_id": 1376,
-     "stadion": "Oakwell"
+     "stadion": "Oakwell Ground"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -2260,7 +2260,7 @@
      "thuis_id": 1832,
      "uit": "Stevenage",
      "uit_id": 1368,
-     "stadion": "Hayes Lane"
+     "stadion": "Copperjax Community Stadium"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -2268,7 +2268,7 @@
      "thuis_id": 1373,
      "uit": "Oxford United",
      "uit_id": 1338,
-     "stadion": "Brisbane Road"
+     "stadion": "Matchroom Stadium"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -2276,7 +2276,7 @@
      "thuis_id": 53,
      "uit": "Milton Keynes Dons",
      "uit_id": 1348,
-     "stadion": "Select Car Leasing Stadium"
+     "stadion": "Madejski Stadium"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -2284,7 +2284,7 @@
      "thuis_id": 74,
      "uit": "Huddersfield",
      "uit_id": 37,
-     "stadion": "Hillsborough"
+     "stadion": "Hillsborough Stadium"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -2292,7 +2292,7 @@
      "thuis_id": 61,
      "uit": "Bradford",
      "uit_id": 1343,
-     "stadion": "The Brick Community Stadium"
+     "stadion": "DW Stadium"
     }
    ]
   },
@@ -2571,7 +2571,7 @@
      "thuis_id": 1360,
      "uit": "Shrewsbury",
      "uit_id": 1352,
-     "stadion": "The Wham Stadium"
+     "stadion": "The Crown Ground"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -2579,7 +2579,7 @@
      "thuis_id": 1361,
      "uit": "Rotherham",
      "uit_id": 73,
-     "stadion": ""
+     "stadion": "Colchester Community Stadium"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -2619,7 +2619,7 @@
      "thuis_id": 1339,
      "uit": "Chesterfield",
      "uit_id": 1345,
-     "stadion": "Spotland Stadium"
+     "stadion": "Spotland"
     },
     {
      "aftrap": "2027-01-01T16:00:00+01:00",
@@ -6999,9 +6999,9 @@
      "stadion": "Estádio da Luz",
      "plaats": "Lisbon",
      "volgende": {
-      "aftrap": "2026-12-29T21:45:00+01:00",
-      "uit": "Sporting CP",
-      "uit_id": 228
+      "aftrap": "2027-01-24T17:00:00+01:00",
+      "uit": "Casa Pia",
+      "uit_id": 4716
      }
     },
     {
@@ -7161,14 +7161,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-29T21:45:00+01:00",
-     "thuis": "Benfica",
-     "thuis_id": 211,
-     "uit": "Sporting CP",
-     "uit_id": 228,
-     "stadion": "Estádio da Luz"
-    },
-    {
      "aftrap": "2026-12-30T21:15:00+01:00",
      "thuis": "Estoril",
      "thuis_id": 230,
@@ -7222,6 +7214,14 @@
      "thuis_id": 225,
      "uit": "Gil Vicente",
      "uit_id": 762,
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-10T19:00:00+01:00",
+     "thuis": "Académico de Viseu",
+     "thuis_id": 238,
+     "uit": "Casa Pia",
+     "uit_id": 4716,
      "stadion": ""
     }
    ]
