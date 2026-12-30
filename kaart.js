@@ -6,6 +6,9 @@ document.querySelectorAll(".kaartblok").forEach(function (kaart) {
   var spelden = [].map.call(blad.querySelectorAll("a.speld"), function (el) {
     return { el: el, px: parseFloat(el.style.left) / 100, py: parseFloat(el.style.top) / 100 };
   });
+  var plaatsen = [].map.call(blad.querySelectorAll(".plaats"), function (el) {
+    return { el: el, px: parseFloat(el.style.left) / 100, py: parseFloat(el.style.top) / 100, b: el.textContent.length * 6.4 + 10 };
+  });
   knoppen.hidden = false;
 
   function zet(nz, nx, ny, glijden) {
@@ -55,7 +58,23 @@ document.querySelectorAll(".kaartblok").forEach(function (kaart) {
       blad.appendChild(k);
       groepen.push(k);
     });
+    // Plaatsnamen van groot naar klein, zolang ze niet over een club of een andere naam vallen
+    var vol = klaar.map(function (g) { var r = g.leden.length > 1 ? 21 : ruimte / 2 + 2; return [g.x * b - r, g.y * h - r, g.x * b + r, g.y * h + r]; });
+    plaatsen.forEach(function (p, i) {
+      var x = p.px * b, y = p.py * h, zij = p.b / 2 + 22, past = null;
+      // Staat er een club op de stad zelf, dan de naam eronder, erboven of ernaast. De drie grootste mogen iets verder weg
+      var plekken = [[0, 0], [0, 27], [0, -27], [zij, 0], [-zij, 0]].concat(i < 3 ? [[0, 40], [0, -40]] : []), vak;
+      if (i < 14 + z * 14) past = plekken.find(function (q) {
+        vak = [x + q[0] - p.b / 2, y + q[1] - 9, x + q[0] + p.b / 2, y + q[1] + 9];
+        return vak[0] >= 0 && vak[2] <= b && vak[1] >= 0 && vak[3] <= h && !vol.some(function (v) { return raakt(v, vak); });
+      });
+      p.el.hidden = !past;
+      if (past) p.el.style.margin = past[1] + "px 0 0 " + past[0] + "px";
+      if (!p.el.hidden) vol.push(vak);
+    });
   }
+
+  function raakt(a, b) { return a[0] < b[2] && a[2] > b[0] && a[1] < b[3] && a[3] > b[1]; }
 
   function open(g) {
     var xs = g.leden.map(function (s) { return s.px; }), ys = g.leden.map(function (s) { return s.py; });

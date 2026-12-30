@@ -1104,8 +1104,8 @@ body:has(.menu[open]) .downloadbalk { visibility: hidden; opacity: 0; transform:
 /* ==========================================================================
    Kaart met alle stadions op de competitiepagina's (kaart.js maakt hem zoombaar)
    ========================================================================== */
-:root { --zee: #0B2233; --landvlak: #1F5A3C; --buurland: #143527; --grens: rgba(249, 245, 235, .28); }
-html[data-thema="licht"] { --zee: #C9DFEA; --landvlak: #A9D3AE; --buurland: #DDE5CF; --grens: rgba(20, 33, 26, .28); }
+:root { --zee: #0B2538; --landvlak: #1F5A3C; --buurland: #163829; --grens: rgba(249, 245, 235, .3); --bebouwd: rgba(249, 245, 235, .13); --rivier: #2F6F8F; --weg: rgba(240, 205, 130, .38); --naam: #F3EFE2; --naamrand: #123523; }
+html[data-thema="licht"] { --zee: #BFDCEA; --landvlak: #CDE6C8; --buurland: #E6EADB; --grens: rgba(20, 33, 26, .32); --bebouwd: rgba(20, 60, 40, .13); --rivier: #7DB4D0; --weg: rgba(205, 140, 40, .55); --naam: #1D3427; --naamrand: #EAF4E4; }
 .kaartblok { overflow: hidden; max-width: 760px; border-radius: var(--hoek); background: var(--lijstkaart); }
 .sk-venster { position: relative; overflow: hidden; width: 100%; background: var(--zee); touch-action: pan-y; user-select: none; -webkit-user-select: none; }
 .sk-venster.in { touch-action: none; cursor: grab; }
@@ -1115,6 +1115,14 @@ html[data-thema="licht"] { --zee: #C9DFEA; --landvlak: #A9D3AE; --buurland: #DDE
 .sk-blad use { stroke: var(--grens); stroke-width: 1px; stroke-linejoin: round; }
 .sk-blad .eigen { fill: var(--landvlak); }
 .sk-blad .buren { fill: var(--buurland); }
+.sk-blad .bebouwd { fill: var(--bebouwd); stroke: none; }
+.sk-blad .meer { fill: var(--zee); stroke: none; }
+.sk-blad .rivier { fill: none; stroke: var(--rivier); stroke-width: 1.2px; }
+.sk-blad .regio { fill: none; stroke-dasharray: 3 3; opacity: .75; }
+.sk-blad .weg { fill: none; stroke: var(--weg); stroke-width: 1.2px; }
+.plaats { position: absolute; transform: translate(-50%, -50%); color: var(--naam); font-size: 11.5px; font-weight: 500; line-height: 1; white-space: nowrap; pointer-events: none; text-shadow: 0 0 2px var(--naamrand), 0 0 3px var(--naamrand), 0 0 4px var(--naamrand); }
+.plaats.groot { font-size: 12.5px; font-weight: 700; }
+.plaats[hidden] { display: none; }
 .speld { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; text-decoration: none; -webkit-user-drag: none; }
 .speld[hidden] { display: none; }
 .speld .logo { width: 100%; height: 100%; font-size: 14px; box-shadow: 0 0 0 1.5px rgba(3, 63, 40, .55), 0 2px 6px rgba(0, 0, 0, .35); pointer-events: none; }
