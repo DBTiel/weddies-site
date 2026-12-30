@@ -1100,3 +1100,45 @@ html[data-thema="licht"] .landen .plus { color: var(--knoptekst); }
 html[data-thema="licht"] .voet-onder { color: rgb(var(--inkt) / .7); }
 /* Menu open: de downloadknop onderaan gaat weg, anders ligt hij over de taal- en themaknoppen */
 body:has(.menu[open]) .downloadbalk { visibility: hidden; opacity: 0; transform: translateY(20px); pointer-events: none; }
+
+/* ==========================================================================
+   Kaart met alle stadions op de competitiepagina's (kaart.js maakt hem zoombaar)
+   ========================================================================== */
+:root { --zee: #0B2233; --landvlak: #1F5A3C; --buurland: #143527; --grens: rgba(249, 245, 235, .28); }
+html[data-thema="licht"] { --zee: #C9DFEA; --landvlak: #A9D3AE; --buurland: #DDE5CF; --grens: rgba(20, 33, 26, .28); }
+.kaartblok { overflow: hidden; max-width: 760px; border-radius: var(--hoek); background: var(--lijstkaart); }
+.sk-venster { position: relative; overflow: hidden; width: 100%; background: var(--zee); touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.sk-venster.in { touch-action: none; cursor: grab; }
+.sk-blad { position: absolute; left: 0; top: 0; width: 100%; height: 100%; transform-origin: 0 0; }
+.sk-blad.glijdt, .sk-blad.glijdt .speld { transition: width .32s ease, height .32s ease, transform .32s ease; }
+.sk-blad svg { display: block; width: 100%; height: 100%; }
+.sk-blad use { stroke: var(--grens); stroke-width: 1px; stroke-linejoin: round; }
+.sk-blad .eigen { fill: var(--landvlak); }
+.sk-blad .buren { fill: var(--buurland); }
+.speld { position: absolute; width: 34px; height: 34px; margin: -17px 0 0 -17px; border-radius: 50%; text-decoration: none; -webkit-user-drag: none; }
+.speld[hidden] { display: none; }
+.speld .logo { width: 100%; height: 100%; font-size: 14px; box-shadow: 0 0 0 1.5px rgba(3, 63, 40, .55), 0 2px 6px rgba(0, 0, 0, .35); pointer-events: none; }
+.speld[aria-current] { z-index: 3; }
+.speld[aria-current] .logo { box-shadow: 0 0 0 3px var(--accent), 0 2px 8px rgba(0, 0, 0, .4); }
+.speld:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; z-index: 4; }
+button.speld.groep { display: grid; place-items: center; width: 40px; height: 40px; margin: -20px 0 0 -20px; padding: 0; border: 2px solid #F9F5EB; background: #033F28; color: #F9F5EB; font: 700 15px/1 var(--font); box-shadow: 0 2px 8px rgba(0, 0, 0, .35); cursor: pointer; z-index: 2; }
+.eilanden { position: absolute; border: 1px dashed var(--grens); border-radius: 10px; }
+.eilanden small { position: absolute; left: 0; bottom: 100%; padding-bottom: 3px; color: var(--zacht); font-size: 11px; white-space: nowrap; }
+.sk-knoppen { position: absolute; right: 12px; top: 12px; display: grid; gap: 6px; z-index: 5; }
+.sk-knoppen[hidden] { display: none; }
+.sk-knoppen button { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; border-radius: 14px; background: var(--knop); color: var(--knoptekst); font: 600 22px/1 var(--font); box-shadow: 0 2px 8px rgba(0, 0, 0, .25); cursor: pointer; }
+.sk-knoppen button[hidden] { display: none; }
+.sk-knoppen button:disabled { opacity: .45; cursor: default; }
+.sk-onder { padding: 6px 20px 18px; }
+.sk-info { min-height: 76px; display: grid; align-items: center; }
+.sk-info p { margin: 0; }
+.sk-info .lijst { padding: 0; border-radius: 0; background: none; }
+.sk-app { margin: 0; padding-top: 14px; border-top: 1px solid var(--lijstrand); color: var(--zacht); font-size: 15px; }
+.sk-app a { color: var(--accent); font-weight: 600; }
+.lijst.grounds > li { scroll-margin-top: calc(var(--kophoogte) + 12px); }
+@media (max-width: 600px) { .speld { width: 30px; height: 30px; margin: -15px 0 0 -15px; } .sk-onder { padding: 6px 16px 16px; } }
+@media (prefers-reduced-motion: reduce) { .sk-blad.glijdt, .sk-blad.glijdt .speld { transition: none; } }
+@media (min-width: 900px) {
+  .kaartblok { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); max-width: none; }
+  .sk-onder { display: flex; flex-direction: column; justify-content: center; gap: 20px; padding: 28px 32px; }
+}

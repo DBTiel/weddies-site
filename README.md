@@ -40,3 +40,7 @@ iets van een nieuw adres, voeg dat adres dan toe in de functie `beveilig()`.
 - `extra.js` opstelling, stadionkaart, bèta, aanmelden, screenshots per taal. `live.js` wedstrijden van vandaag (uit weddies-data).
 - `img/stadionkaart.svg` alle stadions als stippen (gemaakt uit `stadions.json` van de app, zonder de Canarische Eilanden).
 - `img/og.jpg` het deelplaatje voor WhatsApp/Instagram.
+
+## Stadionkaarten
+
+Elke competitiepagina krijgt een kaart als van álle clubs de plek bekend is in `data/coordinaten.json` (club-id → breedte, lengte; uit de stadiontabel van de app). Ontbreekt er een, dan meldt `maak-paginas.py` welke en komt er geen kaart. Landsgrenzen: `data/landen.json` (Natural Earth). Zoomen en slepen: `kaart.js`.
