@@ -400,15 +400,16 @@ def kaartbeeld(taal, land, naam):
 
 
 # ---------- Kaart met alle stadions van een competitie ----------
-LANDEN = json.loads((ROOT / "data" / "landen.json").read_text(encoding="utf-8"))["landen"]
+LAGEN = json.loads((ROOT / "data" / "landen.json").read_text(encoding="utf-8"))
+EIGEN = {"eng": ("eng", "wal"), "sco": ("sco",)}  # Welshe clubs spelen in de Engelse competities
 PUNTEN = json.loads((ROOT / "data" / "coordinaten.json").read_text(encoding="utf-8"))["clubs"]
 KAARTTEKST = {
     "nl": dict(kop="Kaart: alle stadions {van} {jaar}", tip="Tik op een club voor het stadion en de volgende thuiswedstrijd.", inz="Inzoomen", uitz="Uitzoomen", heel="Hele kaart", groep="stadions, zoom in", eiland="Canarias",
-               bron="Kaartgegevens: Natural Earth, Wikidata en © OpenStreetMap-bijdragers", app="Alle wedstrijden bij jou in de buurt zie je op de kaart in Weddies.", knop="Download gratis"),
+               bron="Kaartgegevens: Natural Earth, GeoNames, Wikidata en © OpenStreetMap-bijdragers", app="Alle wedstrijden bij jou in de buurt zie je op de kaart in Weddies.", knop="Download gratis"),
     "en": dict(kop="Map of all {van} stadiums {jaar}", tip="Tap a club to see its ground and next home match.", inz="Zoom in", uitz="Zoom out", heel="Whole map", groep="grounds, zoom in", eiland="Canarias",
-               bron="Map data: Natural Earth, Wikidata and © OpenStreetMap contributors", app="Every match near you is on the map in Weddies.", knop="Get the app"),
+               bron="Map data: Natural Earth, GeoNames, Wikidata and © OpenStreetMap contributors", app="Every match near you is on the map in Weddies.", knop="Get the app"),
     "de": dict(kop="Karte: alle Stadien {van} {jaar}", tip="Tippe auf einen Verein für Stadion und nächstes Heimspiel.", inz="Vergrößern", uitz="Verkleinern", heel="Ganze Karte", groep="Stadien, vergrößern", eiland="Canarias",
-               bron="Kartendaten: Natural Earth, Wikidata und © OpenStreetMap-Mitwirkende", app="Alle Spiele in deiner Nähe siehst du auf der Karte in Weddies.", knop="Zur App"),
+               bron="Kartendaten: Natural Earth, GeoNames, Wikidata und © OpenStreetMap-Mitwirkende", app="Alle Spiele in deiner Nähe siehst du auf der Karte in Weddies.", knop="Zur App"),
 }
 
 
@@ -428,6 +429,34 @@ def knip(ring, x0, y0, x1, y1):
     return ring
 
 
+def knip_lijn(lijn, x0, y0, x1, y1):
+    """Een lijn opknippen in de stukken die (deels) binnen de rechthoek liggen."""
+    stukken, nu = [], []
+    for a, b in zip(lijn, lijn[1:]):
+        if max(a[0], b[0]) < x0 or min(a[0], b[0]) > x1 or max(a[1], b[1]) < y0 or min(a[1], b[1]) > y1:
+            if nu:
+                stukken.append(nu)
+            nu = []
+        else:
+            nu = (nu or [a]) + [b]
+    return stukken + ([nu] if nu else [])
+
+
+def pad(punten, dicht):
+    """SVG-pad met hele tienden en relatieve stappen: dat scheelt de helft in bestandsgrootte."""
+    d, vorig = "", None
+    for i, (x, y) in enumerate(punten):
+        p = (round(x * 10), round(y * 10))
+        if vorig is None:
+            d = f"M{p[0]} {p[1]}l"
+        elif abs(p[0] - vorig[0]) + abs(p[1] - vorig[1]) >= 5 or (i == len(punten) - 1 and not dicht and p != vorig):
+            d += f"{p[0] - vorig[0]} {p[1] - vorig[1]} "
+        else:
+            continue
+        vorig = p
+    return "" if d.count(" ") < (4 if dicht else 2) else d.strip().replace(" -", "-") + ("z" if dicht else "")
+
+
 def stadionkaart(clubs, taal, land, slug, van, jaar):
     """Kaart met elke club op zijn plek. De landsgrenzen staan in img/kaart/<slug>.svg, de clubs zijn links naar de lijst; kaart.js maakt hem zoombaar."""
     if any(str(c.get("id")) not in PUNTEN for c in clubs):
@@ -445,21 +474,18 @@ def stadionkaart(clubs, taal, land, slug, van, jaar):
     x0, y0 = (min(xs) + max(xs) - b) / 2, (min(ys) + max(ys) - h) / 2
     H = round(1000 * h / b)
     naar = lambda p: ((p[0] - x0) / b * 1000, (p[1] - y0) / h * H)
-    eigen, buren = [], []
-    for code, ringen in LANDEN.items():
-        for ring in ringen:
-            r = knip([naar((mx(ring[i] / 1000), my(ring[i + 1] / 1000))) for i in range(0, len(ring), 2)], -20, -20, 1020, H + 20)
-            if len(r) < 3:
-                continue
-            d, vorig = [], None
-            for x, y in r:
-                if vorig is None or abs(x - vorig[0]) + abs(y - vorig[1]) > 1.2:
-                    d.append(f"{x:.1f} {y:.1f}")
-                    vorig = (x, y)
-            if len(d) > 2:
-                (eigen if code == {"eng": "gb", "sco": "gb"}.get(land, land) else buren).append("M" + "L".join(d) + "Z")
+    punten = lambda rij: [naar((mx(rij[i] / 1e4), my(rij[i + 1] / 1e4))) for i in range(0, len(rij), 2)]
+    kader = (-20, -20, 1020, H + 20)
+    vlak = lambda ringen: "".join(pad(knip(punten(r), *kader), True) for r in ringen)
+    lijn = lambda rijen: "".join(pad(d, False) for r in rijen for d in knip_lijn(punten(r), *kader))
+    thuis = EIGEN.get(land, (land,))
+    land2 = "gb" if land in EIGEN else land
+    graden = b / math.radians(1)  # breedte van de kaart in lengtegraden: hoe kleiner het gebied, hoe meer rivieren
+    lagen = {"b": vlak(r for k, v in LAGEN["landen"].items() if k not in thuis for r in v), "e": vlak(r for k in thuis for r in LAGEN["landen"][k]),
+             "u": vlak(LAGEN["steden"]), "m": vlak(LAGEN["meren"]), "r": lijn(r for n, r in LAGEN["rivieren"] if n <= (12 if graden < 9 else 10)),
+             "g": lijn(r for v in LAGEN["regios"].values() for r in v), "w": lijn(r for n, r in LAGEN["wegen"])}
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 {H}">'
-           + "".join(f'<path id="{i}" vector-effect="non-scaling-stroke" d="{"".join(p)}"/>' for i, p in (("b", buren), ("e", eigen))) + "</svg>\n")
+           + "".join(f'<path id="{i}" transform="scale(.1)" vector-effect="non-scaling-stroke" fill-rule="evenodd" d="{d}"/>' for i, d in lagen.items()) + "</svg>\n")
     f = ROOT / "img" / "kaart" / f"{slug}.svg"
     f.parent.mkdir(exist_ok=True)
     if not f.exists() or f.read_text(encoding="utf-8") != svg:
@@ -473,12 +499,20 @@ def stadionkaart(clubs, taal, land, slug, van, jaar):
         spelden.append(f'<a class="speld" href="#c{c["id"]}" style="left:{x / 10:.3f}%;top:{y / H * 100:.3f}%" aria-label="{esc(c["club"])}, {esc(c["stadion"])}">{logo(c["id"], c["club"])}</a>')
     vak = f'<span class="eilanden" style="left:3%;bottom:{30 / H * 100:.2f}%;width:18%;height:{96 / H * 100:.2f}%"><small>{t["eiland"]}</small></span>' if ver else ""
     kop = t["kop"].format(van=van, jaar=jaar).strip()
-    lagen = "".join(f'<use class="{k}" href="{{op}}img/kaart/{slug}.svg#{i}"/>' for k, i in (("buren", "b"), ("eigen", "e")))
+    lagen = "".join(f'<use class="{k}" href="{{op}}img/kaart/{slug}.svg?v=2#{i}"/>' for k, i in (("buren", "b"), ("eigen", "e"), ("bebouwd", "u"), ("rivier", "r"), ("meer", "m"), ("regio", "g"), ("weg", "w")))
+    # Plaatsnamen: de grootste eerst, kaart.js laat zien wat er bij het zoomniveau past
+    namen = []
+    for code, rijen in LAGEN["plaatsen"].items():
+        for rij in rijen:
+            x, y = naar((mx(rij[4]), my(rij[3])))
+            if 0 < x < 1000 and 0 < y < H and (code == land2 or rij[5] > 250000):
+                namen.append((rij[5], rij[TALEN.index(taal)], x, y))
+    namen = "".join(f'<span class="plaats{" groot" if n > 400000 else ""}" style="left:{x / 10:.2f}%;top:{y / H * 100:.2f}%" hidden>{esc(naam)}</span>' for n, naam, x, y in sorted(namen, reverse=True)[:110])
     return (f'<section class="pag-sectie" id="kaart"><div class="pag-in"><h2>{kop}</h2><div class="kaartblok" data-groep="{t["groep"]}">'
-            f'<div class="sk-venster" style="aspect-ratio:1000/{H}"><div class="sk-blad"><svg viewBox="0 0 1000 {H}" role="img" aria-label="{esc(kop)}">{lagen}</svg>{vak}{"".join(spelden)}</div>'
+            f'<div class="sk-venster" style="aspect-ratio:1000/{H}"><div class="sk-blad"><svg viewBox="0 0 1000 {H}" role="img" aria-label="{esc(kop)}">{lagen}</svg><div aria-hidden="true">{namen}</div>{vak}{"".join(spelden)}</div>'
             f'<div class="sk-knoppen" hidden><button type="button" data-zoom="in" aria-label="{t["inz"]}">+</button><button type="button" data-zoom="uit" aria-label="{t["uitz"]}">−</button><button type="button" data-zoom="heel" aria-label="{t["heel"]}">⤢</button></div></div>'
             f'<div class="sk-onder"><div class="sk-info" aria-live="polite"><p>{t["tip"]}</p></div><p class="sk-app">{t["app"]} <a href="{STORE}">{t["knop"]}</a></p></div></div>'
-            f'<p class="noot">{t["bron"]}.</p></div></section><script src="{{op}}kaart.js?v=1" defer></script>')
+            f'<p class="noot">{t["bron"]}.</p></div></section><script src="{{op}}kaart.js?v=2" defer></script>')
 
 
 def sectie(kop, inhoud, klasse=""):
