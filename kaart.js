@@ -62,8 +62,8 @@ document.querySelectorAll(".kaartblok").forEach(function (kaart) {
     var vol = klaar.map(function (g) { var r = g.leden.length > 1 ? 21 : ruimte / 2 + 2; return [g.x * b - r, g.y * h - r, g.x * b + r, g.y * h + r]; });
     plaatsen.forEach(function (p, i) {
       var x = p.px * b, y = p.py * h, zij = p.b / 2 + 22, past = null;
-      // Staat er een club op de stad zelf, dan de naam eronder, erboven of ernaast. De drie grootste mogen iets verder weg
-      var plekken = [[0, 0], [0, 27], [0, -27], [zij, 0], [-zij, 0]].concat(i < 3 ? [[0, 40], [0, -40]] : []), vak;
+      // Staat er een club op de stad zelf, dan de naam eronder, erboven of ernaast
+      var plekken = [[0, 0], [0, 27], [0, -27], [zij, 0], [-zij, 0]], vak;
       if (i < 14 + z * 14) past = plekken.find(function (q) {
         vak = [x + q[0] - p.b / 2, y + q[1] - 9, x + q[0] + p.b / 2, y + q[1] + 9];
         return vak[0] >= 0 && vak[2] <= b && vak[1] >= 0 && vak[3] <= h && !vol.some(function (v) { return raakt(v, vak); });
