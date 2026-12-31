@@ -1,5 +1,5 @@
 {
- "op": "2026-12-30",
+ "op": "2026-12-31",
  "competities": {
   "88": {
    "seizoen": 2026,
@@ -1355,9 +1355,9 @@
      "stadion": "Villa Park",
      "plaats": "Birmingham",
      "volgende": {
-      "aftrap": "2026-12-30T21:15:00+01:00",
-      "uit": "Liverpool",
-      "uit_id": 40
+      "aftrap": "2027-01-16T16:00:00+01:00",
+      "uit": "Manchester United",
+      "uit_id": 33
      }
     },
     {
@@ -1410,9 +1410,9 @@
      "stadion": "Coventry Building Society Arena",
      "plaats": "Coventry",
      "volgende": {
-      "aftrap": "2026-12-30T20:30:00+01:00",
-      "uit": "Brentford",
-      "uit_id": 55
+      "aftrap": "2027-01-16T16:00:00+01:00",
+      "uit": "Everton",
+      "uit_id": 45
      }
     },
     {
@@ -1421,9 +1421,9 @@
      "stadion": "Selhurst Park",
      "plaats": "London",
      "volgende": {
-      "aftrap": "2026-12-30T20:30:00+01:00",
-      "uit": "Bournemouth",
-      "uit_id": 35
+      "aftrap": "2027-01-06T20:30:00+01:00",
+      "uit": "Chelsea",
+      "uit_id": 49
      }
     },
     {
@@ -1443,9 +1443,9 @@
      "stadion": "Craven Cottage",
      "plaats": "London",
      "volgende": {
-      "aftrap": "2026-12-30T20:30:00+01:00",
-      "uit": "Arsenal",
-      "uit_id": 42
+      "aftrap": "2027-01-06T20:30:00+01:00",
+      "uit": "Tottenham",
+      "uit_id": 47
      }
     },
     {
@@ -1465,9 +1465,9 @@
      "stadion": "Portman Road",
      "plaats": "Ipswich",
      "volgende": {
-      "aftrap": "2026-12-30T21:15:00+01:00",
-      "uit": "Chelsea",
-      "uit_id": 49
+      "aftrap": "2027-01-06T20:30:00+01:00",
+      "uit": "Coventry",
+      "uit_id": 1346
      }
     },
     {
@@ -1509,9 +1509,9 @@
      "stadion": "Old Trafford",
      "plaats": "Manchester",
      "volgende": {
-      "aftrap": "2026-12-30T20:30:00+01:00",
-      "uit": "Sunderland",
-      "uit_id": 746
+      "aftrap": "2027-01-07T21:00:00+01:00",
+      "uit": "Newcastle",
+      "uit_id": 34
      }
     },
     {
@@ -1520,9 +1520,9 @@
      "stadion": "St James' Park",
      "plaats": "Newcastle",
      "volgende": {
-      "aftrap": "2026-12-30T20:30:00+01:00",
-      "uit": "Nottingham Forest",
-      "uit_id": 65
+      "aftrap": "2027-01-16T16:00:00+01:00",
+      "uit": "Fulham",
+      "uit_id": 36
      }
     },
     {
@@ -1561,68 +1561,68 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-30T20:30:00+01:00",
-     "thuis": "Coventry",
-     "thuis_id": 1346,
-     "uit": "Brentford",
-     "uit_id": 55,
-     "stadion": "Coventry Building Society Arena"
-    },
-    {
-     "aftrap": "2026-12-30T20:30:00+01:00",
-     "thuis": "Crystal Palace",
-     "thuis_id": 52,
-     "uit": "Bournemouth",
-     "uit_id": 35,
-     "stadion": "Selhurst Park"
-    },
-    {
-     "aftrap": "2026-12-30T20:30:00+01:00",
-     "thuis": "Fulham",
-     "thuis_id": 36,
-     "uit": "Arsenal",
-     "uit_id": 42,
-     "stadion": "Craven Cottage"
-    },
-    {
-     "aftrap": "2026-12-30T20:30:00+01:00",
-     "thuis": "Manchester United",
-     "thuis_id": 33,
-     "uit": "Sunderland",
-     "uit_id": 746,
-     "stadion": "Old Trafford"
-    },
-    {
-     "aftrap": "2026-12-30T20:30:00+01:00",
-     "thuis": "Newcastle",
-     "thuis_id": 34,
-     "uit": "Nottingham Forest",
-     "uit_id": 65,
-     "stadion": "St James' Park"
-    },
-    {
-     "aftrap": "2026-12-30T21:15:00+01:00",
-     "thuis": "Aston Villa",
-     "thuis_id": 66,
-     "uit": "Liverpool",
-     "uit_id": 40,
-     "stadion": "Villa Park"
-    },
-    {
-     "aftrap": "2026-12-30T21:15:00+01:00",
-     "thuis": "Ipswich",
-     "thuis_id": 57,
-     "uit": "Chelsea",
-     "uit_id": 49,
-     "stadion": "Portman Road Stadium"
-    },
-    {
      "aftrap": "2027-01-01T21:00:00+01:00",
      "thuis": "Leeds",
      "thuis_id": 63,
      "uit": "Everton",
      "uit_id": 45,
      "stadion": "Elland Road"
+    },
+    {
+     "aftrap": "2027-01-02T13:30:00+01:00",
+     "thuis": "Brighton",
+     "thuis_id": 51,
+     "uit": "Manchester United",
+     "uit_id": 33,
+     "stadion": "American Express Stadium"
+    },
+    {
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Arsenal",
+     "thuis_id": 42,
+     "uit": "Ipswich",
+     "uit_id": 57,
+     "stadion": "Emirates Stadium"
+    },
+    {
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Brentford",
+     "thuis_id": 55,
+     "uit": "Crystal Palace",
+     "uit_id": 52,
+     "stadion": "Gtech Community Stadium"
+    },
+    {
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Liverpool",
+     "thuis_id": 40,
+     "uit": "Coventry",
+     "uit_id": 1346,
+     "stadion": "Anfield"
+    },
+    {
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Nottingham Forest",
+     "thuis_id": 65,
+     "uit": "Fulham",
+     "uit_id": 36,
+     "stadion": "City Ground"
+    },
+    {
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Sunderland",
+     "thuis_id": 746,
+     "uit": "Hull City",
+     "uit_id": 64,
+     "stadion": "Stadium of Light"
+    },
+    {
+     "aftrap": "2027-01-02T18:30:00+01:00",
+     "thuis": "Bournemouth",
+     "thuis_id": 35,
+     "uit": "Aston Villa",
+     "uit_id": 66,
+     "stadion": "Vitality Stadium"
     }
    ]
   },
@@ -4474,9 +4474,9 @@
      "stadion": "Pittodrie Stadium",
      "plaats": "Aberdeen",
      "volgende": {
-      "aftrap": "2026-12-30T20:45:00+01:00",
-      "uit": "Motherwell",
-      "uit_id": 256
+      "aftrap": "2027-01-09T16:00:00+01:00",
+      "uit": "Heart of Midlothian",
+      "uit_id": 254
      }
     },
     {
@@ -4507,9 +4507,9 @@
      "stadion": "Tannadice Park",
      "plaats": "Dundee",
      "volgende": {
-      "aftrap": "2026-12-30T20:45:00+01:00",
-      "uit": "Celtic",
-      "uit_id": 247
+      "aftrap": "2027-01-09T18:30:00+01:00",
+      "uit": "Rangers",
+      "uit_id": 257
      }
     },
     {
@@ -4540,9 +4540,9 @@
      "stadion": "Easter Road",
      "plaats": "Edinburgh",
      "volgende": {
-      "aftrap": "2026-12-30T20:45:00+01:00",
-      "uit": "St Mirren",
-      "uit_id": 251
+      "aftrap": "2027-01-09T16:00:00+01:00",
+      "uit": "Motherwell",
+      "uit_id": 256
      }
     },
     {
@@ -4551,9 +4551,9 @@
      "stadion": "Rugby Park",
      "plaats": "Kilmarnock",
      "volgende": {
-      "aftrap": "2026-12-30T20:45:00+01:00",
-      "uit": "Falkirk",
-      "uit_id": 1389
+      "aftrap": "2027-01-09T16:00:00+01:00",
+      "uit": "St Mirren",
+      "uit_id": 251
      }
     },
     {
@@ -4573,9 +4573,9 @@
      "stadion": "Ibrox Stadium",
      "plaats": "Glasgow",
      "volgende": {
-      "aftrap": "2026-12-30T20:45:00+01:00",
-      "uit": "Dundee",
-      "uit_id": 253
+      "aftrap": "2027-01-03T13:00:00+01:00",
+      "uit": "Celtic",
+      "uit_id": 247
      }
     },
     {
@@ -4584,9 +4584,9 @@
      "stadion": "McDiarmid Park",
      "plaats": "Perth",
      "volgende": {
-      "aftrap": "2026-12-30T20:45:00+01:00",
-      "uit": "Heart of Midlothian",
-      "uit_id": 254
+      "aftrap": "2027-01-09T16:00:00+01:00",
+      "uit": "Falkirk",
+      "uit_id": 1389
      }
     },
     {
@@ -4603,54 +4603,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-30T20:45:00+01:00",
-     "thuis": "Aberdeen",
-     "thuis_id": 252,
-     "uit": "Motherwell",
-     "uit_id": 256,
-     "stadion": "Pittodrie Stadium"
-    },
-    {
-     "aftrap": "2026-12-30T20:45:00+01:00",
-     "thuis": "Dundee Utd",
-     "thuis_id": 1386,
-     "uit": "Celtic",
-     "uit_id": 247,
-     "stadion": "CalForth Construction Arena"
-    },
-    {
-     "aftrap": "2026-12-30T20:45:00+01:00",
-     "thuis": "Hibernian",
-     "thuis_id": 249,
-     "uit": "St Mirren",
-     "uit_id": 251,
-     "stadion": "Easter Road"
-    },
-    {
-     "aftrap": "2026-12-30T20:45:00+01:00",
-     "thuis": "Kilmarnock",
-     "thuis_id": 250,
-     "uit": "Falkirk",
-     "uit_id": 1389,
-     "stadion": "The BBSP Stadium Rugby Park"
-    },
-    {
-     "aftrap": "2026-12-30T20:45:00+01:00",
-     "thuis": "Rangers",
-     "thuis_id": 257,
-     "uit": "Dundee",
-     "uit_id": 253,
-     "stadion": "Ibrox Stadium"
-    },
-    {
-     "aftrap": "2026-12-30T20:45:00+01:00",
-     "thuis": "St Johnstone",
-     "thuis_id": 258,
-     "uit": "Heart of Midlothian",
-     "uit_id": 254,
-     "stadion": "McDiarmid Park"
-    },
-    {
      "aftrap": "2027-01-02T13:30:00+01:00",
      "thuis": "Dundee",
      "thuis_id": 253,
@@ -4665,6 +4617,54 @@
      "uit": "Hibernian",
      "uit_id": 249,
      "stadion": "Falkirk Stadium"
+    },
+    {
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Heart of Midlothian",
+     "thuis_id": 254,
+     "uit": "Kilmarnock",
+     "uit_id": 250,
+     "stadion": "Tynecastle Park"
+    },
+    {
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Motherwell",
+     "thuis_id": 256,
+     "uit": "St Johnstone",
+     "uit_id": 258,
+     "stadion": "Fir Park"
+    },
+    {
+     "aftrap": "2027-01-03T13:00:00+01:00",
+     "thuis": "Rangers",
+     "thuis_id": 257,
+     "uit": "Celtic",
+     "uit_id": 247,
+     "stadion": "Ibrox Stadium"
+    },
+    {
+     "aftrap": "2027-01-03T15:30:00+01:00",
+     "thuis": "St Mirren",
+     "thuis_id": 251,
+     "uit": "Aberdeen",
+     "uit_id": 252,
+     "stadion": "The SMISA Stadium"
+    },
+    {
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Aberdeen",
+     "thuis_id": 252,
+     "uit": "Heart of Midlothian",
+     "uit_id": 254,
+     "stadion": "Pittodrie Stadium"
+    },
+    {
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Celtic",
+     "thuis_id": 247,
+     "uit": "Dundee",
+     "uit_id": 253,
+     "stadion": "Celtic Park"
     }
    ]
   },
@@ -5263,7 +5263,7 @@
      "thuis_id": 96,
      "uit": "Angers",
      "uit_id": 77,
-     "stadion": "Stadium de Toulouse"
+     "stadion": "Stadium Municipal"
     },
     {
      "aftrap": "2027-01-02T21:00:00+01:00",
@@ -5524,7 +5524,7 @@
      "thuis_id": 89,
      "uit": "Nantes",
      "uit_id": 83,
-     "stadion": ""
+     "stadion": "Stade Gaston-Gérard"
     },
     {
      "aftrap": "2027-01-02T19:00:00+01:00",
@@ -5564,7 +5564,7 @@
      "thuis_id": 1301,
      "uit": "Red Star FC",
      "uit_id": 104,
-     "stadion": "Stade Paul-Lignon"
+     "stadion": "Stade Paul Lignon"
     }
    ]
   },
@@ -5799,7 +5799,7 @@
      "thuis_id": 728,
      "uit": "Atlético Madrid",
      "uit_id": 530,
-     "stadion": "Campo de Futbol de Vallecas"
+     "stadion": "Estadio de Vallecas"
     },
     {
      "aftrap": "2027-01-02T16:15:00+01:00",
@@ -5807,7 +5807,7 @@
      "thuis_id": 539,
      "uit": "Valencia",
      "uit_id": 532,
-     "stadion": ""
+     "stadion": "Estadio Ciudad de Valencia"
     },
     {
      "aftrap": "2027-01-02T18:30:00+01:00",
@@ -5815,7 +5815,7 @@
      "thuis_id": 548,
      "uit": "Osasuna",
      "uit_id": 727,
-     "stadion": "Anoeta"
+     "stadion": "Anoeta Stadium"
     },
     {
      "aftrap": "2027-01-02T21:00:00+01:00",
@@ -6112,7 +6112,7 @@
      "thuis_id": 545,
      "uit": "Real Sociedad II",
      "uit_id": 9585,
-     "stadion": "Estadio Municipal de Ipurua"
+     "stadion": "Ipurua Municipal Stadium"
     },
     {
      "aftrap": "2027-01-02T16:15:00+01:00",
@@ -6120,7 +6120,7 @@
      "thuis_id": 547,
      "uit": "Sabadell",
      "uit_id": 9593,
-     "stadion": "Estadio Municipal de Montilivi"
+     "stadion": "Estadi Montilivi"
     },
     {
      "aftrap": "2027-01-02T18:30:00+01:00",
@@ -6128,7 +6128,7 @@
      "thuis_id": 720,
      "uit": "Burgos",
      "uit_id": 9580,
-     "stadion": ""
+     "stadion": "Estadio José Zorrilla"
     },
     {
      "aftrap": "2027-01-02T21:00:00+01:00",
@@ -6136,7 +6136,7 @@
      "thuis_id": 715,
      "uit": "Almería",
      "uit_id": 723,
-     "stadion": ""
+     "stadion": "Nuevo Los Cármenes"
     },
     {
      "aftrap": "2027-01-03T14:00:00+01:00",
@@ -6419,7 +6419,7 @@
      "thuis_id": 503,
      "uit": "Venezia",
      "uit_id": 517,
-     "stadion": "Stadio Olimpico di Torino"
+     "stadion": "Stadio Olimpico Grande Torino"
     },
     {
      "aftrap": "2027-01-02T18:00:00+01:00",
@@ -6435,7 +6435,7 @@
      "thuis_id": 1579,
      "uit": "AC Milan",
      "uit_id": 489,
-     "stadion": ""
+     "stadion": "Stadio Brianteo"
     },
     {
      "aftrap": "2027-01-03T12:30:00+01:00",
@@ -7021,9 +7021,9 @@
      "stadion": "Estadio Antonio Coimbra da Mota",
      "plaats": "Estoril",
      "volgende": {
-      "aftrap": "2026-12-30T21:15:00+01:00",
-      "uit": "Alverca",
-      "uit_id": 4724
+      "aftrap": "2027-01-04T21:15:00+01:00",
+      "uit": "Marítimo",
+      "uit_id": 214
      }
     },
     {
@@ -7161,20 +7161,12 @@
    ],
    "komend": [
     {
-     "aftrap": "2026-12-30T21:15:00+01:00",
-     "thuis": "Estoril",
-     "thuis_id": 230,
-     "uit": "Alverca",
-     "uit_id": 4724,
-     "stadion": "Estádio António Coimbra da Mota"
-    },
-    {
      "aftrap": "2027-01-02T21:30:00+01:00",
      "thuis": "Sporting CP",
      "thuis_id": 228,
      "uit": "Santa Clara",
      "uit_id": 227,
-     "stadion": ""
+     "stadion": "Estádio José Alvalade"
     },
     {
      "aftrap": "2027-01-03T16:30:00+01:00",
@@ -7222,6 +7214,14 @@
      "thuis_id": 238,
      "uit": "Casa Pia",
      "uit_id": 4716,
+     "stadion": ""
+    },
+    {
+     "aftrap": "2027-01-10T19:00:00+01:00",
+     "thuis": "Arouca",
+     "thuis_id": 240,
+     "uit": "Benfica",
+     "uit_id": 211,
      "stadion": ""
     }
    ]
