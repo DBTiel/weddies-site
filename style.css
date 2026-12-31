@@ -1150,3 +1150,9 @@ button.speld.groep { display: grid; place-items: center; width: 40px; height: 40
   .kaartblok { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); max-width: none; }
   .sk-onder { display: flex; flex-direction: column; justify-content: center; gap: 20px; padding: 28px 32px; }
 }
+
+/* Demovideo op de homepage: laadt pas als je op afspelen tikt */
+.demo { padding: 24px 20px 72px; }
+.demo-in { max-width: 1000px; margin: 0 auto; text-align: center; }
+.demo h2 { margin: 0 0 24px; }
+.demo video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: var(--hoek); background: #F9F5EB; }
