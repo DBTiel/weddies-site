@@ -243,6 +243,13 @@ def gedeeld(taal):
     return dict(re.findall(r'(\w+): "([^"]*)"', re.search(r"\n    %s: \{(.*?)\}" % taal, js, re.S).group(1)))
 
 
+# Jaartal in de voettekst: de dagelijkse taak zet het op 1 januari vanzelf goed
+for f in ROOT.rglob("*.html"):
+    oud = f.read_text(encoding="utf-8")
+    nieuw = re.sub(r"© 20\d\d Weddies", f"© {datetime.now(ZoneInfo('Europe/Amsterdam')).year} Weddies", oud)
+    if nieuw != oud:
+        f.write_text(nieuw, encoding="utf-8")
+
 SUPPORT = (ROOT / "support.html").read_text(encoding="utf-8")
 KOP = re.search(r'(<div class="kaartlaag".*?)<main class="pag">', SUPPORT, re.S).group(1)
 VOET = re.search(r'<footer class="voet">.*?</footer>', SUPPORT, re.S).group(0)
