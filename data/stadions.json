@@ -1635,9 +1635,9 @@
      "stadion": "St. Andrew's Stadium",
      "plaats": "Birmingham",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Portsmouth",
-      "uit_id": 1355
+      "aftrap": "2027-01-23T16:00:00+01:00",
+      "uit": "Lincoln",
+      "uit_id": 1379
      }
     },
     {
@@ -1668,9 +1668,9 @@
      "stadion": "Ashton Gate Stadium",
      "plaats": "Bristol",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "West Ham",
-      "uit_id": 48
+      "aftrap": "2027-01-23T16:00:00+01:00",
+      "uit": "Bolton",
+      "uit_id": 68
      }
     },
     {
@@ -1679,9 +1679,9 @@
      "stadion": "Turf Moor",
      "plaats": "Burnley",
      "volgende": {
-      "aftrap": "2027-01-01T18:30:00+01:00",
-      "uit": "Sheffield Utd",
-      "uit_id": 62
+      "aftrap": "2027-01-26T20:45:00+01:00",
+      "uit": "QPR",
+      "uit_id": 72
      }
     },
     {
@@ -1712,9 +1712,9 @@
      "stadion": "Pride Park",
      "plaats": "Derby",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Blackburn",
-      "uit_id": 67
+      "aftrap": "2027-01-23T16:00:00+01:00",
+      "uit": "Millwall",
+      "uit_id": 58
      }
     },
     {
@@ -1734,9 +1734,9 @@
      "stadion": "Riverside Stadium",
      "plaats": "Middlesbrough",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Preston",
-      "uit_id": 59
+      "aftrap": "2027-01-27T20:45:00+01:00",
+      "uit": "Wrexham",
+      "uit_id": 1837
      }
     },
     {
@@ -1756,9 +1756,9 @@
      "stadion": "Carrow Road",
      "plaats": "Norwich",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Lincoln",
-      "uit_id": 1379
+      "aftrap": "2027-01-26T20:45:00+01:00",
+      "uit": "Derby",
+      "uit_id": 69
      }
     },
     {
@@ -1811,9 +1811,9 @@
      "stadion": "St. Mary's Stadium",
      "plaats": "Southampton",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Cardiff",
-      "uit_id": 43
+      "aftrap": "2027-01-26T20:45:00+01:00",
+      "uit": "West Brom",
+      "uit_id": 60
      }
     },
     {
@@ -1833,9 +1833,9 @@
      "stadion": "Swansea.com Stadium",
      "plaats": "Swansea",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Charlton",
-      "uit_id": 1335
+      "aftrap": "2027-01-27T20:45:00+01:00",
+      "uit": "Portsmouth",
+      "uit_id": 1355
      }
     },
     {
@@ -1844,9 +1844,9 @@
      "stadion": "Vicarage Road",
      "plaats": "Watford",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "QPR",
-      "uit_id": 72
+      "aftrap": "2027-01-23T16:00:00+01:00",
+      "uit": "Norwich",
+      "uit_id": 71
      }
     },
     {
@@ -1855,9 +1855,9 @@
      "stadion": "The Hawthorns",
      "plaats": "West Bromwich",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Stoke City",
-      "uit_id": 75
+      "aftrap": "2027-01-23T16:00:00+01:00",
+      "uit": "West Ham",
+      "uit_id": 48
      }
     },
     {
@@ -1888,76 +1888,76 @@
      "stadion": "Racecourse Ground",
      "plaats": "Wrexham",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Bolton",
-      "uit_id": 68
+      "aftrap": "2027-01-23T16:00:00+01:00",
+      "uit": "Sheffield Utd",
+      "uit_id": 62
      }
     }
    ],
    "komend": [
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Birmingham",
-     "thuis_id": 54,
-     "uit": "Portsmouth",
-     "uit_id": 1355,
-     "stadion": "St. Andrew's Stadium"
+     "aftrap": "2027-01-16T16:00:00+01:00",
+     "thuis": "Blackburn",
+     "thuis_id": 67,
+     "uit": "West Brom",
+     "uit_id": 60,
+     "stadion": "Ewood Park"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Bristol City",
-     "thuis_id": 56,
-     "uit": "West Ham",
-     "uit_id": 48,
-     "stadion": "Ashton Gate Stadium"
+     "aftrap": "2027-01-16T16:00:00+01:00",
+     "thuis": "Bolton",
+     "thuis_id": 68,
+     "uit": "Southampton",
+     "uit_id": 41,
+     "stadion": "Toughsheet Community Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Derby",
-     "thuis_id": 69,
-     "uit": "Blackburn",
-     "uit_id": 67,
-     "stadion": "Pride Park Stadium"
+     "aftrap": "2027-01-16T16:00:00+01:00",
+     "thuis": "Cardiff",
+     "thuis_id": 43,
+     "uit": "Middlesbrough",
+     "uit_id": 70,
+     "stadion": "Cardiff City Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Middlesbrough",
-     "thuis_id": 70,
-     "uit": "Preston",
-     "uit_id": 59,
-     "stadion": "Riverside Stadium"
+     "aftrap": "2027-01-16T16:00:00+01:00",
+     "thuis": "Charlton",
+     "thuis_id": 1335,
+     "uit": "Watford",
+     "uit_id": 38,
+     "stadion": "The Valley"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Norwich",
-     "thuis_id": 71,
-     "uit": "Lincoln",
-     "uit_id": 1379,
-     "stadion": "Carrow Road"
+     "aftrap": "2027-01-16T16:00:00+01:00",
+     "thuis": "Lincoln",
+     "thuis_id": 1379,
+     "uit": "Millwall",
+     "uit_id": 58,
+     "stadion": "LNER stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Southampton",
-     "thuis_id": 41,
-     "uit": "Cardiff",
-     "uit_id": 43,
-     "stadion": "St. Mary's Stadium"
+     "aftrap": "2027-01-16T16:00:00+01:00",
+     "thuis": "Portsmouth",
+     "thuis_id": 1355,
+     "uit": "Norwich",
+     "uit_id": 71,
+     "stadion": "Fratton Park"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Swansea",
-     "thuis_id": 76,
-     "uit": "Charlton",
-     "uit_id": 1335,
-     "stadion": "Swansea.com Stadium"
+     "aftrap": "2027-01-16T16:00:00+01:00",
+     "thuis": "Preston",
+     "thuis_id": 59,
+     "uit": "Wrexham",
+     "uit_id": 1837,
+     "stadion": "Deepdale"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Watford",
-     "thuis_id": 38,
-     "uit": "QPR",
-     "uit_id": 72,
-     "stadion": "Vicarage Road"
+     "aftrap": "2027-01-16T16:00:00+01:00",
+     "thuis": "QPR",
+     "thuis_id": 72,
+     "uit": "Birmingham",
+     "uit_id": 54,
+     "stadion": "Loftus Road"
     }
    ]
   },
@@ -1970,9 +1970,9 @@
      "stadion": "The Cherry Red Records Stadium",
      "plaats": "London",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Peterborough",
-      "uit_id": 1350
+      "aftrap": "2027-01-16T16:00:00+01:00",
+      "uit": "Sheffield Wednesday",
+      "uit_id": 74
      }
     },
     {
@@ -1981,9 +1981,9 @@
      "stadion": "Oakwell",
      "plaats": "Barnsley",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Notts County",
-      "uit_id": 1376
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "Luton",
+      "uit_id": 1359
      }
     },
     {
@@ -1992,9 +1992,9 @@
      "stadion": "Bloomfield Road",
      "plaats": "Blackpool",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Doncaster",
-      "uit_id": 1354
+      "aftrap": "2027-01-16T16:00:00+01:00",
+      "uit": "Leyton Orient",
+      "uit_id": 1373
      }
     },
     {
@@ -2014,9 +2014,9 @@
      "stadion": "Hayes Lane",
      "plaats": "London",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Stevenage",
-      "uit_id": 1368
+      "aftrap": "2027-01-16T13:30:00+01:00",
+      "uit": "Stockport County",
+      "uit_id": 4686
      }
     },
     {
@@ -2080,9 +2080,9 @@
      "stadion": "Brisbane Road",
      "plaats": "London",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Oxford United",
-      "uit_id": 1338
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "Reading",
+      "uit_id": 53
      }
     },
     {
@@ -2168,9 +2168,9 @@
      "stadion": "Select Car Leasing Stadium",
      "plaats": "Reading",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Milton Keynes Dons",
-      "uit_id": 1348
+      "aftrap": "2027-01-16T16:00:00+01:00",
+      "uit": "Wigan",
+      "uit_id": 61
      }
     },
     {
@@ -2179,9 +2179,9 @@
      "stadion": "Hillsborough",
      "plaats": "Sheffield",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Huddersfield",
-      "uit_id": 37
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "Notts County",
+      "uit_id": 1376
      }
     },
     {
@@ -2212,9 +2212,9 @@
      "stadion": "The Brick Community Stadium",
      "plaats": "Wigan",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Bradford",
-      "uit_id": 1343
+      "aftrap": "2027-01-20T21:00:00+01:00",
+      "uit": "Oxford United",
+      "uit_id": 1338
      }
     },
     {
@@ -2223,76 +2223,76 @@
      "stadion": "Adams Park",
      "plaats": "High Wycombe",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Leicester",
-      "uit_id": 46
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "Cambridge United",
+      "uit_id": 1370
      }
     }
    ],
    "komend": [
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "AFC Wimbledon",
-     "thuis_id": 1333,
-     "uit": "Peterborough",
-     "uit_id": 1350,
-     "stadion": "Plough Lane"
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Cambridge United",
+     "thuis_id": 1370,
+     "uit": "Mansfield Town",
+     "uit_id": 1374,
+     "stadion": "Abbey Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Barnsley",
-     "thuis_id": 747,
-     "uit": "Notts County",
-     "uit_id": 1376,
-     "stadion": "Oakwell Ground"
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Plymouth",
+     "thuis_id": 1357,
+     "uit": "Luton",
+     "uit_id": 1359,
+     "stadion": "Home Park"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Blackpool",
-     "thuis_id": 1356,
-     "uit": "Doncaster",
-     "uit_id": 1354,
-     "stadion": "Bloomfield Road"
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Stockport County",
+     "thuis_id": 4686,
+     "uit": "Burton Albion",
+     "uit_id": 748,
+     "stadion": "Edgeley Park"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Bromley",
-     "thuis_id": 1832,
-     "uit": "Stevenage",
-     "uit_id": 1368,
-     "stadion": "Copperjax Community Stadium"
+     "aftrap": "2027-01-09T13:30:00+01:00",
+     "thuis": "Oxford United",
+     "thuis_id": 1338,
+     "uit": "AFC Wimbledon",
+     "uit_id": 1333,
+     "stadion": "Kassam Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Leyton Orient",
-     "thuis_id": 1373,
-     "uit": "Oxford United",
-     "uit_id": 1338,
-     "stadion": "Matchroom Stadium"
+     "aftrap": "2027-01-09T13:30:00+01:00",
+     "thuis": "Stevenage",
+     "thuis_id": 1368,
+     "uit": "Cambridge United",
+     "uit_id": 1370,
+     "stadion": "Lamex Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Reading",
-     "thuis_id": 53,
-     "uit": "Milton Keynes Dons",
-     "uit_id": 1348,
-     "stadion": "Madejski Stadium"
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Doncaster",
+     "thuis_id": 1354,
+     "uit": "Wycombe",
+     "uit_id": 1358,
+     "stadion": "Eco-Power Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Sheffield Wednesday",
-     "thuis_id": 74,
-     "uit": "Huddersfield",
-     "uit_id": 37,
-     "stadion": "Hillsborough Stadium"
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Huddersfield",
+     "thuis_id": 37,
+     "uit": "Barnsley",
+     "uit_id": 747,
+     "stadion": "Accu Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Wigan",
-     "thuis_id": 61,
-     "uit": "Bradford",
-     "uit_id": 1343,
-     "stadion": "DW Stadium"
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Leicester",
+     "thuis_id": 46,
+     "uit": "Reading",
+     "uit_id": 53,
+     "stadion": "King Power Stadium"
     }
    ]
   },
@@ -2305,9 +2305,9 @@
      "stadion": "The Wham Stadium",
      "plaats": "Accrington",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Shrewsbury",
-      "uit_id": 1352
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "York",
+      "uit_id": 1828
      }
     },
     {
@@ -2360,9 +2360,9 @@
      "stadion": "Colchester Community Stadium",
      "plaats": "Colchester",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Rotherham",
-      "uit_id": 73
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "Chesterfield",
+      "uit_id": 1345
      }
     },
     {
@@ -2382,9 +2382,9 @@
      "stadion": "Alexandra Stadium",
      "plaats": "Crewe",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Oldham",
-      "uit_id": 1349
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "Exeter City",
+      "uit_id": 1364
      }
     },
     {
@@ -2426,9 +2426,9 @@
      "stadion": "Blundell Park",
      "plaats": "Cleethorpes",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Tranmere",
-      "uit_id": 1381
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "Rochdale",
+      "uit_id": 1339
      }
     },
     {
@@ -2437,9 +2437,9 @@
      "stadion": "Rodney Parade",
      "plaats": "Newport",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Barnet",
-      "uit_id": 1369
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "Rotherham",
+      "uit_id": 73
      }
     },
     {
@@ -2470,9 +2470,9 @@
      "stadion": "Vale Park",
      "plaats": "Stoke-on-Trent",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Fleetwood Town",
-      "uit_id": 1336
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "Gillingham",
+      "uit_id": 1347
      }
     },
     {
@@ -2481,9 +2481,9 @@
      "stadion": "Spotland Stadium",
      "plaats": "Rochdale",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Chesterfield",
-      "uit_id": 1345
+      "aftrap": "2027-01-16T16:00:00+01:00",
+      "uit": "Crewe",
+      "uit_id": 1363
      }
     },
     {
@@ -2525,9 +2525,9 @@
      "stadion": "County Ground",
      "plaats": "Swindon",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Crawley Town",
-      "uit_id": 1362
+      "aftrap": "2027-01-19T20:45:00+01:00",
+      "uit": "Barnet",
+      "uit_id": 1369
      }
     },
     {
@@ -2547,9 +2547,9 @@
      "stadion": "Bescot Stadium",
      "plaats": "Walsall",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Cheltenham",
-      "uit_id": 1372
+      "aftrap": "2027-01-16T16:00:00+01:00",
+      "uit": "Swindon Town",
+      "uit_id": 1353
      }
     },
     {
@@ -2558,76 +2558,76 @@
      "stadion": "York Community Stadium",
      "plaats": "York",
      "volgende": {
-      "aftrap": "2027-01-01T16:00:00+01:00",
-      "uit": "Salford City",
-      "uit_id": 1844
+      "aftrap": "2027-01-16T16:00:00+01:00",
+      "uit": "Newport County",
+      "uit_id": 1367
      }
     }
    ],
    "komend": [
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Accrington Stanley",
-     "thuis_id": 1360,
-     "uit": "Shrewsbury",
-     "uit_id": 1352,
-     "stadion": "The Crown Ground"
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Gillingham",
+     "thuis_id": 1347,
+     "uit": "Exeter City",
+     "uit_id": 1364,
+     "stadion": "Priestfield Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Colchester",
-     "thuis_id": 1361,
-     "uit": "Rotherham",
-     "uit_id": 73,
-     "stadion": "Colchester Community Stadium"
+     "aftrap": "2027-01-02T16:00:00+01:00",
+     "thuis": "Northampton",
+     "thuis_id": 1337,
+     "uit": "Bristol Rovers",
+     "uit_id": 1334,
+     "stadion": "Sixfields Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Crewe",
-     "thuis_id": 1363,
-     "uit": "Oldham",
-     "uit_id": 1349,
-     "stadion": "Alexandra Stadium"
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Bristol Rovers",
+     "thuis_id": 1334,
+     "uit": "Rochdale",
+     "uit_id": 1339,
+     "stadion": "Memorial Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Grimsby",
-     "thuis_id": 1365,
-     "uit": "Tranmere",
-     "uit_id": 1381,
-     "stadion": "Blundell Park"
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Cheltenham",
+     "thuis_id": 1372,
+     "uit": "Gillingham",
+     "uit_id": 1347,
+     "stadion": "Whaddon Road"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Newport County",
-     "thuis_id": 1367,
-     "uit": "Barnet",
-     "uit_id": 1369,
-     "stadion": "Rodney Parade"
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Exeter City",
+     "thuis_id": 1364,
+     "uit": "Northampton",
+     "uit_id": 1337,
+     "stadion": "St James Park"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Port Vale",
-     "thuis_id": 1351,
-     "uit": "Fleetwood Town",
-     "uit_id": 1336,
-     "stadion": "Vale Park"
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Fleetwood Town",
+     "thuis_id": 1336,
+     "uit": "Colchester",
+     "uit_id": 1361,
+     "stadion": "Highbury Stadium"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Rochdale",
-     "thuis_id": 1339,
-     "uit": "Chesterfield",
-     "uit_id": 1345,
-     "stadion": "Spotland"
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Oldham",
+     "thuis_id": 1349,
+     "uit": "Newport County",
+     "uit_id": 1367,
+     "stadion": "Boundary Park"
     },
     {
-     "aftrap": "2027-01-01T16:00:00+01:00",
-     "thuis": "Swindon Town",
-     "thuis_id": 1353,
-     "uit": "Crawley Town",
-     "uit_id": 1362,
-     "stadion": "County Ground"
+     "aftrap": "2027-01-09T16:00:00+01:00",
+     "thuis": "Rotherham",
+     "thuis_id": 73,
+     "uit": "Port Vale",
+     "uit_id": 1351,
+     "stadion": "Aesseal New York Stadium"
     }
    ]
   },
@@ -5396,7 +5396,7 @@
      "stadion": "Stade Saint-Symphorien",
      "plaats": "Metz",
      "volgende": {
-      "aftrap": "2027-01-02T14:00:00+01:00",
+      "aftrap": "2027-01-04T20:45:00+01:00",
       "uit": "Nancy",
       "uit_id": 102
      }
@@ -5462,7 +5462,7 @@
      "stadion": "Stade Auguste-Delaune",
      "plaats": "Reims",
      "volgende": {
-      "aftrap": "2027-01-02T19:00:00+01:00",
+      "aftrap": "2027-01-04T20:45:00+01:00",
       "uit": "Laval",
       "uit_id": 433
      }
@@ -5502,14 +5502,6 @@
     }
    ],
    "komend": [
-    {
-     "aftrap": "2027-01-02T14:00:00+01:00",
-     "thuis": "Metz",
-     "thuis_id": 112,
-     "uit": "Nancy",
-     "uit_id": 102,
-     "stadion": "Stade Saint-Symphorien"
-    },
     {
      "aftrap": "2027-01-02T19:00:00+01:00",
      "thuis": "Clermont Foot",
@@ -5552,19 +5544,27 @@
     },
     {
      "aftrap": "2027-01-02T19:00:00+01:00",
-     "thuis": "Reims",
-     "thuis_id": 93,
-     "uit": "Laval",
-     "uit_id": 433,
-     "stadion": "Stade Auguste-Delaune"
-    },
-    {
-     "aftrap": "2027-01-02T19:00:00+01:00",
      "thuis": "Rodez",
      "thuis_id": 1301,
      "uit": "Red Star FC",
      "uit_id": 104,
      "stadion": "Stade Paul Lignon"
+    },
+    {
+     "aftrap": "2027-01-04T20:45:00+01:00",
+     "thuis": "Annecy",
+     "thuis_id": 3012,
+     "uit": "Saint-Étienne",
+     "uit_id": 1063,
+     "stadion": "Parc des Sports"
+    },
+    {
+     "aftrap": "2027-01-04T20:45:00+01:00",
+     "thuis": "Metz",
+     "thuis_id": 112,
+     "uit": "Nancy",
+     "uit_id": 102,
+     "stadion": "Stade Saint-Symphorien"
     }
    ]
   },
