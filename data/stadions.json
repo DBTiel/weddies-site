@@ -1,5 +1,5 @@
 {
- "op": "2026-12-31",
+ "op": "2027-01-01",
  "competities": {
   "88": {
    "seizoen": 2026,
@@ -839,7 +839,7 @@
      "stadion": "Lotto Park",
      "plaats": "Anderlecht",
      "volgende": {
-      "aftrap": "2027-01-30T17:00:00+01:00",
+      "aftrap": "2027-01-31T18:30:00+01:00",
       "uit": "Gent",
       "uit_id": 631
      }
@@ -883,9 +883,9 @@
      "stadion": "Jan Breydel Stadion",
      "plaats": "Brugge",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
-      "uit": "RAAL La Louvière",
-      "uit_id": 5902
+      "aftrap": "2027-02-05T20:45:00+01:00",
+      "uit": "Standard Liège",
+      "uit_id": 733
      }
     },
     {
@@ -894,7 +894,7 @@
      "stadion": "Cegeka Arena",
      "plaats": "Genk",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-24T19:15:00+01:00",
       "uit": "Zulte Waregem",
       "uit_id": 600
      }
@@ -905,7 +905,7 @@
      "stadion": "Planet Group Arena",
      "plaats": "Gent",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-23T20:45:00+01:00",
       "uit": "Cercle Brugge",
       "uit_id": 741
      }
@@ -916,7 +916,7 @@
      "stadion": "Guldensporen Stadion",
      "plaats": "Kortrijk",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-24T18:30:00+01:00",
       "uit": "Anderlecht",
       "uit_id": 554
      }
@@ -927,7 +927,7 @@
      "stadion": "Achter de Kazerne",
      "plaats": "Mechelen",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-22T20:45:00+01:00",
       "uit": "Lommel United",
       "uit_id": 259
      }
@@ -960,7 +960,7 @@
      "stadion": "Den Dreef",
      "plaats": "Heverlee",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-23T16:00:00+01:00",
       "uit": "St. Truiden",
       "uit_id": 735
      }
@@ -971,7 +971,7 @@
      "stadion": "Easi Arena",
      "plaats": "La Louvière",
      "volgende": {
-      "aftrap": "2027-01-30T17:00:00+01:00",
+      "aftrap": "2027-01-30T16:00:00+01:00",
       "uit": "Charleroi",
       "uit_id": 736
      }
@@ -1004,7 +1004,7 @@
      "stadion": "Maurice Dufrasnestadion",
      "plaats": "",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-24T13:30:00+01:00",
       "uit": "KVC Westerlo",
       "uit_id": 261
      }
@@ -1355,7 +1355,7 @@
      "stadion": "Villa Park",
      "plaats": "Birmingham",
      "volgende": {
-      "aftrap": "2027-01-16T16:00:00+01:00",
+      "aftrap": "2027-01-16T18:30:00+01:00",
       "uit": "Manchester United",
       "uit_id": 33
      }
@@ -1410,7 +1410,7 @@
      "stadion": "Coventry Building Society Arena",
      "plaats": "Coventry",
      "volgende": {
-      "aftrap": "2027-01-16T16:00:00+01:00",
+      "aftrap": "2027-01-16T13:30:00+01:00",
       "uit": "Everton",
       "uit_id": 45
      }
@@ -1553,7 +1553,7 @@
      "stadion": "Tottenham Hotspur Stadium",
      "plaats": "London",
      "volgende": {
-      "aftrap": "2027-01-16T16:00:00+01:00",
+      "aftrap": "2027-01-17T17:30:00+01:00",
       "uit": "Leeds",
       "uit_id": 63
      }
@@ -1745,9 +1745,9 @@
      "stadion": "The Den",
      "plaats": "London",
      "volgende": {
-      "aftrap": "2027-01-01T13:30:00+01:00",
-      "uit": "Wolves",
-      "uit_id": 39
+      "aftrap": "2027-01-26T20:45:00+01:00",
+      "uit": "Birmingham",
+      "uit_id": 54
      }
     },
     {
@@ -1896,14 +1896,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2027-01-01T13:30:00+01:00",
-     "thuis": "Millwall",
-     "thuis_id": 58,
-     "uit": "Wolves",
-     "uit_id": 39,
-     "stadion": "The Den"
-    },
-    {
      "aftrap": "2027-01-01T16:00:00+01:00",
      "thuis": "Birmingham",
      "thuis_id": 54,
@@ -1958,6 +1950,14 @@
      "uit": "Charlton",
      "uit_id": 1335,
      "stadion": "Swansea.com Stadium"
+    },
+    {
+     "aftrap": "2027-01-01T16:00:00+01:00",
+     "thuis": "Watford",
+     "thuis_id": 38,
+     "uit": "QPR",
+     "uit_id": 72,
+     "stadion": "Vicarage Road"
     }
    ]
   },
@@ -3653,7 +3653,7 @@
     {
      "id": 167,
      "club": "1899 Hoffenheim",
-     "stadion": "PreZero Arena",
+     "stadion": "SNP Arena",
      "plaats": "Sinsheim",
      "volgende": {
       "aftrap": "2027-01-09T15:30:00+01:00",
@@ -3861,7 +3861,7 @@
      "thuis_id": 167,
      "uit": "SV Elversberg",
      "uit_id": 1660,
-     "stadion": "PreZero Arena"
+     "stadion": "SNP Arena"
     },
     {
      "aftrap": "2027-01-09T15:30:00+01:00",
@@ -4648,7 +4648,7 @@
      "thuis_id": 251,
      "uit": "Aberdeen",
      "uit_id": 252,
-     "stadion": "The SMISA Stadium"
+     "stadion": "The SMiSA Stadium"
     },
     {
      "aftrap": "2027-01-09T16:00:00+01:00",
@@ -5279,7 +5279,7 @@
      "thuis_id": 1298,
      "uit": "Lyon",
      "uit_id": 80,
-     "stadion": "Stade Marie-Marvingt"
+     "stadion": "MMArena"
     },
     {
      "aftrap": "2027-01-03T17:15:00+01:00",
@@ -5295,7 +5295,7 @@
      "thuis_id": 114,
      "uit": "Le Havre",
      "uit_id": 111,
-     "stadion": "Stade Jean Bouin"
+     "stadion": "Stade Jean-Bouin"
     }
    ]
   },
@@ -5610,7 +5610,7 @@
      "stadion": "Camp Nou",
      "plaats": "Barcelona",
      "volgende": {
-      "aftrap": "2027-01-17T17:00:00+01:00",
+      "aftrap": "2027-01-17T16:15:00+01:00",
       "uit": "Elche",
       "uit_id": 797
      }
@@ -5665,7 +5665,7 @@
      "stadion": "Coliseum",
      "plaats": "Getafe",
      "volgende": {
-      "aftrap": "2027-01-17T17:00:00+01:00",
+      "aftrap": "2027-01-17T14:00:00+01:00",
       "uit": "Athletic Club",
       "uit_id": 531
      }
@@ -5831,7 +5831,7 @@
      "thuis_id": 533,
      "uit": "Sevilla",
      "uit_id": 536,
-     "stadion": "Estadio de la Ceramica"
+     "stadion": "Estadio de la Cerámica"
     },
     {
      "aftrap": "2027-01-03T16:15:00+01:00",
@@ -5839,7 +5839,7 @@
      "thuis_id": 541,
      "uit": "Getafe",
      "uit_id": 546,
-     "stadion": ""
+     "stadion": "Santiago Bernabéu Stadium"
     },
     {
      "aftrap": "2027-01-03T18:30:00+01:00",
@@ -5847,7 +5847,7 @@
      "thuis_id": 535,
      "uit": "Elche",
      "uit_id": 797,
-     "stadion": "Estadio La Rosaleda"
+     "stadion": "La Rosaleda"
     },
     {
      "aftrap": "2027-01-03T18:30:00+01:00",
@@ -5855,7 +5855,7 @@
      "thuis_id": 4665,
      "uit": "Athletic Club",
      "uit_id": 531,
-     "stadion": "Estadio El Sardinero"
+     "stadion": "El Sardinero"
     }
    ]
   },
@@ -6144,7 +6144,7 @@
      "thuis_id": 713,
      "uit": "FC Andorra",
      "uit_id": 8157,
-     "stadion": ""
+     "stadion": "Estadio Nuevo Arcángel"
     },
     {
      "aftrap": "2027-01-03T16:15:00+01:00",
@@ -6152,7 +6152,7 @@
      "thuis_id": 724,
      "uit": "Albacete",
      "uit_id": 722,
-     "stadion": "JP Financial Estadio"
+     "stadion": "Nuevo Mirandilla"
     },
     {
      "aftrap": "2027-01-03T18:30:00+01:00",
@@ -6160,7 +6160,7 @@
      "thuis_id": 534,
      "uit": "Tenerife",
      "uit_id": 719,
-     "stadion": "Estadio de Gran Canaria"
+     "stadion": "Gran Canaria"
     },
     {
      "aftrap": "2027-01-03T18:30:00+01:00",
@@ -6168,7 +6168,7 @@
      "thuis_id": 718,
      "uit": "Castellón",
      "uit_id": 5254,
-     "stadion": "Estadio Nuevo Carlos Tartiere"
+     "stadion": "Nuevo Carlos Tartiere"
     }
    ]
   },
@@ -6443,7 +6443,7 @@
      "thuis_id": 505,
      "uit": "Sassuolo",
      "uit_id": 488,
-     "stadion": ""
+     "stadion": "San Siro/Giuseppe Meazza"
     },
     {
      "aftrap": "2027-01-03T15:00:00+01:00",
@@ -6459,7 +6459,7 @@
      "thuis_id": 494,
      "uit": "Atalanta",
      "uit_id": 499,
-     "stadion": "Bluenergy Stadium - Stadio Friuli"
+     "stadion": "Bluenergy Stadium"
     }
    ]
   },
@@ -6774,7 +6774,7 @@
      "stadion": "Hybel Arena Horsens",
      "plaats": "Horsens",
      "volgende": {
-      "aftrap": "2027-02-28T18:00:00+01:00",
+      "aftrap": "2027-02-28T14:00:00+01:00",
       "uit": "FC Midtjylland",
       "uit_id": 397
      }
@@ -6785,7 +6785,7 @@
      "stadion": "Brøndby Stadion",
      "plaats": "Copenhagen",
      "volgende": {
-      "aftrap": "2027-02-28T18:00:00+01:00",
+      "aftrap": "2027-02-28T16:00:00+01:00",
       "uit": "FC Nordsjælland",
       "uit_id": 398
      }
@@ -6807,7 +6807,7 @@
      "stadion": "MCH Arena",
      "plaats": "Herning",
      "volgende": {
-      "aftrap": "2027-02-21T18:00:00+01:00",
+      "aftrap": "2027-02-21T16:00:00+01:00",
       "uit": "Odense",
       "uit_id": 405
      }
@@ -6818,7 +6818,7 @@
      "stadion": "Right to Dream Park",
      "plaats": "Farum",
      "volgende": {
-      "aftrap": "2027-02-21T18:00:00+01:00",
+      "aftrap": "2027-02-21T14:00:00+01:00",
       "uit": "AC Horsens",
       "uit_id": 404
      }
@@ -6829,7 +6829,7 @@
      "stadion": "Lyngby Stadion",
      "plaats": "Kongens Lyngby",
      "volgende": {
-      "aftrap": "2027-02-21T18:00:00+01:00",
+      "aftrap": "2027-02-22T19:00:00+01:00",
       "uit": "Brøndby",
       "uit_id": 407
      }
@@ -6840,7 +6840,7 @@
      "stadion": "Nature Energy Park",
      "plaats": "Odense",
      "volgende": {
-      "aftrap": "2027-02-28T18:00:00+01:00",
+      "aftrap": "2027-02-26T19:00:00+01:00",
       "uit": "Lyngby",
       "uit_id": 625
      }
@@ -6851,7 +6851,7 @@
      "stadion": "Cepheus Park",
      "plaats": "Randers",
      "volgende": {
-      "aftrap": "2027-02-28T18:00:00+01:00",
+      "aftrap": "2027-02-28T14:00:00+01:00",
       "uit": "Sønderjyske",
       "uit_id": 396
      }
@@ -6862,7 +6862,7 @@
      "stadion": "Jysk Park",
      "plaats": "Silkeborg",
      "volgende": {
-      "aftrap": "2027-02-21T18:00:00+01:00",
+      "aftrap": "2027-02-19T19:00:00+01:00",
       "uit": "Randers FC",
       "uit_id": 401
      }
@@ -6873,7 +6873,7 @@
      "stadion": "Haderslev Football Stadium",
      "plaats": "Haderslev",
      "volgende": {
-      "aftrap": "2027-02-21T18:00:00+01:00",
+      "aftrap": "2027-02-21T14:00:00+01:00",
       "uit": "Aarhus",
       "uit_id": 406
      }
@@ -6884,13 +6884,45 @@
      "stadion": "Energi Viborg Arena",
      "plaats": "Viborg",
      "volgende": {
-      "aftrap": "2027-02-28T18:00:00+01:00",
+      "aftrap": "2027-03-01T19:00:00+01:00",
       "uit": "Silkeborg",
       "uit_id": 2073
      }
     }
    ],
    "komend": [
+    {
+     "aftrap": "2027-02-19T19:00:00+01:00",
+     "thuis": "Silkeborg",
+     "thuis_id": 2073,
+     "uit": "Randers FC",
+     "uit_id": 401,
+     "stadion": "Jysk Park"
+    },
+    {
+     "aftrap": "2027-02-21T14:00:00+01:00",
+     "thuis": "FC Nordsjælland",
+     "thuis_id": 398,
+     "uit": "AC Horsens",
+     "uit_id": 404,
+     "stadion": "Right to Dream Park"
+    },
+    {
+     "aftrap": "2027-02-21T14:00:00+01:00",
+     "thuis": "Sønderjyske",
+     "thuis_id": 396,
+     "uit": "Aarhus",
+     "uit_id": 406,
+     "stadion": "Haderslev Football Stadium"
+    },
+    {
+     "aftrap": "2027-02-21T16:00:00+01:00",
+     "thuis": "FC Midtjylland",
+     "thuis_id": 397,
+     "uit": "Odense",
+     "uit_id": 405,
+     "stadion": "MCH Arena"
+    },
     {
      "aftrap": "2027-02-21T18:00:00+01:00",
      "thuis": "FC Copenhagen",
@@ -6900,7 +6932,7 @@
      "stadion": "Parken Stadium"
     },
     {
-     "aftrap": "2027-02-21T18:00:00+01:00",
+     "aftrap": "2027-02-22T19:00:00+01:00",
      "thuis": "Lyngby",
      "thuis_id": 625,
      "uit": "Brøndby",
@@ -6908,52 +6940,20 @@
      "stadion": "Lyngby Stadion"
     },
     {
-     "aftrap": "2027-02-21T18:00:00+01:00",
-     "thuis": "FC Midtjylland",
-     "thuis_id": 397,
-     "uit": "Odense",
-     "uit_id": 405,
-     "stadion": "MCH Arena"
+     "aftrap": "2027-02-26T19:00:00+01:00",
+     "thuis": "Odense",
+     "thuis_id": 405,
+     "uit": "Lyngby",
+     "uit_id": 625,
+     "stadion": "Nature Energy Park"
     },
     {
-     "aftrap": "2027-02-21T18:00:00+01:00",
-     "thuis": "FC Nordsjælland",
-     "thuis_id": 398,
-     "uit": "AC Horsens",
-     "uit_id": 404,
-     "stadion": "Right to Dream Park"
-    },
-    {
-     "aftrap": "2027-02-21T18:00:00+01:00",
-     "thuis": "Silkeborg",
-     "thuis_id": 2073,
-     "uit": "Randers FC",
-     "uit_id": 401,
-     "stadion": "Jysk Park"
-    },
-    {
-     "aftrap": "2027-02-21T18:00:00+01:00",
-     "thuis": "Sønderjyske",
-     "thuis_id": 396,
-     "uit": "Aarhus",
-     "uit_id": 406,
-     "stadion": "Haderslev Football Stadium"
-    },
-    {
-     "aftrap": "2027-02-28T18:00:00+01:00",
-     "thuis": "Aarhus",
-     "thuis_id": 406,
-     "uit": "FC Copenhagen",
-     "uit_id": 400,
-     "stadion": ""
-    },
-    {
-     "aftrap": "2027-02-28T18:00:00+01:00",
-     "thuis": "Brøndby",
-     "thuis_id": 407,
-     "uit": "FC Nordsjælland",
-     "uit_id": 398,
-     "stadion": ""
+     "aftrap": "2027-02-28T14:00:00+01:00",
+     "thuis": "AC Horsens",
+     "thuis_id": 404,
+     "uit": "FC Midtjylland",
+     "uit_id": 397,
+     "stadion": "Hybel Arena Horsens"
     }
    ]
   },
@@ -7174,7 +7174,7 @@
      "thuis_id": 215,
      "uit": "Académico de Viseu",
      "uit_id": 238,
-     "stadion": "Parque Joaquim de Almeida Freitas"
+     "stadion": "Parque Joaquim Almeida Freitas"
     },
     {
      "aftrap": "2027-01-03T21:30:00+01:00",
@@ -7182,7 +7182,7 @@
      "thuis_id": 224,
      "uit": "Rio Ave",
      "uit_id": 226,
-     "stadion": ""
+     "stadion": "Estádio D. Afonso Henriques"
     },
     {
      "aftrap": "2027-01-04T21:15:00+01:00",
@@ -7235,7 +7235,7 @@
      "stadion": "Planet Pure Stadion",
      "plaats": "Lustenau",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-24T14:30:00+01:00",
       "uit": "Red Bull Salzburg",
       "uit_id": 571
      }
@@ -7246,7 +7246,7 @@
      "stadion": "Generali Arena",
      "plaats": "Vienna",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-22T19:30:00+01:00",
       "uit": "Grazer AK",
       "uit_id": 4256
      }
@@ -7257,7 +7257,7 @@
      "stadion": "Stadion Graz-Liebenau",
      "plaats": "Graz",
      "volgende": {
-      "aftrap": "2027-01-30T17:00:00+01:00",
+      "aftrap": "2027-01-30T19:30:00+01:00",
       "uit": "WSG Wattens",
       "uit_id": 1398
      }
@@ -7268,7 +7268,7 @@
      "stadion": "Raiffeisen Arena",
      "plaats": "Linz",
      "volgende": {
-      "aftrap": "2027-01-30T17:00:00+01:00",
+      "aftrap": "2027-01-31T14:30:00+01:00",
       "uit": "Sturm Graz",
       "uit_id": 637
      }
@@ -7279,7 +7279,7 @@
      "stadion": "Allianz Stadion",
      "plaats": "Vienna",
      "volgende": {
-      "aftrap": "2027-01-30T17:00:00+01:00",
+      "aftrap": "2027-01-31T17:00:00+01:00",
       "uit": "Austria Wien",
       "uit_id": 601
      }
@@ -7290,7 +7290,7 @@
      "stadion": "Red Bull Arena",
      "plaats": "Salzburg",
      "volgende": {
-      "aftrap": "2027-01-30T17:00:00+01:00",
+      "aftrap": "2027-01-31T14:30:00+01:00",
       "uit": "Ried",
       "uit_id": 1028
      }
@@ -7323,7 +7323,7 @@
      "stadion": "Merkur-Arena",
      "plaats": "Graz",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-24T14:30:00+01:00",
       "uit": "Wolfsberger AC",
       "uit_id": 1025
      }
@@ -7334,7 +7334,7 @@
      "stadion": "Profertil Arena",
      "plaats": "Hartberg",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-24T17:00:00+01:00",
       "uit": "Rapid Wien",
       "uit_id": 781
      }
@@ -7345,7 +7345,7 @@
      "stadion": "Lavanttal-Arena",
      "plaats": "Wolfsberg",
      "volgende": {
-      "aftrap": "2027-01-30T17:00:00+01:00",
+      "aftrap": "2027-01-29T19:30:00+01:00",
       "uit": "TSV Hartberg",
       "uit_id": 1072
      }
@@ -7356,7 +7356,7 @@
      "stadion": "Tivoli Stadion Tirol",
      "plaats": "Innsbruck",
      "volgende": {
-      "aftrap": "2027-01-23T17:00:00+01:00",
+      "aftrap": "2027-01-23T19:30:00+01:00",
       "uit": "LASK",
       "uit_id": 1026
      }
@@ -7364,28 +7364,12 @@
    ],
    "komend": [
     {
-     "aftrap": "2027-01-23T17:00:00+01:00",
-     "thuis": "Austria Lustenau",
-     "thuis_id": 1399,
-     "uit": "Red Bull Salzburg",
-     "uit_id": 571,
-     "stadion": "Planet Pure Stadion"
-    },
-    {
-     "aftrap": "2027-01-23T17:00:00+01:00",
+     "aftrap": "2027-01-22T19:30:00+01:00",
      "thuis": "Austria Wien",
      "thuis_id": 601,
      "uit": "Grazer AK",
      "uit_id": 4256,
      "stadion": "Generali Arena"
-    },
-    {
-     "aftrap": "2027-01-23T17:00:00+01:00",
-     "thuis": "TSV Hartberg",
-     "thuis_id": 1072,
-     "uit": "Rapid Wien",
-     "uit_id": 781,
-     "stadion": "Stadion Hartberg"
     },
     {
      "aftrap": "2027-01-23T17:00:00+01:00",
@@ -7396,7 +7380,23 @@
      "stadion": "Innviertel Arena"
     },
     {
-     "aftrap": "2027-01-23T17:00:00+01:00",
+     "aftrap": "2027-01-23T19:30:00+01:00",
+     "thuis": "WSG Wattens",
+     "thuis_id": 1398,
+     "uit": "LASK",
+     "uit_id": 1026,
+     "stadion": "Tivoli Stadion Tirol"
+    },
+    {
+     "aftrap": "2027-01-24T14:30:00+01:00",
+     "thuis": "Austria Lustenau",
+     "thuis_id": 1399,
+     "uit": "Red Bull Salzburg",
+     "uit_id": 571,
+     "stadion": "Planet Pure Stadion"
+    },
+    {
+     "aftrap": "2027-01-24T14:30:00+01:00",
      "thuis": "Sturm Graz",
      "thuis_id": 637,
      "uit": "Wolfsberger AC",
@@ -7404,12 +7404,20 @@
      "stadion": "Merkur-Arena"
     },
     {
-     "aftrap": "2027-01-23T17:00:00+01:00",
-     "thuis": "WSG Wattens",
-     "thuis_id": 1398,
-     "uit": "LASK",
-     "uit_id": 1026,
-     "stadion": "Tivoli Stadion Tirol"
+     "aftrap": "2027-01-24T17:00:00+01:00",
+     "thuis": "TSV Hartberg",
+     "thuis_id": 1072,
+     "uit": "Rapid Wien",
+     "uit_id": 781,
+     "stadion": "Stadion Hartberg"
+    },
+    {
+     "aftrap": "2027-01-29T19:30:00+01:00",
+     "thuis": "Wolfsberger AC",
+     "thuis_id": 1025,
+     "uit": "TSV Hartberg",
+     "uit_id": 1072,
+     "stadion": "Lavanttal-Arena"
     },
     {
      "aftrap": "2027-01-30T17:00:00+01:00",
@@ -7418,14 +7426,6 @@
      "uit": "Austria Lustenau",
      "uit_id": 1399,
      "stadion": "Cashpoint-Arena"
-    },
-    {
-     "aftrap": "2027-01-30T17:00:00+01:00",
-     "thuis": "Grazer AK",
-     "thuis_id": 4256,
-     "uit": "WSG Wattens",
-     "uit_id": 1398,
-     "stadion": "Merkur-Arena"
     }
    ]
   },
@@ -7641,7 +7641,7 @@
      "stadion": "Stadion Cracovii im. Jozefa Pilsudskiego",
      "plaats": "Kraków",
      "volgende": {
-      "aftrap": "2027-02-06T18:00:00+01:00",
+      "aftrap": "2027-02-05T18:00:00+01:00",
       "uit": "Śląsk Wrocław",
       "uit_id": 337
      }
@@ -7663,7 +7663,7 @@
      "stadion": "Stadion im. Ernesta Pohla",
      "plaats": "Zabrze",
      "volgende": {
-      "aftrap": "2027-01-30T18:00:00+01:00",
+      "aftrap": "2027-01-30T14:45:00+01:00",
       "uit": "Korona Kielce",
       "uit_id": 346
      }
@@ -7674,7 +7674,7 @@
      "stadion": "Chorten Arena",
      "plaats": "Białystok",
      "volgende": {
-      "aftrap": "2027-01-30T18:00:00+01:00",
+      "aftrap": "2027-02-01T19:00:00+01:00",
       "uit": "Motor Lublin",
       "uit_id": 14562
      }
@@ -7696,7 +7696,7 @@
      "stadion": "Stadion Poznań",
      "plaats": "Poznań",
      "volgende": {
-      "aftrap": "2027-01-30T18:00:00+01:00",
+      "aftrap": "2027-01-31T17:30:00+01:00",
       "uit": "Wieczysta Kraków",
       "uit_id": 17115
      }
@@ -7707,7 +7707,7 @@
      "stadion": "Stadion Wojska Polskiego",
      "plaats": "Warsaw",
      "volgende": {
-      "aftrap": "2027-02-06T18:00:00+01:00",
+      "aftrap": "2027-02-05T20:30:00+01:00",
       "uit": "Korona Kielce",
       "uit_id": 346
      }
@@ -7718,7 +7718,7 @@
      "stadion": "Motor Lublin Arena",
      "plaats": "Lublin",
      "volgende": {
-      "aftrap": "2027-02-06T18:00:00+01:00",
+      "aftrap": "2027-02-06T14:45:00+01:00",
       "uit": "Pogoń Szczecin",
       "uit_id": 348
      }
@@ -7729,7 +7729,7 @@
      "stadion": "Stadion Miejski w Gliwicach",
      "plaats": "Gliwice",
      "volgende": {
-      "aftrap": "2027-02-06T18:00:00+01:00",
+      "aftrap": "2027-02-06T20:15:00+01:00",
       "uit": "Lech Poznań",
       "uit_id": 347
      }
@@ -7740,7 +7740,7 @@
      "stadion": "Stadion Miejski im. Floriana Krygiera",
      "plaats": "Szczecin",
      "volgende": {
-      "aftrap": "2027-01-30T18:00:00+01:00",
+      "aftrap": "2027-01-30T17:30:00+01:00",
       "uit": "Cracovia",
       "uit_id": 350
      }
@@ -7751,7 +7751,7 @@
      "stadion": "Stadion im. Braci Czachorów",
      "plaats": "Radom",
      "volgende": {
-      "aftrap": "2027-01-30T18:00:00+01:00",
+      "aftrap": "2027-01-29T18:00:00+01:00",
       "uit": "GKS Katowice",
       "uit_id": 3484
      }
@@ -7759,10 +7759,10 @@
     {
      "id": 3491,
      "club": "Raków Częstochowa",
-     "stadion": "zondacrypto Arena",
-     "plaats": "",
+     "stadion": "Miejski Stadion Piłkarski Raków w Częstochowie",
+     "plaats": "Czestochowa",
      "volgende": {
-      "aftrap": "2027-01-30T18:00:00+01:00",
+      "aftrap": "2027-01-31T12:15:00+01:00",
       "uit": "Śląsk Wrocław",
       "uit_id": 337
      }
@@ -7773,7 +7773,7 @@
      "stadion": "Stadion Widzewa Łódź",
      "plaats": "Łódź",
      "volgende": {
-      "aftrap": "2027-01-30T18:00:00+01:00",
+      "aftrap": "2027-01-31T14:45:00+01:00",
       "uit": "Wisła Płock",
       "uit_id": 341
      }
@@ -7784,7 +7784,7 @@
      "stadion": "Synerise Arena - Stadion Miejski im. Henryka Reymana",
      "plaats": "Kraków",
      "volgende": {
-      "aftrap": "2027-02-06T18:00:00+01:00",
+      "aftrap": "2027-02-07T12:15:00+01:00",
       "uit": "GKS Katowice",
       "uit_id": 3484
      }
@@ -7795,7 +7795,7 @@
      "stadion": "Synerise Arena - Stadion Miejski im. Henryka Reymana",
      "plaats": "Kraków",
      "volgende": {
-      "aftrap": "2027-01-30T18:00:00+01:00",
+      "aftrap": "2027-01-29T20:30:00+01:00",
       "uit": "Piast Gliwice",
       "uit_id": 349
      }
@@ -7806,7 +7806,7 @@
      "stadion": "Orlen Stadion",
      "plaats": "Płock",
      "volgende": {
-      "aftrap": "2027-02-06T18:00:00+01:00",
+      "aftrap": "2027-02-06T17:30:00+01:00",
       "uit": "Wisła Kraków",
       "uit_id": 338
      }
@@ -7817,7 +7817,7 @@
      "stadion": "KGHM Zagłębie Arena",
      "plaats": "Lubin",
      "volgende": {
-      "aftrap": "2027-01-30T18:00:00+01:00",
+      "aftrap": "2027-01-30T20:15:00+01:00",
       "uit": "Legia Warszawa",
       "uit_id": 339
      }
@@ -7836,39 +7836,7 @@
    ],
    "komend": [
     {
-     "aftrap": "2027-01-30T18:00:00+01:00",
-     "thuis": "Górnik Zabrze",
-     "thuis_id": 340,
-     "uit": "Korona Kielce",
-     "uit_id": 346,
-     "stadion": "Stadion im. Ernesta Pohla"
-    },
-    {
-     "aftrap": "2027-01-30T18:00:00+01:00",
-     "thuis": "Jagiellonia",
-     "thuis_id": 336,
-     "uit": "Motor Lublin",
-     "uit_id": 14562,
-     "stadion": "Chorten Arena"
-    },
-    {
-     "aftrap": "2027-01-30T18:00:00+01:00",
-     "thuis": "Lech Poznań",
-     "thuis_id": 347,
-     "uit": "Wieczysta Kraków",
-     "uit_id": 17115,
-     "stadion": "Stadion Poznań"
-    },
-    {
-     "aftrap": "2027-01-30T18:00:00+01:00",
-     "thuis": "Pogoń Szczecin",
-     "thuis_id": 348,
-     "uit": "Cracovia",
-     "uit_id": 350,
-     "stadion": "Stadion Miejski im. Floriana Krygiera"
-    },
-    {
-     "aftrap": "2027-01-30T18:00:00+01:00",
+     "aftrap": "2027-01-29T18:00:00+01:00",
      "thuis": "Radomiak Radom",
      "thuis_id": 4248,
      "uit": "GKS Katowice",
@@ -7876,15 +7844,47 @@
      "stadion": ""
     },
     {
-     "aftrap": "2027-01-30T18:00:00+01:00",
+     "aftrap": "2027-01-29T20:30:00+01:00",
+     "thuis": "Wisła Kraków",
+     "thuis_id": 338,
+     "uit": "Piast Gliwice",
+     "uit_id": 349,
+     "stadion": "Synerise Arena - Stadion Miejski im. Henryka Reymana"
+    },
+    {
+     "aftrap": "2027-01-30T14:45:00+01:00",
+     "thuis": "Górnik Zabrze",
+     "thuis_id": 340,
+     "uit": "Korona Kielce",
+     "uit_id": 346,
+     "stadion": "Stadion im. Ernesta Pohla"
+    },
+    {
+     "aftrap": "2027-01-30T17:30:00+01:00",
+     "thuis": "Pogoń Szczecin",
+     "thuis_id": 348,
+     "uit": "Cracovia",
+     "uit_id": 350,
+     "stadion": "Stadion Miejski im. Floriana Krygiera"
+    },
+    {
+     "aftrap": "2027-01-30T20:15:00+01:00",
+     "thuis": "Zagłębie Lubin",
+     "thuis_id": 345,
+     "uit": "Legia Warszawa",
+     "uit_id": 339,
+     "stadion": "KGHM Zagłębie Arena"
+    },
+    {
+     "aftrap": "2027-01-31T12:15:00+01:00",
      "thuis": "Raków Częstochowa",
      "thuis_id": 3491,
      "uit": "Śląsk Wrocław",
      "uit_id": 337,
-     "stadion": "zondacrypto Arena"
+     "stadion": "Miejski Stadion Pilkarski Rakow"
     },
     {
-     "aftrap": "2027-01-30T18:00:00+01:00",
+     "aftrap": "2027-01-31T14:45:00+01:00",
      "thuis": "Widzew Łódź",
      "thuis_id": 6962,
      "uit": "Wisła Płock",
@@ -7892,12 +7892,12 @@
      "stadion": ""
     },
     {
-     "aftrap": "2027-01-30T18:00:00+01:00",
-     "thuis": "Wisła Kraków",
-     "thuis_id": 338,
-     "uit": "Piast Gliwice",
-     "uit_id": 349,
-     "stadion": "Synerise Arena - Stadion Miejski im. Henryka Reymana"
+     "aftrap": "2027-01-31T17:30:00+01:00",
+     "thuis": "Lech Poznań",
+     "thuis_id": 347,
+     "uit": "Wieczysta Kraków",
+     "uit_id": 17115,
+     "stadion": "Stadion Poznań"
     }
    ]
   },
