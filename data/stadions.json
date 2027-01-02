@@ -1,5 +1,5 @@
 {
- "op": "2027-01-01",
+ "op": "2027-01-02",
  "competities": {
   "88": {
    "seizoen": 2026,
@@ -1476,9 +1476,9 @@
      "stadion": "Elland Road",
      "plaats": "Leeds",
      "volgende": {
-      "aftrap": "2027-01-01T21:00:00+01:00",
-      "uit": "Everton",
-      "uit_id": 45
+      "aftrap": "2027-01-06T21:15:00+01:00",
+      "uit": "Manchester City",
+      "uit_id": 50
      }
     },
     {
@@ -1561,14 +1561,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2027-01-01T21:00:00+01:00",
-     "thuis": "Leeds",
-     "thuis_id": 63,
-     "uit": "Everton",
-     "uit_id": 45,
-     "stadion": "Elland Road"
-    },
-    {
      "aftrap": "2027-01-02T13:30:00+01:00",
      "thuis": "Brighton",
      "thuis_id": 51,
@@ -1623,6 +1615,14 @@
      "uit": "Aston Villa",
      "uit_id": 66,
      "stadion": "Vitality Stadium"
+    },
+    {
+     "aftrap": "2027-01-03T15:00:00+01:00",
+     "thuis": "Chelsea",
+     "thuis_id": 49,
+     "uit": "Newcastle",
+     "uit_id": 34,
+     "stadion": "Stamford Bridge"
     }
    ]
   },
@@ -2651,9 +2651,9 @@
      "stadion": "Hornchurch Stadium",
      "plaats": "London",
      "volgende": {
-      "aftrap": "2027-01-02T16:00:00+01:00",
-      "uit": "Hartlepool",
-      "uit_id": 1366
+      "aftrap": "2027-01-23T16:00:00+01:00",
+      "uit": "Barrow",
+      "uit_id": 1819
      }
     },
     {
@@ -2750,9 +2750,9 @@
      "stadion": "The New Lawn",
      "plaats": "Nailsworth",
      "volgende": {
-      "aftrap": "2027-01-02T16:00:00+01:00",
-      "uit": "Barrow",
-      "uit_id": 1819
+      "aftrap": "2027-01-23T16:00:00+01:00",
+      "uit": "Worthing",
+      "uit_id": 7761
      }
     },
     {
@@ -2950,19 +2950,19 @@
     },
     {
      "aftrap": "2027-01-02T16:00:00+01:00",
-     "thuis": "Forest Green",
-     "thuis_id": 1378,
-     "uit": "Barrow",
-     "uit_id": 1819,
-     "stadion": "The New Lawn"
+     "thuis": "Sutton Utd",
+     "thuis_id": 1835,
+     "uit": "Harrogate Town",
+     "uit_id": 1842,
+     "stadion": "VBS Community Stadium"
     },
     {
      "aftrap": "2027-01-02T16:00:00+01:00",
-     "thuis": "AFC Hornchurch",
-     "thuis_id": 7690,
-     "uit": "Hartlepool",
-     "uit_id": 1366,
-     "stadion": "Hornchurch Stadium"
+     "thuis": "Tamworth",
+     "thuis_id": 7752,
+     "uit": "Gateshead",
+     "uit_id": 1823,
+     "stadion": "The Lamb Ground"
     }
    ]
   },
@@ -5556,7 +5556,7 @@
      "thuis_id": 3012,
      "uit": "Saint-Étienne",
      "uit_id": 1063,
-     "stadion": "Parc des Sports"
+     "stadion": "Parc des Sports d’Annecy"
     },
     {
      "aftrap": "2027-01-04T20:45:00+01:00",
@@ -6225,9 +6225,9 @@
      "stadion": "Unipol Domus",
      "plaats": "Cagliari",
      "volgende": {
-      "aftrap": "2027-01-02T12:30:00+01:00",
-      "uit": "Genoa",
-      "uit_id": 495
+      "aftrap": "2027-01-11T18:30:00+01:00",
+      "uit": "Sassuolo",
+      "uit_id": 488
      }
     },
     {
@@ -6398,14 +6398,6 @@
    ],
    "komend": [
     {
-     "aftrap": "2027-01-02T12:30:00+01:00",
-     "thuis": "Cagliari",
-     "thuis_id": 490,
-     "uit": "Genoa",
-     "uit_id": 495,
-     "stadion": "Unipol Domus"
-    },
-    {
      "aftrap": "2027-01-02T15:00:00+01:00",
      "thuis": "Fiorentina",
      "thuis_id": 502,
@@ -6460,6 +6452,14 @@
      "uit": "Atalanta",
      "uit_id": 499,
      "stadion": "Bluenergy Stadium"
+    },
+    {
+     "aftrap": "2027-01-03T18:00:00+01:00",
+     "thuis": "Parma",
+     "thuis_id": 523,
+     "uit": "Napoli",
+     "uit_id": 492,
+     "stadion": "Ennio Tardini"
     }
    ]
   },
@@ -7190,7 +7190,7 @@
      "thuis_id": 230,
      "uit": "Marítimo",
      "uit_id": 214,
-     "stadion": "Estadio Antonio Coimbra da Mota"
+     "stadion": "Estádio António Coimbra da Mota"
     },
     {
      "aftrap": "2027-01-10T16:30:00+01:00",
